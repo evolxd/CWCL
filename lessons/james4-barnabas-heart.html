@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巴拿巴：谦卑的人如何活——H.E.A.R.T. 带领教案</title>
+<style>
+:root{
+  --navy:#14213d; --navy2:#1f2f54; --gold:#c8963e; --gold-soft:#f6ecd6;
+  --ink:#232a36; --muted:#5d6676; --bg:#f4f1ea; --card:#ffffff; --line:#e4dfd3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  line-height:1.8;font-size:16px}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px 80px}
+header.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:40px 20px 34px}
+.hero .in{max-width:860px;margin:0 auto}
+.badge{display:inline-block;background:var(--gold);color:#241a05;font-size:12px;font-weight:700;
+  padding:3px 10px;border-radius:999px;letter-spacing:.06em;margin-right:6px}
+.badge.alt{background:rgba(255,255,255,.14);color:#fff}
+.hero h1{font-size:28px;line-height:1.35;margin:14px 0 8px}
+.hero .refs{color:#d7dcec;font-size:15px}
+.essence{margin-top:20px;background:rgba(255,255,255,.08);border-left:4px solid var(--gold);
+  padding:14px 16px;border-radius:8px;font-size:18px;line-height:1.7}
+nav.jump{position:sticky;top:0;z-index:10;background:#fffdf8;border-bottom:1px solid var(--line);
+  overflow-x:auto;white-space:nowrap;padding:8px 12px;-webkit-overflow-scrolling:touch}
+nav.jump a{display:inline-block;margin-right:6px;padding:4px 11px;border-radius:999px;
+  background:var(--gold-soft);color:#5a4210;font-size:13px;text-decoration:none;font-weight:600}
+section{background:var(--card);border-radius:16px;box-shadow:0 2px 10px rgba(20,33,61,.07);
+  padding:22px 20px;margin-top:20px;scroll-margin-top:52px}
+section>h2{margin:0 0 4px;font-size:21px;color:var(--navy)}
+.sub{color:var(--muted);font-size:13px;margin:0 0 14px;letter-spacing:.04em}
+h3{color:var(--navy);font-size:17px;margin:20px 0 6px}
+p{margin:8px 0}
+ul,ol{padding-left:22px;margin:8px 0}
+li{margin:5px 0}
+.verse{background:var(--gold-soft);border-left:4px solid var(--gold);padding:10px 14px;
+  border-radius:8px;margin:12px 0;font-size:15.5px}
+.verse small{display:block;color:#7a5f22;margin-top:4px}
+.prayer{background:#f1f4fb;border:1px solid #d9e0f1;border-radius:12px;padding:14px 16px;margin:12px 0;font-size:15.5px}
+.prayer b{color:var(--navy)}
+.leader{background:#fff8e8;border:1.5px dashed var(--gold);border-radius:12px;padding:12px 14px;margin:14px 0;font-size:14.5px}
+.leader::before{content:"带领者提示";display:block;font-weight:800;color:#8a5f10;font-size:12.5px;letter-spacing:.1em;margin-bottom:4px}
+.q{border-left:3px solid var(--navy);padding:4px 12px;margin:10px 0;background:#f8f9fc;border-radius:0 8px 8px 0}
+.scene{border:1px solid var(--line);border-radius:14px;margin:14px 0;overflow:hidden;background:#fff}
+.scene .hd{background:var(--navy);color:#fff;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.scene .no{background:var(--gold);color:#241a05;font-weight:800;border-radius:999px;font-size:12px;padding:2px 10px}
+.scene .hd b{font-size:16px}
+.scene .bd{padding:12px 14px;font-size:15px}
+.scene .link{margin-top:8px;background:#f1f4fb;border-radius:10px;padding:8px 12px;font-size:14px}
+.scene .link i{font-style:normal;font-weight:800;color:var(--navy)}
+.sharp{background:linear-gradient(180deg,#fff,#fbf6ea);border:1.5px solid var(--gold);border-radius:14px;padding:14px 16px;margin:18px 0 8px}
+.sharp .lab{display:inline-block;background:var(--navy);color:#fff;font-size:12px;padding:2px 10px;border-radius:999px;font-weight:700}
+.sharp h4{margin:8px 0 4px;font-size:18px;color:#6b2a2a;line-height:1.55}
+.debate-cards{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+@media(min-width:640px){.debate-cards{grid-template-columns:1fr 1fr}.cols3{grid-template-columns:repeat(3,1fr)!important}.edge{grid-template-columns:1fr 1fr!important}}
+.card{border:1px solid var(--line);border-radius:14px;padding:14px;background:#fff;box-shadow:0 1px 6px rgba(20,33,61,.06)}
+.tag{display:inline-block;background:var(--navy);color:#f4d99a;font-size:12.5px;padding:2px 10px;border-radius:999px;font-weight:700}
+.card h4{margin:8px 0 6px;font-size:16.5px;color:var(--navy);line-height:1.5}
+.card p{font-size:14.5px;margin:0;color:#363e4e}
+.gospel{background:var(--navy);color:#fff;border-radius:14px;padding:16px 18px;margin-top:18px}
+.gospel h3{color:var(--gold);margin-top:0}
+.gospel p{color:#e9ecf5}
+.edge{display:grid;grid-template-columns:1fr;gap:12px;margin-top:10px}
+.edge>div{border-radius:12px;padding:12px 14px;font-size:14.5px}
+.edge .l{background:#eef5f1;border:1px solid #cfe3d8}
+.edge .r{background:#fbefef;border:1px solid #edcaca}
+.edge b{display:block;margin-bottom:4px}
+.cols3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:8px}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#faf8f2}
+.mins{font-weight:800;color:#8a5f10;white-space:nowrap}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:28px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="in">
+    <span class="badge">H.E.A.R.T.</span><span class="badge alt">2026.11.17 读经进度</span>
+    <h1>巴拿巴：一个把自己放在第二位的人<br>谦卑如何活出来</h1>
+    <div class="refs">主线人物：巴拿巴（使徒行传）・对照经文：雅各书 4 章、箴言 27:23–27</div>
+    <div class="essence">一句话核心宣告：<b>谦卑不是一种感觉，而是一连串「放下」：放下资财、放下对错、放下位置，把控制权还给神。巴拿巴一生都在做这件事，雅各书 4 章正是它的教科书。</b></div>
+  </div>
+</header>
+
+<nav class="jump">
+  <a href="#s1">导言</a><a href="#s2">敬拜</a><a href="#s3">H 破冰</a><a href="#s4">E 读经</a>
+  <a href="#s5">R 水深之处</a><a href="#s6">安全边界</a><a href="#s7">A 落地</a><a href="#s8">T 代祷</a><a href="#s9">工具箱</a>
+</nav>
+
+<div class="wrap">
+
+<!-- 1 -->
+<section id="s1">
+  <h2>1 ・ 标题与导言</h2>
+  <p class="sub">TITLE &amp; CORE ESSENCE</p>
+  <p><b>本周主题：</b>在巴拿巴身上，看雅各书 4 章如何活出来。</p>
+  <div class="verse">「务要在主面前自卑，主就必叫你们升高。」（雅各书 4:10）</div>
+  <p>雅各书 4 章说的是：纷争的源头在私欲（4:1–3），谦卑是顺服并亲近神（4:7–10），不论断弟兄（4:11–12），不夸口明天（4:13–16），知道行善就要去行（4:17）。这些话容易听懂，难的是「活出来是什么样」。</p>
+  <p>使徒行传里的巴拿巴，把这五件事一件件活了出来。他的名字意思是「劝慰子」，他卖田地、接纳扫罗、牧养安提阿、让出位置，连他的软弱和与保罗的分裂，也都被圣经诚实记下。</p>
+  <p>箴言 27:23–27 提供另一条线：<b>牧人要认真照看羊群</b>。巴拿巴一生正是在「照看」，只是他照看的不是牛羊，而是人。</p>
+  <div class="leader">本课以「五幕」展开巴拿巴的生平。时间有限时，建议至少讲第 2、3、5 幕，其余请组员自己回家读。</div>
+</section>
+
+<!-- 2 -->
+<section id="s2">
+  <h2>2 ・ 支柱一：敬拜与开场祷告</h2>
+  <p class="sub">WORSHIP &amp; OPENING PRAYER（约 8 分钟）</p>
+  <p>诗歌方向：选 2 首「恩典」与「降服、亲近神」主题的诗歌，例如〈奇异恩典〉，再加一首安静的回应诗歌。</p>
+  <div class="prayer"><b>串词参考：</b><br>「今晚我们不先谈怎样做得更好，先来到那位阻挡骄傲、却赐恩给谦卑人的神面前。我们这一周常常是自己的主：自己的计划、自己的对错、自己的面子。让我们先把这些轻轻放下，一起来看看，一个真实的人是怎样把它们一件件放下的。」</div>
+  <div class="prayer"><b>开场祷告：</b><br>天父，感谢祢今晚带领我们来到祢面前。祢是赐恩给谦卑人的神，我们却常常想自己掌管一切。求圣灵光照，不是为了定我们的罪，而是让我们看见心里真正的动机。借着巴拿巴的生命，让我们看见谦卑真实的样子。开启我们的心，使我们能诚实、能聆听。奉主耶稣的名求。阿们。</div>
+</section>
+
+<!-- 3 -->
+<section id="s3">
+  <h2>3 ・ H — Hook 情境破冰</h2>
+  <p class="sub">RELATABLE HOOK（约 10 分钟，不急着解经）</p>
+  <div class="q"><b>问题 1：</b>在你的生命里，谁是那个「巴拿巴」？也就是在你最不被相信、最狼狈的时候，愿意站在你这边的人？</div>
+  <div class="q"><b>问题 2：</b>你有没有一个人，你心里早就画了线：「他不行，我不会再给机会」？（只需回答这个人跟你的关系，不必说名字。）</div>
+  <div class="q"><b>问题 3：</b>你有没有和一位很要好的同伴，因为一件「做法」的分歧而闹僵、疏远，直到现在？</div>
+  <div class="leader">破冰的目的是让大家说真话，而不是找答案。你先做一个诚实的小分享，组员会更敢说。沉默时给 10 秒，不要急着补话。</div>
+</section>
+
+<!-- 4 -->
+<section id="s4">
+  <h2>4 ・ E — Scripture &amp; Engagement</h2>
+  <p class="sub">读经与体验感受（约 12 分钟）</p>
+  <h3>经文朗读安排</h3>
+  <ol>
+    <li><b>先读本日经文（齐读）：</b>雅各书 4:10、4:15、4:17，建立「谦卑、主若愿意、知善就行」三个钥句。</li>
+    <li><b>再读巴拿巴（分段轮读）：</b>使徒行传 4:36–37；9:26–28；11:22–26；15:36–41。</li>
+    <li><b>静默 1 分钟：</b>划出「让我心被刺到」的一个画面。</li>
+    <li><b>最后短读：</b>箴言 27:23–24，由一位组员读出。</li>
+  </ol>
+  <div class="verse">「你们只当说：『主若愿意，我们就可以活着，也可以做这事，或做那事。』人若知道行善，却不去行，这就是他的罪了。」<small>雅各书 4:15, 17</small></div>
+  <div class="verse">「你要详细知道你羊群的景况，留心料理你的牛群；因为资财不能永有，冠冕岂能存到万代？」<small>箴言 27:23–24</small></div>
+  <h3>感受层提问（接纳疑惑与软弱，先不纠正）</h3>
+  <div class="q">读完巴拿巴的这几个画面，你最被打动的是哪一幕？你对他有什么第一印象？</div>
+  <div class="q">读到巴拿巴和保罗为马可分道扬镳（行 15:39），你的反应是惋惜、不解，还是觉得「很真实」？</div>
+  <div class="q">如果你是马可，你会怎样看巴拿巴？如果你是保罗呢？</div>
+  <div class="leader">若有人说「我觉得保罗才对」或「巴拿巴才对」，请先接纳，不要裁判。后面第五幕会专门处理这个问题。</div>
+</section>
+
+<!-- 5 -->
+<section id="s5">
+  <h2>5 ・ R — Reflection &amp; Insight</h2>
+  <p class="sub">水深之处：巴拿巴五幕 + 尖锐质问 + 思想蒸馏（约 20 分钟）</p>
+
+  <h3>历史文脉与解经：巴拿巴的五幕</h3>
+
+  <div class="scene">
+    <div class="hd"><span class="no">第一幕</span><b>放下资财：卖田地的利未人</b><span style="opacity:.75;font-size:13px">使徒行传 4:36–37</span></div>
+    <div class="bd">
+      <p>巴拿巴原名约瑟，使徒们称他「巴拿巴」，意思是「劝慰子」。他是塞浦路斯出生的利未人，卖掉田地，把钱交给使徒。他最早在经文中出现，就是以「放下」登场。</p>
+      <div class="link"><i>对照 → 雅 4:13–14 ＋ 箴 27:24</i>：资财不能永有。巴拿巴不是不会赚，而是不把明天押在资财上。</div>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="hd"><span class="no">第二幕</span><b>放下对错：接纳扫罗</b><span style="opacity:.75;font-size:13px">使徒行传 9:26–28</span></div>
+    <div class="bd">
+      <p>扫罗归主后到耶路撒冷，门徒都怕他，不信他是真门徒。巴拿巴把他接来，带到使徒面前，为他作见证。这是冒险的：若扫罗是假的，巴拿巴的名誉也完了。</p>
+      <div class="link"><i>对照 → 雅 4:11–12</i>：论断是把自己放在审判者的位置。巴拿巴让「看得见的恩典」多过「看得见的过去」。</div>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="hd"><span class="no">第三幕</span><b>放下自己：牧养安提阿，去找扫罗</b><span style="opacity:.75;font-size:13px">使徒行传 11:22–26</span></div>
+    <div class="bd">
+      <p>耶路撒冷差巴拿巴去看安提阿新兴的教会。他见到神的恩典，就欢喜，劝勉众人要存坚定的心。经文这样评价他：「这巴拿巴为人善良，被圣灵充满，大有信心」（行 11:24）。然后，他没有独自把这个事工做大，而是特地去大数找扫罗，带他一起牧养。</p>
+      <div class="link"><i>对照 → 箴 27:23</i>：详细知道羊群的情况。巴拿巴懂得，真正的牧养是知道谁能补上自己不足的部分，也愿意分享舞台。</div>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="hd"><span class="no">第四幕</span><b>被升高与被让位：从「巴拿巴和扫罗」到「保罗和他的同伴」</b><span style="opacity:.75;font-size:13px">使徒行传 13 章</span></div>
+    <div class="bd">
+      <p>圣灵差派时，名字是「巴拿巴和扫罗」（13:2）。到了行 13:13，经文已经写成「保罗和他的同伴」。主角悄悄换了。巴拿巴没有抱怨，没有争名次，他继续同行。</p>
+      <div class="link"><i>对照 → 雅 4:10</i>：「务要在主面前自卑，主就必叫你们升高。」巴拿巴的「升高」不是自己争来的，而是他被神使用，被后来的教会记念。</div>
+    </div>
+  </div>
+
+  <div class="scene">
+    <div class="hd"><span class="no">第五幕</span><b>爆发的争论：为马可与保罗分开</b><span style="opacity:.75;font-size:13px">使徒行传 15:36–41</span></div>
+    <div class="bd">
+      <p>保罗提议回访各城，巴拿巴要带约翰（又名马可）同去。马可曾在第一次旅程中中途离开，保罗不同意。经文说他们二人「起了争论，甚至彼此分开」（15:39）。巴拿巴带马可往塞浦路斯，保罗另选西拉。</p>
+      <p>这并非故事的终点：多年后，保罗在书信里提到马可对他「有益处」（提后 4:11）。巴拿巴当年给的那一次机会，似乎结了果子。</p>
+      <div class="link"><i>对照 → 雅 4:1–3、4:15</i>：连圣灵充满的人也会起争论。两个都想「主若愿意」的人，听到的却不同。这正是今天最现实的问题。</div>
+    </div>
+  </div>
+
+  <div class="leader">另外可提一句：加拉太书 2:13 记载连巴拿巴也曾一度随着彼得「装假」。圣经没有把他写成完人，这反而使他成为我们的同类。</div>
+
+  <h3>讲员尖锐质问</h3>
+
+  <div class="sharp">
+    <span class="lab">质问 1 ・ 辨识与防盲信</span>
+    <h4>巴拿巴和保罗都被圣灵充满，都以为自己是「主若愿意」，却得出相反的结论。凭什么相信自己听到的是神的声音，而不是私欲？如果这是盲信，我怎么不被水淹死？</h4>
+    <p>圣经不替我们裁判谁对谁错，这本身就是答案之一：<b>辨识不是靠「我很确定」</b>。辨识需要三样一起：圣经全貌（原则不能违背）、圣灵的果子与平安（长期看方向）、属灵共同体的察验（不要独自一个人拍板）。确信的强度不等于神的印证。</p>
+  </div>
+
+  <div class="sharp">
+    <span class="lab">质问 2 ・ 本质与去解构</span>
+    <h4>把「巴拿巴很善良」这类道德说教拿掉，他一次次做的事，底层本质到底是什么？</h4>
+    <p>本质是<b>放下控制权</b>：放下资财带来的安全感（第一幕）、放下「我对过去的判断」（第二幕）、放下自己的位置（第三、四幕）。他不是性格温和，而是把「我要当主」这件事一次次让给神。善良是果子，不是根。</p>
+  </div>
+
+  <div class="sharp">
+    <span class="lab">质问 3 ・ 现实无神感落地</span>
+    <h4>巴拿巴看不见神，也没听到天上的声音，他是怎么在普通日子里做到的？我在平凡的星期二，到底该怎么做？</h4>
+    <p>他做的都是平凡的事：<b>卖一块地、走过去接一个人、特地去找一个同伴、陪一个失败过的年轻人</b>。没有神迹，只有「知道行善就去行」（雅 4:17）。看不见神的日子，神的手常常藏在这些具体的服事里。</p>
+  </div>
+
+  <div class="grand-debate-section">
+    <h3>水深之处 ・ 大师思想交锋</h3>
+    <p class="sub">面对「谦卑与放下」，千年来顶尖思想家在争论什么？</p>
+    <div class="debate-cards">
+      <div class="card">
+        <span class="tag">奥古斯丁 · 秩序之爱</span>
+        <h4>你抓得最紧的那样东西，是不是被你爱过了头？</h4>
+        <p>罪不只是做错事，而是爱的次序颠倒。资财、名声、对错，一旦坐上「第一位」，它承受不了这个重量，就会变成焦虑与争竞。巴拿巴的第一个动作就是重新排序。思维工具：问「我在护卫什么」，而不是「谁对谁错」。</p>
+      </div>
+      <div class="card">
+        <span class="tag">奥古斯丁 · 恩典先行</span>
+        <h4>你是在逼自己谦卑，还是先让恩典动你的心？</h4>
+        <p>意志力是果子，不是根。巴拿巴接纳扫罗，是因为他先被恩典接纳过（行 11:23 他见到神的恩典就欢喜）。思维工具：先接受恩典，行动才有力量，不是反过来。</p>
+      </div>
+      <div class="card">
+        <span class="tag">依纳爵 · 善与更善</span>
+        <h4>两个都是好意的选择冲突时，凭什么判断？</h4>
+        <p>依纳爵传统的辨别，不只分辨善与恶，也分辨「善」与「更善」，并观察内心的安慰与荒凉。巴拿巴与保罗的分歧正是这个处境。思维工具：把两边的理由写下来，在祷告中各自「住」几天，观察内心走向，并让成熟的同伴一起参与。（依纳爵暂无独立蒸馏档，此为公开著作概述。）</p>
+      </div>
+      <div class="card">
+        <span class="tag">凯勒 · 心中偶像</span>
+        <h4>如果「我是对的」被拿走，你还剩下什么？</h4>
+        <p>偶像不一定是坏东西，也可以是好东西被推到「不可失去」的位置，包括正确、成功与别人的认可。思维工具：看你最深的恐惧与最大的愤怒，那里藏着你真正敬拜的对象。</p>
+      </div>
+      <div class="card">
+        <span class="tag">加尔文 · 平凡管道</span>
+        <h4>你是在等神迹，还是在认真使用神放在你手上的平凡管道？</h4>
+        <p>神常借着平凡的途径工作：圣经、祷告、教会与日常的呼召。巴拿巴的「劝慰」，就是神给教会的平凡管道。思维工具：先问「神已经放在我手上的是什么人、什么事」，再问「我还缺什么异象」。（加尔文暂无独立蒸馏档，此为公开著作概述。）</p>
+      </div>
+      <div class="card">
+        <span class="tag">路易斯 · 骄傲比较</span>
+        <h4>你讨厌别人身上的哪种骄傲？它是不是你自己也有？</h4>
+        <p>路易斯认为骄傲的核心是「比较」：享受的是比别人强，而不是拥有本身。争论与论断常带这种机制。思维工具：当你特别反感一个人时，检查自己是否正借「我比他好」来撑住自己。</p>
+      </div>
+    </div>
+    <div class="leader">六张卡不必全讲。建议：质问 1 用依纳爵；质问 2 用奥古斯丁＋凯勒；质问 3 用加尔文。让组员自己挑一张「最刺到我」的卡片分享即可。</div>
+  </div>
+
+  <div class="gospel">
+    <h3>福音转折点</h3>
+    <p>讲到这里，我们要承认：没有人能靠自己活成巴拿巴。连巴拿巴也有跌倒的时候（加 2:13），也有与同工分裂的时刻（行 15）。</p>
+    <p>真正的「劝慰者」，不是巴拿巴，而是基督：祂卖尽一切，由富变穷；祂亲自「去大数找我们」，接纳我们这些让人不放心的「扫罗」与「马可」；祂是那位认识自己羊的好牧人（约 10:14），比箴言里的牧人更详细地知道我们的景况。圣灵「保惠师」所做的，正是劝慰与陪伴。</p>
+    <p>所以我们的谦卑不是爬上去换取恩典，而是被各各他山上已经完成的恩典<b>托住</b>以后，才有力量放下。</p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section id="s6">
+  <h2>6 ・ 防迷途与安全边界</h2>
+  <p class="sub">SAFETY GUARDRAILS &amp; ANTI-BLIND FAITH（约 5 分钟）</p>
+  <h3>辨析与警示：学习巴拿巴的常见误区</h3>
+  <ul>
+    <li><b>把「接纳」变成没有原则的「老好人」：</b>巴拿巴接纳扫罗，是因为有见证与果子（行 9:27）。他不是对任何人都不设边界。保罗对马可的担忧，也有它的现实理由。</li>
+    <li><b>替圣经裁判谁对谁错：</b>行 15 章没有判定巴拿巴还是保罗是对的。我们不要用「巴拿巴型」或「保罗型」给自己或别人贴标签。</li>
+    <li><b>把「主若愿意」当作分裂的盾牌：</b>「神要我这样做，所以你不要质疑。」这不是雅各书 4:15 的意思。</li>
+    <li><b>把「谦卑」变成忍受伤害：</b>放下面子与对错，不等于容忍虐待、欺骗或持续的伤害。</li>
+  </ul>
+  <div class="edge">
+    <div class="l"><b>左边界：防止冷漠与不顺服</b>「他不值得我接纳」「我再等等，没有感动」。知道行善而不去行，就是罪（雅 4:17）。不要用「谨慎」包装冷漠。</div>
+    <div class="r"><b>右边界：防止盲信与灵性滥用</b>「我确信这是神的旨意，没有商量余地。」凡要求你放弃判断力、与共同体隔离、或令你长期陷于恐惧的，都需要停下来，请成熟的信徒与牧者一同察验。</div>
+  </div>
+  <div class="leader">若有组员正在受到伤害（婚姻、职场、教会内），请不要用「要像巴拿巴一样接纳」去劝他忍耐。先倾听，会后私下关心，必要时引导寻求牧者或专业协助。</div>
+</section>
+
+<!-- 7 -->
+<section id="s7">
+  <h2>7 ・ A — Application 生活落地矩阵</h2>
+  <p class="sub">PRACTICAL APPLICATION MATRIX（约 15 分钟，先分三人小组再回大组）</p>
+  <div class="cols3">
+    <div class="card">
+      <span class="tag">察验 / 心态</span>
+      <h4>我在哪个人身上画了线？我在护卫的是什么？</h4>
+      <p>写下一个你不愿再给机会的「马可」，再写：我究竟在护卫什么？（面子、安全感、对错、过去的受伤）。哪一部分是我的责任（详细知道，留心料理），哪一部分我必须交出去？</p>
+    </div>
+    <div class="card">
+      <span class="tag">行为 / 服事</span>
+      <h4>这周，我可以做哪一件「巴拿巴行动」？</h4>
+      <p>从下列选一：① 接纳一位被边缘的人，主动坐在他旁边；② 向一位有潜力的弟兄姊妹引荐一个服事机会；③ 陪伴一位曾经失败的人，聊聊近况。要具体到时间、地点。</p>
+    </div>
+    <div class="card">
+      <span class="tag">灵性 / 交托</span>
+      <h4>我可以把哪一个「我是对的」，用「主若愿意」交出去？</h4>
+      <p>写下一句真实的祷告：「主，我在______这件事上坚持自己是对的。我愿意尽我的责任，也承认结果在祢手中。若祢愿意，求祢成就。」</p>
+    </div>
+  </div>
+  <h3>本周一个小步骤</h3>
+  <div class="q">每个人只选一格，用一句话写下：「这周，我要在______（时间／地点），做______（一个小行动）。」下周开头分享。</div>
+  <div class="leader">鼓励「小而可做」。如果有人说「我不知道从哪里开始」，可以问：「刚才读到巴拿巴时，你心里浮现了哪一张脸？」从那里开始。</div>
+</section>
+
+<!-- 8 -->
+<section id="s8">
+  <h2>8 ・ T — Transformation &amp; 支柱二：结束代祷</h2>
+  <p class="sub">CLOSING INTERCESSION（约 10 分钟）</p>
+  <h3>【感恩赞美】</h3>
+  <div class="prayer">主啊，我们赞美祢！祢阻挡骄傲的人，却赐恩给谦卑的人。祢不是远远地要求我们升高，而是亲自降卑，走上十字架。祢像好牧人，认识我们的景况，亲自去寻找我们这些走失的羊，接纳我们这些让人不放心的人。谢谢祢借着巴拿巴，让我们看见谦卑与劝慰活出来的样子，更谢谢祢应许：我们亲近祢，祢就亲近我们。</div>
+  <h3>【悔改回应：针对「我是对的」与控制权的交托】</h3>
+  <div class="prayer">主啊，我们承认，我们常常坐在祢的位置上：在争论里护卫自己，在论断里高抬自己，在计划里假设明天属于自己。我们心里也有一个「马可」，我们不愿再给机会。求祢赦免我们。今天，我们把<b>（请停顿，各人默默说出一件想紧抓的事或一个想放下的人）</b>交在祢手中。我们愿意尽责，也愿意把结果交给祢。</div>
+  <h3>【教会、团队与个人需要代祷】</h3>
+  <div class="prayer">求祢使我们这个小组成为「劝慰子」的群体：彼此没有论断，只有接纳与看顾。求祢保守每一对因分歧而疏远的同伴，赐下和解的机会。求祢看顾此刻正在争战、孤单、疲惫、觉得自己被放弃的弟兄姊妹。<b>（开放代祷，每人一两句话。）</b>奉主耶稣的名求。阿们。</div>
+</section>
+
+<!-- 9 -->
+<section id="s9">
+  <h2>9 ・ 带领者工具箱与时间分配表</h2>
+  <p class="sub">LEADER'S TOOLBOX &amp; TIME TABLE</p>
+  <table>
+    <tr><th style="width:90px">时间</th><th>环节</th><th>重点</th></tr>
+    <tr><td class="mins">8 min</td><td>敬拜与开场祷告</td><td>放慢，让人进入场景，不急着教导</td></tr>
+    <tr><td class="mins">10 min</td><td>H 情境破冰</td><td>三个问题选两个，带领者先示范诚实</td></tr>
+    <tr><td class="mins">12 min</td><td>E 读经与感受</td><td>先读雅 4 钥句，再分段读巴拿巴，静默、感受提问</td></tr>
+    <tr><td class="mins">20 min</td><td>R 水深之处</td><td>巴拿巴五幕（每幕约 2 分钟）→ 三道质问 → 福音转折必讲</td></tr>
+    <tr><td class="mins">5 min</td><td>防迷途与安全边界</td><td>左右边界各举一例</td></tr>
+    <tr><td class="mins">15 min</td><td>A 应用矩阵</td><td>三人小组，选一格写下具体行动</td></tr>
+    <tr><td class="mins">10 min</td><td>T 结束代祷</td><td>感恩、悔改、代祷三段，留空白默祷</td></tr>
+    <tr><td class="mins"><b>80 min</b></td><td colspan="2"><b>合计</b>（压缩为 60 分钟：H 5、E 8、R 15、A 10、祷告 7，只讲第 2、3、5 幕）</td></tr>
+  </table>
+  <h3>控场、倾听与回应提示</h3>
+  <ul>
+    <li><b>讨论「谁对谁错」时：</b>回到文本：「经文有判定吗？」然后转问：「在这个情况下，我自己会怎么选？」</li>
+    <li><b>有人沉默：</b>给时间，不要点名，改用「想先写下来的人可以先写」。</li>
+    <li><b>有人倾诉或哭泣：</b>先停下教学。回应：「谢谢你信任我们，你愿意让大家现在为你祷告吗？」</li>
+    <li><b>避免说：</b>「你就是不够谦卑」「你要像巴拿巴一样」。改问：「你现在最想紧抓的是什么？」</li>
+    <li><b>雅各书 4:5：</b>原文较难解，翻译有分歧，不必在小组纠缠，一句带过即可。</li>
+  </ul>
+</section>
+
+<footer>H.E.A.R.T. 带领教案 ・ 读经小组学习 ・ 巴拿巴 × 雅各书 4 章 / 箴言 27:23–27</footer>
+</div>
+</body>
+</html>
