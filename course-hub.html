@@ -243,18 +243,18 @@
       <div class="week-item">
         <input type="checkbox" data-week="w4" />
         <div class="week-body">
-          <div class="week-title">第 4 周：宏观升华 —— 从单点证据走向主题与人性（The Big Picture）</div>
+          <div class="week-title"><a href="module-04-big-picture.html">第 4 周：宏观升华 —— 从单点证据走向主题与人性（The Big Picture）</a></div>
           <div class="week-desc">【文本与世界连接】把人物心理连接到作者意图与人性/社会规律，杜绝空洞口号。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 4</div>
+          <div class="week-tag">已上线自适应课件 · Week 4</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w5" />
         <div class="week-body">
-          <div class="week-title">第 5 周：完整分析段成型 —— 四步逻辑闭环训练</div>
+          <div class="week-title"><a href="module-05-full-paragraph.html">第 5 周：完整分析段成型 —— 四步逻辑闭环训练</a></div>
           <div class="week-desc">【单段完整输出】独立完成 150–220 词文学分析段，检查证据与推演是否严丝合缝。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 5</div>
+          <div class="week-tag">已上线自适应课件 · Week 5</div>
         </div>
       </div>
 
@@ -297,6 +297,8 @@
     const diagW1Key = "cwcl_iceberg_w1_diag_v1";
     const diagW2Key = "cwcl_iceberg_w2_diag_v1";
     const diagW3Key = "cwcl_iceberg_w3_diag_v1";
+    const diagW4Key = "cwcl_iceberg_w4_diag_v1";
+    const diagW5Key = "cwcl_iceberg_w5_diag_v1";
 
     const boxes = Array.from(document.querySelectorAll('#week-list input[type="checkbox"]'));
     const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
@@ -327,15 +329,21 @@
       const d1 = readArray(diagW1Key);
       const d2 = readArray(diagW2Key);
       const d3 = readArray(diagW3Key);
+      const d4 = readArray(diagW4Key);
+      const d5 = readArray(diagW5Key);
       let advice = "";
-      if (d3.includes("label_only") || d3.includes("over_guess")) {
+      if (d5.includes("logic_gap") || d5.includes("missing_step")) {
+        advice = "检测到第 5 周整段闭环卡点：建议留在 <a href=\"module-05-full-paragraph.html\" style=\"color: var(--accent); font-weight: 600;\">第 5 周课件</a> 逐句核对 1→2→3→4 衔接，再进入第 6 周句式升级。";
+      } else if (d4.includes("vague_slogan") || d4.includes("stuck_character")) {
+        advice = "检测到第 4 周宏观升华卡点：建议先在 <a href=\"module-04-big-picture.html\" style=\"color: var(--accent); font-weight: 600;\">第 4 周课件</a> 把空洞口号改写成“情境 + 机制 + 普遍规律”，再拼整段。";
+      } else if (d3.includes("label_only") || d3.includes("over_guess")) {
         advice = "检测到第 3 周潜台词卡点：建议留在 <a href=\"module-03-subtext-desire.html\" style=\"color: var(--accent); font-weight: 600;\">第 3 周课件</a> 补齐“情绪 → 作用/证据边界”练习，再向第 4 周推进。";
       } else if (d2.includes("quote_dump") || d2.includes("off_hook")) {
         advice = "检测到第 2 周证据卡点：建议先在 <a href=\"module-02-surface-evidence.html\" style=\"color: var(--accent); font-weight: 600;\">第 2 周课件</a> 练短语裁剪（每次只挑 1–4 个词），再进入第 3 周。";
       } else if (d1.includes("plot_only") || d1.includes("vague_motive")) {
         advice = "检测到第 1 周反差卡点：建议保持 <strong>L1 脚手架</strong>，先在 <a href=\"module-01-contrast-hook.html\" style=\"color: var(--accent); font-weight: 600;\">第 1 周课件</a> 练稳“表面动作 ≠ 深层原因”。";
       } else {
-        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。第 1–3 周课件已全部就绪，可按顺序逐周推进。`;
+        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。第 1–5 周课件已全部就绪，可按顺序逐周推进。`;
       }
       bannerEl.innerHTML = advice;
     }

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第 5 周课件：完整分析段成型——四步逻辑闭环训练（BC ELA 9–10）</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --accent-soft: #eef6ff;
+      --border: #d0d7de;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg-paper);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.75;
+    }
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 999;
+      transition: width 0.12s linear;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    .nav-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+    .nav-top a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .nav-top a:hover { text-decoration: underline; }
+    .source-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 999px;
+      padding: 2px 10px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.66rem; line-height: 1.3; }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.94rem;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .level-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: #fafbfc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+    }
+    .level-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .level-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .tier-panel {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.93rem;
+    }
+    .tier-panel.active { display: block; }
+    h2 {
+      margin-top: 26px;
+      font-size: 1.2rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    .model-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 12px 0;
+      background: #fafbfc;
+    }
+    .step-tag {
+      display: inline-block;
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      color: var(--accent);
+      padding: 1px 8px;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+    .drill-line {
+      border-bottom: 1px solid var(--border);
+      height: 28px;
+      margin: 8px 0 16px;
+    }
+    .diag-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 16px;
+      background: #ffffff;
+    }
+    .diag-box label {
+      display: block;
+      margin: 8px 0;
+      cursor: pointer;
+      font-size: 0.93rem;
+    }
+    .diag-result {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      font-size: 0.91rem;
+    }
+    .epistemic-box {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 8px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    @media print {
+      #progress-bar, .nav-top, .level-bar, .diag-box { display: none; }
+      body { background: #fff; padding: 0; }
+      .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <main class="container">
+    <div class="nav-top">
+      <a href="module-04-big-picture.html">← 返回第 4 周：宏观升华</a>
+      <a href="course-hub.html">返回 8 周课程总控台 →</a>
+    </div>
+    <span class="source-badge">CWCL-ELA v2.0 · Week 5 · Full Paragraph Synthesis</span>
+    <h1>第 5 周课件：完整分析段成型——四步逻辑闭环训练</h1>
+    <div class="subtitle">
+      Module 5: Building a Cohesive Literary Analysis Paragraph (150–220 Words) · 把四步串成一条严丝合缝的论证链
+    </div>
+
+    <div class="level-bar">
+      <strong style="font-size: 0.87rem;">选择适合她的档位：</strong>
+      <button type="button" class="level-btn" data-level="L1">L1 脚手架版</button>
+      <button type="button" class="level-btn" data-level="L2">L2 标准进阶版</button>
+      <button type="button" class="level-btn" data-level="L3">L3 深度拔高版</button>
+    </div>
+
+    <div class="tier-panel" id="panel-L1">
+      <strong>L1 脚手架指引（先拼 4–5 句短句，长度约 90–130 词，重在走通四步）：</strong>
+      第 1 句写反差开篇 → 第 2 句写简短表面证据 → 第 3–4 句写“水面之下”的恐惧与作用 → 最后 1 句写宏观道理。
+    </div>
+
+    <div class="tier-panel" id="panel-L2">
+      <strong>L2 标准进阶指引（对齐 BC 9–10 完整分析段标准，约 150–220 词）：</strong>
+      整段内部不跳步：挑出的短证据必须能直接支撑“水面之下”的动机推演，最后一句再自然收束到主题或人性规律。
+    </div>
+
+    <div class="tier-panel" id="panel-L3">
+      <strong>L3 深度拔高指引（冲击高阶延伸）：</strong>
+      在段中处理两层张力（例如表面顺从与内在防卫/尊严并存），让证据、潜台词与主题形成呼应，不出现“前文说 A、后文突然换 B”的断裂。
+    </div>
+
+    <h2>一、 四步闭环示范：从“散句”到“完整分析段”</h2>
+    <div class="model-box">
+      <p><span class="step-tag">1. Contrast Hook</span> Leo’s quiet agreement during group discussion is not simply easygoing behaviour, but a careful effort to avoid language embarrassment and protect his sense of belonging.</p>
+      <p><span class="step-tag">2. Above the Water</span> On the surface, he quickly says it is “totally fine either way” while speaking fast and “staring at his sneakers.”</p>
+      <p><span class="step-tag">3. Below the Water</span> Beneath this quick concession lies a quiet anxiety about making mistakes in a second language; stepping back lets him avoid drawing attention to any slip while keeping peace with his classmates.</p>
+      <p><span class="step-tag">4. The Big Picture</span> Ultimately, this moment shows how fear of judgement and cultural insecurity can lead young people to hold back their voice, even when they have thoughtful ideas to contribute.</p>
+    </div>
+
+    <h2>二、 本周两次课实操练习</h2>
+    <p><strong>练习 1（第一次课 · 四步打草稿）：</strong> 选一个你熟悉的短场景或故事片段，先在脑子里过一遍四步，再写出一整段英文分析（L1 可写 4–5 句短句；L2/L3 建议 150–220 词）：</p>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+
+    <p><strong>练习 2（第二次课 · 闭环查漏与改写）：</strong> 读一遍自己写完的段落，把最不顺或逻辑最跳的一句话重写一遍：</p>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+
+    <div class="diag-box">
+      <strong>写完自诊（勾出她写整段时最容易出现的断层）：</strong>
+      <label><input type="checkbox" data-diag="logic_gap" /> 证据和后面的动机解释没有连上（像是两句各说各的话）</label>
+      <label><input type="checkbox" data-diag="missing_step" /> 漏掉了其中某一步（比如有开篇和证据，但缺了“水面之下”推演或结尾升华）</label>
+      <div class="diag-result" id="diag-result">尚未勾选卡点；完成练习后勾出最弱的一项即可。</div>
+    </div>
+
+    <div class="epistemic-box">
+      <strong>实证与教学提示：</strong> 完整段落不是把四句话硬拼在一起，而是每一步都在回答前一步留下的问题；如果中间少了一环，读者就会觉得论证“跳了一下”。
+    </div>
+  </main>
+
+  <script>
+    const levelKey = "cwcl_iceberg_level_v1";
+    const diagKey = "cwcl_iceberg_w5_diag_v1";
+
+    const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
+    const panels = {
+      L1: document.getElementById("panel-L1"),
+      L2: document.getElementById("panel-L2"),
+      L3: document.getElementById("panel-L3")
+    };
+    const diagBoxes = Array.from(document.querySelectorAll('.diag-box input[type="checkbox"]'));
+    const diagResult = document.getElementById("diag-result");
+
+    function applyLevel(lv) {
+      try { localStorage.setItem(levelKey, lv); } catch (e) {}
+      levelBtns.forEach(btn => btn.classList.toggle("active", btn.dataset.level === lv));
+      Object.keys(panels).forEach(k => panels[k].classList.toggle("active", k === lv));
+    }
+
+    function updateDiag() {
+      const selected = diagBoxes.filter(b => b.checked).map(b => b.dataset.diag);
+      try { localStorage.setItem(diagKey, JSON.stringify(selected)); } catch (e) {}
+      if (!selected.length) {
+        diagResult.textContent = "尚未勾选卡点；完成练习后勾出最弱的一项即可。";
+        return;
+      }
+      const msgs = [];
+      if (selected.includes("logic_gap")) {
+        msgs.push("建议在证据和解释之间加一句衔接：解释“这个具体动作/词为什么能说明这种心态”。");
+      }
+      if (selected.includes("missing_step")) {
+        msgs.push("建议按 1 → 2 → 3 → 4 逐句打标签核对，缺哪一步就先补齐哪一步，再追求词句华丽。");
+      }
+      diagResult.innerHTML = msgs.join("<br />");
+    }
+
+    levelBtns.forEach(btn => btn.addEventListener("click", () => applyLevel(btn.dataset.level)));
+    diagBoxes.forEach(b => b.addEventListener("change", updateDiag));
+
+    let initLv = "L1";
+    try { initLv = localStorage.getItem(levelKey) || "L1"; } catch (e) {}
+    applyLevel(initLv);
+
+    try {
+      const savedDiag = JSON.parse(localStorage.getItem(diagKey) || "[]");
+      diagBoxes.forEach(b => { b.checked = savedDiag.includes(b.dataset.diag); });
+    } catch (e) {}
+    updateDiag();
+
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+      document.getElementById("progress-bar").style.width = pct + "%";
+    });
+  </script>
+</body>
+</html>
