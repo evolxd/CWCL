@@ -182,7 +182,7 @@
 <body>
   <div id="progress-bar"></div>
   <main class="container">
-    <span class="source-badge">CWCL-ELA v1.1 · BC Curriculum Aligned · Adaptive Hub</span>
+    <span class="source-badge">CWCL-ELA v2.0 · BC Curriculum Aligned · Adaptive Hub</span>
     <h1>冰山透镜 8 周写作系统课程总控台</h1>
     <div class="subtitle">
       面向加拿大 BC 省 9–10 年级英文课程（Comprehend &amp; Connect / Create &amp; Communicate）· 兼顾移民学生双语脚手架、科学实证思维与自适应分层
@@ -225,18 +225,18 @@
       <div class="week-item">
         <input type="checkbox" data-week="w2" />
         <div class="week-body">
-          <div class="week-title">第 2 周：水面之上 —— 精准挑短证据与自然嵌入（Above the Water）</div>
-          <div class="week-desc">【短篇节选】挑出能证明动机的关键细节与短句，练习加拿大规范引用与去冗余剧情。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 2</div>
+          <div class="week-title"><a href="module-02-surface-evidence.html">第 2 周：水面之上 —— 精准挑短证据与自然嵌入（Above the Water）</a></div>
+          <div class="week-desc">【短文本裁剪】挑出能证明动机的关键短语与细节，避免整段照抄剧情或生硬堆砌引用。</div>
+          <div class="week-tag">已上线自适应课件 · Week 2</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w3" />
         <div class="week-body">
-          <div class="week-title">第 3 周：水面之下 —— 检验动机假设：恐惧、尊严与冲突（Below the Water）</div>
-          <div class="week-desc">【角色冲突】像做科学假设检验一样对照文本线索，拆解恐惧、自尊受损与两难选择。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 3</div>
+          <div class="week-title"><a href="module-03-subtext-desire.html">第 3 周：水面之下 —— 检验动机假设：恐惧、尊严与冲突（Below the Water）</a></div>
+          <div class="week-desc">【潜台词推演】像做科学假设检验一样对照细节，拆解恐惧、自尊防卫与内心两难。</div>
+          <div class="week-tag">已上线自适应课件 · Week 3</div>
         </div>
       </div>
 
@@ -294,7 +294,9 @@
   <script>
     const progressKey = "cwcl_iceberg_hub_progress_v1";
     const levelKey = "cwcl_iceberg_level_v1";
-    const diagKey = "cwcl_iceberg_w1_diag_v1";
+    const diagW1Key = "cwcl_iceberg_w1_diag_v1";
+    const diagW2Key = "cwcl_iceberg_w2_diag_v1";
+    const diagW3Key = "cwcl_iceberg_w3_diag_v1";
 
     const boxes = Array.from(document.querySelectorAll('#week-list input[type="checkbox"]'));
     const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
@@ -317,16 +319,23 @@
       renderRouteBanner(lv);
     }
 
+    function readArray(key) {
+      try { return JSON.parse(localStorage.getItem(key) || "[]"); } catch (e) { return []; }
+    }
+
     function renderRouteBanner(lv) {
-      let diag = [];
-      try { diag = JSON.parse(localStorage.getItem(diagKey) || "[]"); } catch (e) {}
+      const d1 = readArray(diagW1Key);
+      const d2 = readArray(diagW2Key);
+      const d3 = readArray(diagW3Key);
       let advice = "";
-      if (diag.includes("plot_only")) {
-        advice = "检测到第 1 周卡点【停留在剧情/动作复述】：建议当前保持 <strong>L1 脚手架</strong>，先用“表面动作 ≠ 深层原因”做 3 组对照改写。";
-      } else if (diag.includes("vague_motive")) {
-        advice = "检测到第 1 周卡点【深层动机太笼统】：建议结合具体情境追问“ta 怕失去什么/想保住什么”，再升入 <strong>L2</strong>。";
+      if (d3.includes("label_only") || d3.includes("over_guess")) {
+        advice = "检测到第 3 周潜台词卡点：建议留在 <a href=\"module-03-subtext-desire.html\" style=\"color: var(--accent); font-weight: 600;\">第 3 周课件</a> 补齐“情绪 → 作用/证据边界”练习，再向第 4 周推进。";
+      } else if (d2.includes("quote_dump") || d2.includes("off_hook")) {
+        advice = "检测到第 2 周证据卡点：建议先在 <a href=\"module-02-surface-evidence.html\" style=\"color: var(--accent); font-weight: 600;\">第 2 周课件</a> 练短语裁剪（每次只挑 1–4 个词），再进入第 3 周。";
+      } else if (d1.includes("plot_only") || d1.includes("vague_motive")) {
+        advice = "检测到第 1 周反差卡点：建议保持 <strong>L1 脚手架</strong>，先在 <a href=\"module-01-contrast-hook.html\" style=\"color: var(--accent); font-weight: 600;\">第 1 周课件</a> 练稳“表面动作 ≠ 深层原因”。";
       } else {
-        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。建议先进入 <a href="module-01-contrast-hook.html" style="color: var(--accent); font-weight: 600;">第 1 周课件</a> 完成 2 组反差开篇练习。`;
+        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。第 1–3 周课件已全部就绪，可按顺序逐周推进。`;
       }
       bannerEl.innerHTML = advice;
     }

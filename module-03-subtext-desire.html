@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第 3 周课件：水面之下——检验动机假设，深挖潜台词（BC ELA 9–10）</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --accent-soft: #eef6ff;
+      --border: #d0d7de;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg-paper);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.75;
+    }
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 999;
+      transition: width 0.12s linear;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    .nav-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+    .nav-top a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .nav-top a:hover { text-decoration: underline; }
+    .source-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 999px;
+      padding: 2px 10px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.66rem; line-height: 1.3; }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.94rem;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .level-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: #fafbfc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+    }
+    .level-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .level-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .tier-panel {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.93rem;
+    }
+    .tier-panel.active { display: block; }
+    h2 {
+      margin-top: 26px;
+      font-size: 1.2rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    .scene-card, .compare-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      background: #fafbfc;
+    }
+    .bad-tag {
+      display: inline-block;
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      padding: 1px 8px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .good-tag {
+      display: inline-block;
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      color: var(--accent);
+      padding: 1px 8px;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .drill-line {
+      border-bottom: 1px solid var(--border);
+      height: 28px;
+      margin: 8px 0 16px;
+    }
+    .diag-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 16px;
+      background: #ffffff;
+    }
+    .diag-box label {
+      display: block;
+      margin: 8px 0;
+      cursor: pointer;
+      font-size: 0.93rem;
+    }
+    .diag-result {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      font-size: 0.91rem;
+    }
+    .epistemic-box {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 8px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    @media print {
+      #progress-bar, .nav-top, .level-bar, .diag-box { display: none; }
+      body { background: #fff; padding: 0; }
+      .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <main class="container">
+    <div class="nav-top">
+      <a href="module-02-surface-evidence.html">← 返回第 2 周：水面之上</a>
+      <a href="course-hub.html">返回 8 周课程总控台 →</a>
+    </div>
+    <span class="source-badge">CWCL-ELA v2.0 · Week 3 · Below the Water (Subtext)</span>
+    <h1>第 3 周课件：水面之下——检验动机假设，深挖潜台词</h1>
+    <div class="subtitle">
+      Module 3: Testing Motivation Hypotheses &amp; Uncovering Subtext · 用“为什么 + 怕什么 + 想守住什么”把分析写深
+    </div>
+
+    <div class="level-bar">
+      <strong style="font-size: 0.87rem;">选择适合她的档位：</strong>
+      <button type="button" class="level-btn" data-level="L1">L1 脚手架版</button>
+      <button type="button" class="level-btn" data-level="L2">L2 标准进阶版</button>
+      <button type="button" class="level-btn" data-level="L3">L3 深度拔高版</button>
+    </div>
+
+    <div class="tier-panel" id="panel-L1">
+      <strong>L1 脚手架指引（先用中文把“怕什么”说出来，再连成英文）：</strong>
+      试着追问两遍“为什么”：他/她表面上在做什么？如果直接说真心话，会丢掉什么？
+      <div style="margin-top: 6px; font-family: Georgia, serif;">
+        Beneath this reaction, [Character] seems worried about [fear] and wants to [hidden goal].
+      </div>
+    </div>
+
+    <div class="tier-panel" id="panel-L2">
+      <strong>L2 标准进阶指引（对齐 BC 9–10 深度推断要求）：</strong>
+      不要只贴一个情绪标签（如 <em>angry</em> 或 <em>shy</em>），要解释“这个情绪或举动是怎么产生的、起到了什么作用”：
+      <div style="margin-top: 6px; font-family: Georgia, serif;">
+        However, beneath this [behaviour/exterior] lies a deep anxiety over [fear], as [Character] tries to protect [dignity/control/belonging].
+      </div>
+    </div>
+
+    <div class="tier-panel" id="panel-L3">
+      <strong>L3 深度拔高指引（冲击高阶延伸）：</strong>
+      点出角色内在需求的冲突（例如“想被接纳”与“怕暴露短板”拉扯），说明行为如何成为一种防卫策略。
+    </div>
+
+    <h2>一、 科学假设检验：怎样才算挖到了“水面之下”？</h2>
+    <p>
+      在科学推理里，提出一个解释后，不能只停留在“我觉得他很生气”，而要问：<strong>这个解释能不能把观察到的细节串起来？有没有更贴近情境的深层动因？</strong>
+      文学里的“水面之下（Subtext）”通常藏着几类常见力量：<strong>害怕丢脸/被否定、担心失去控制或地位、渴望归属与认可、或者夹在两难之间的防卫</strong>。
+    </p>
+
+    <h2>二、 浅层标签 vs. 潜台词推演对比</h2>
+    <div class="compare-box">
+      <span class="bad-tag">停留在表面情绪标签</span>
+      <div>Beneath this behaviour, Daniel is just shy and nervous in front of the class.</div>
+    </div>
+
+    <div class="compare-box">
+      <span class="good-tag">深挖动机与防卫逻辑（Below the Water）</span>
+      <div>Beneath this quick concession lies a quiet fear of sounding uncertain in a second language; agreeing fast lets him avoid spotlighting any mistake while keeping peace with his peers.</div>
+    </div>
+
+    <h2>三、 本周两次课实操练习</h2>
+    <p><strong>练习 1（第一次课 · 动机假设检验）：</strong> 针对第 2 周 Daniel 的场景，先写出一句你认为最合理的“水面之下”动机，再写一句：如果他其实是“怕被责怪”，这句假设为什么不如“怕出丑/想维持融洽”贴切？</p>
+    <div class="drill-line"></div>
+
+    <p><strong>练习 2（第二次课 · 潜台词推演句）：</strong> 接续你第 2 周挑出的证据，写 1–2 句分析“水面之下”的英文句子：</p>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+
+    <div class="diag-box">
+      <strong>写完自诊（勾出她这次挖潜台词时最容易卡住的一点）：</strong>
+      <label><input type="checkbox" data-diag="label_only" /> 只写了一个情绪词（如 nervous / mad），没有解释“为什么会有这个情绪”或“起到了什么作用”</label>
+      <label><input type="checkbox" data-diag="over_guess" /> 推得太远，编出了文本或情境里完全没有线索的 backstory</label>
+      <div class="diag-result" id="diag-result">尚未勾选卡点；完成练习后勾出最弱的一项即可。</div>
+    </div>
+
+    <div class="epistemic-box">
+      <strong>实证与教学提示：</strong> 文学分析允许合理推断，但推断必须像科学假说一样受限于已知证据——宁可把推论收紧一点、讲透一点，也不要脱离文本空想。
+    </div>
+  </main>
+
+  <script>
+    const levelKey = "cwcl_iceberg_level_v1";
+    const diagKey = "cwcl_iceberg_w3_diag_v1";
+
+    const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
+    const panels = {
+      L1: document.getElementById("panel-L1"),
+      L2: document.getElementById("panel-L2"),
+      L3: document.getElementById("panel-L3")
+    };
+    const diagBoxes = Array.from(document.querySelectorAll('.diag-box input[type="checkbox"]'));
+    const diagResult = document.getElementById("diag-result");
+
+    function applyLevel(lv) {
+      try { localStorage.setItem(levelKey, lv); } catch (e) {}
+      levelBtns.forEach(btn => btn.classList.toggle("active", btn.dataset.level === lv));
+      Object.keys(panels).forEach(k => panels[k].classList.toggle("active", k === lv));
+    }
+
+    function updateDiag() {
+      const selected = diagBoxes.filter(b => b.checked).map(b => b.dataset.diag);
+      try { localStorage.setItem(diagKey, JSON.stringify(selected)); } catch (e) {}
+      if (!selected.length) {
+        diagResult.textContent = "尚未勾选卡点；完成练习后勾出最弱的一项即可。";
+        return;
+      }
+      const msgs = [];
+      if (selected.includes("label_only")) {
+        msgs.push("建议在情绪词后面补一句 because / which allows them to...，把“是什么情绪”变成“在起什么作用”。");
+      }
+      if (selected.includes("over_guess")) {
+        msgs.push("建议退回一步检查：这句话里的哪个词能直接从刚才看到的细节里推出？删掉没有依据的猜测。");
+      }
+      diagResult.innerHTML = msgs.join("<br />");
+    }
+
+    levelBtns.forEach(btn => btn.addEventListener("click", () => applyLevel(btn.dataset.level)));
+    diagBoxes.forEach(b => b.addEventListener("change", updateDiag));
+
+    let initLv = "L1";
+    try { initLv = localStorage.getItem(levelKey) || "L1"; } catch (e) {}
+    applyLevel(initLv);
+
+    try {
+      const savedDiag = JSON.parse(localStorage.getItem(diagKey) || "[]");
+      diagBoxes.forEach(b => { b.checked = savedDiag.includes(b.dataset.diag); });
+    } catch (e) {}
+    updateDiag();
+
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+      document.getElementById("progress-bar").style.width = pct + "%";
+    });
+  </script>
+</body>
+</html>
