@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>第 7 周课件：多段分析与跨文本视角比较（BC ELA 9–10）</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --card: #ffffff;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --accent-soft: #eef6ff;
+      --border: #d0d7de;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 64px;
+      background: var(--bg-paper);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.75;
+    }
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      background: var(--accent);
+      z-index: 999;
+      transition: width 0.12s linear;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 36px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+    .nav-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+    .nav-top a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .nav-top a:hover { text-decoration: underline; }
+    .source-badge {
+      display: inline-block;
+      font-size: 0.82rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 999px;
+      padding: 2px 10px;
+      margin-bottom: 10px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.66rem; line-height: 1.3; }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.94rem;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .level-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: #fafbfc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+    }
+    .level-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .level-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .tier-panel {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.93rem;
+    }
+    .tier-panel.active { display: block; }
+    h2 {
+      margin-top: 26px;
+      font-size: 1.2rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    .outline-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 12px 0;
+      background: #fafbfc;
+    }
+    .drill-line {
+      border-bottom: 1px solid var(--border);
+      height: 28px;
+      margin: 8px 0 16px;
+    }
+    .diag-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 16px;
+      background: #ffffff;
+    }
+    .diag-box label {
+      display: block;
+      margin: 8px 0;
+      cursor: pointer;
+      font-size: 0.93rem;
+    }
+    .diag-result {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      font-size: 0.91rem;
+    }
+    .epistemic-box {
+      margin-top: 22px;
+      padding: 14px 18px;
+      border-radius: 8px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    @media print {
+      #progress-bar, .nav-top, .level-bar, .diag-box { display: none; }
+      body { background: #fff; padding: 0; }
+      .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <main class="container">
+    <div class="nav-top">
+      <a href="module-06-style-syntax.html">← 返回第 6 周：句式升级</a>
+      <a href="module-08-timed-sprint.html">前往第 8 周：限时实战 →</a>
+    </div>
+    <span class="source-badge">CWCL-ELA v2.0 · Week 7 · Multi-Paragraph &amp; Comparison</span>
+    <h1>第 7 周课件：多段分析与跨文本视角比较</h1>
+    <div class="subtitle">
+      Module 7: Structuring Multi-Paragraph Analysis &amp; Comparing Perspectives · 从“写好一段”升级到“多段围着同一个核心论点推进”
+    </div>
+
+    <div class="level-bar">
+      <strong style="font-size: 0.87rem;">选择适合她的档位：</strong>
+      <button type="button" class="level-btn" data-level="L1">L1 脚手架版</button>
+      <button type="button" class="level-btn" data-level="L2">L2 标准进阶版</button>
+      <button type="button" class="level-btn" data-level="L3">L3 深度拔高版</button>
+    </div>
+
+    <div class="tier-panel" id="panel-L1">
+      <strong>L1 脚手架指引（先搭两段骨架：第 1 段写人物 A，第 2 段写人物 B 或另一幕）：</strong>
+      两段不必写得很长，每段只要完成“表层现象 + 隐藏动机”即可，重点是两段都在回答同一个中心问题。
+    </div>
+
+    <div class="tier-panel" id="panel-L2">
+      <strong>L2 标准进阶指引（对齐 BC 9–10 多段分析与结构连贯要求）：</strong>
+      列出总论点（Thesis）与两个分论点主题句（Topic Sentences），第二段开头用对比或递进衔接词（如 <em>Whereas..., ... / In contrast to..., ...</em>）呼应第一段。
+    </div>
+
+    <div class="tier-panel" id="panel-L3">
+      <strong>L3 深度拔高指引（冲击高阶延伸）：</strong>
+      比较两个角色或两个场景在“防御方式”上的异同（例如一个选择退让保平安，另一个选择强硬压制保控制），说明它们如何共同指向同一主题。
+    </div>
+
+    <h2>一、 多段写作最怕什么？“各写各的，没有主干”</h2>
+    <p>
+      写多段分析时，常见的问题是第一段讲一个点、第二段换了一个完全不相关的想法，整篇像几张拼起来的散纸。
+      在科学论证和 BC 省英文写作里，<strong>多段结构就像树干与分枝</strong>：中心论点是树干，每一段的主题句是分枝，分枝必须稳稳长在树干上。
+    </p>
+
+    <h2>二、 双段对比骨架示例</h2>
+    <div class="outline-box">
+      <p><strong>中心论点（Thesis）：</strong> When facing pressure or uncertainty, individuals often mask their real vulnerabilities—some through quiet retreat, and others through forceful control.</p>
+      <p><strong>主体段 1 主题句（Retreat / 退让型）：</strong> In group settings, a speaker who agrees too quickly may be hiding language anxiety and protecting social belonging rather than showing indifference.</p>
+      <p><strong>主体段 2 主题句（Control / 控制型）：</strong> Conversely, a figure who reacts with sudden anger or rigid demands may be masking fear of losing authority or control.</p>
+    </div>
+
+    <h2>三、 本周两次课实操练习</h2>
+    <p><strong>练习 1（第一次课 · 列双段大纲）：</strong> 写出一句总论点，并列出主体段 1 与主体段 2 的核心分析角度（可用中文先理顺）：</p>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+
+    <p><strong>练习 2（第二次课 · 写两段主题句）：</strong> 写出两句英文 Topic Sentences，让第二句与第一句形成清晰的对比或递进关系：</p>
+    <div class="drill-line"></div>
+    <div class="drill-line"></div>
+
+    <div class="diag-box">
+      <strong>写完自诊（勾出她规划多段时最容易卡住的一点）：</strong>
+      <label><input type="checkbox" data-diag="drift_thesis" /> 写着写着跑题了，后面的段落和开头想论证的核心点对不上</label>
+      <label><input type="checkbox" data-diag="abrupt_shift" /> 段落之间跳得太硬，缺少对比或递进的过渡衔接</label>
+      <div class="diag-result" id="diag-result">尚未勾选卡点；完成练习后勾出最弱的一项即可。</div>
+    </div>
+
+    <div class="epistemic-box">
+      <strong>实证与教学提示：</strong> 多段比较不是简单罗列“A 怎么样、B 怎么样”，而是要说清楚“放在一起看，它们共同说明了什么”。
+    </div>
+  </main>
+
+  <script>
+    const levelKey = "cwcl_iceberg_level_v1";
+    const diagKey = "cwcl_iceberg_w7_diag_v1";
+
+    const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
+    const panels = {
+      L1: document.getElementById("panel-L1"),
+      L2: document.getElementById("panel-L2"),
+      L3: document.getElementById("panel-L3")
+    };
+    const diagBoxes = Array.from(document.querySelectorAll('.diag-box input[type="checkbox"]'));
+    const diagResult = document.getElementById("diag-result");
+
+    function applyLevel(lv) {
+      try { localStorage.setItem(levelKey, lv); } catch (e) {}
+      levelBtns.forEach(btn => btn.classList.toggle("active", btn.dataset.level === lv));
+      Object.keys(panels).forEach(k => panels[k].classList.toggle("active", k === lv));
+    }
+
+    function updateDiag() {
+      const selected = diagBoxes.filter(b => b.checked).map(b => b.dataset.diag);
+      try { localStorage.setItem(diagKey, JSON.stringify(selected)); } catch (e) {}
+      if (!selected.length) {
+        diagResult.textContent = "尚未勾选卡点；完成练习后勾出最弱的一项即可。";
+        return;
+      }
+      const msgs = [];
+      if (selected.includes("drift_thesis")) {
+        msgs.push("建议先用一句话定死中心问题，写每段主题句前都问一句：这段话是在回答这个问题的哪一面？");
+      }
+      if (selected.includes("abrupt_shift")) {
+        msgs.push("建议在第二段第一句用 Whereas / By contrast / While... 把两者的差异或呼应点先亮出来。");
+      }
+      diagResult.innerHTML = msgs.join("<br />");
+    }
+
+    levelBtns.forEach(btn => btn.addEventListener("click", () => applyLevel(btn.dataset.level)));
+    diagBoxes.forEach(b => b.addEventListener("change", updateDiag));
+
+    let initLv = "L1";
+    try { initLv = localStorage.getItem(levelKey) || "L1"; } catch (e) {}
+    applyLevel(initLv);
+
+    try {
+      const savedDiag = JSON.parse(localStorage.getItem(diagKey) || "[]");
+      diagBoxes.forEach(b => { b.checked = savedDiag.includes(b.dataset.diag); });
+    } catch (e) {}
+    updateDiag();
+
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+      document.getElementById("progress-bar").style.width = pct + "%";
+    });
+  </script>
+</body>
+</html>

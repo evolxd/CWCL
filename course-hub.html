@@ -261,27 +261,27 @@
       <div class="week-item">
         <input type="checkbox" data-week="w6" />
         <div class="week-body">
-          <div class="week-title">第 6 周：句式升级与加拿大规范润色（Style &amp; Conventions）</div>
+          <div class="week-title"><a href="module-06-style-syntax.html">第 6 周：句式升级与加拿大规范润色（Style &amp; Conventions）</a></div>
           <div class="week-desc">【语言质感】打破单一短句循环，强化对比句、让步转折、精准动词与 Canadian spelling 自检。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 6</div>
+          <div class="week-tag">已上线自适应课件 · Week 6</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w7" />
         <div class="week-body">
-          <div class="week-title">第 7 周：多段分析与跨文本视角比较</div>
+          <div class="week-title"><a href="module-07-multi-paragraph.html">第 7 周：多段分析与跨文本视角比较</a></div>
           <div class="week-desc">【结构扩展】组织多段论点与自然过渡，比较不同角色或文本视角下的动机差异。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 7</div>
+          <div class="week-tag">已上线自适应课件 · Week 7</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w8" />
         <div class="week-body">
-          <div class="week-title">第 8 周：25 分钟限时实战与个人错题档案</div>
+          <div class="week-title"><a href="module-08-timed-sprint.html">第 8 周：25 分钟限时实战与个人错题档案</a></div>
           <div class="week-desc">【综合通关】模拟限时写作任务，对照自检清单复盘高频卡点并形成个人冲刺清单。</div>
-          <div class="week-tag" style="color: var(--muted);">排期中 · Week 8</div>
+          <div class="week-tag">已上线自适应课件 · Week 8</div>
         </div>
       </div>
     </div>
@@ -299,6 +299,8 @@
     const diagW3Key = "cwcl_iceberg_w3_diag_v1";
     const diagW4Key = "cwcl_iceberg_w4_diag_v1";
     const diagW5Key = "cwcl_iceberg_w5_diag_v1";
+    const diagW6Key = "cwcl_iceberg_w6_diag_v1";
+    const diagW7Key = "cwcl_iceberg_w7_diag_v1";
 
     const boxes = Array.from(document.querySelectorAll('#week-list input[type="checkbox"]'));
     const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
@@ -331,8 +333,14 @@
       const d3 = readArray(diagW3Key);
       const d4 = readArray(diagW4Key);
       const d5 = readArray(diagW5Key);
+      const d6 = readArray(diagW6Key);
+      const d7 = readArray(diagW7Key);
       let advice = "";
-      if (d5.includes("logic_gap") || d5.includes("missing_step")) {
+      if (d7.includes("drift_thesis") || d7.includes("abrupt_shift")) {
+        advice = "检测到第 7 周多段结构卡点：建议先在 <a href=\"module-07-multi-paragraph.html\" style=\"color: var(--accent); font-weight: 600;\">第 7 周课件</a> 对齐中心论点与段落过渡，再进入 <a href=\"module-08-timed-sprint.html\" style=\"color: var(--accent); font-weight: 600;\">第 8 周限时实战</a>。";
+      } else if (d6.includes("choppy_syntax") || d6.includes("conventions_slip")) {
+        advice = "检测到第 6 周句式/规范卡点：建议在 <a href=\"module-06-style-syntax.html\" style=\"color: var(--accent); font-weight: 600;\">第 6 周课件</a> 练让步/转折合并与加式拼写扫雷，再推进多段写作。";
+      } else if (d5.includes("logic_gap") || d5.includes("missing_step")) {
         advice = "检测到第 5 周整段闭环卡点：建议留在 <a href=\"module-05-full-paragraph.html\" style=\"color: var(--accent); font-weight: 600;\">第 5 周课件</a> 逐句核对 1→2→3→4 衔接，再进入第 6 周句式升级。";
       } else if (d4.includes("vague_slogan") || d4.includes("stuck_character")) {
         advice = "检测到第 4 周宏观升华卡点：建议先在 <a href=\"module-04-big-picture.html\" style=\"color: var(--accent); font-weight: 600;\">第 4 周课件</a> 把空洞口号改写成“情境 + 机制 + 普遍规律”，再拼整段。";
@@ -343,7 +351,7 @@
       } else if (d1.includes("plot_only") || d1.includes("vague_motive")) {
         advice = "检测到第 1 周反差卡点：建议保持 <strong>L1 脚手架</strong>，先在 <a href=\"module-01-contrast-hook.html\" style=\"color: var(--accent); font-weight: 600;\">第 1 周课件</a> 练稳“表面动作 ≠ 深层原因”。";
       } else {
-        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。第 1–5 周课件已全部就绪，可按顺序逐周推进。`;
+        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。全套第 1–8 周自适应课件已全部就绪，可按顺序推进或直达 <a href=\"module-08-timed-sprint.html\" style=\"color: var(--accent); font-weight: 600;\">第 8 周限时实战</a>。`;
       }
       bannerEl.innerHTML = advice;
     }
