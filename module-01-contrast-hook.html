@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>第 1 周课件：告别剧情复述，建立冰山反差 | Week 1 Contrast Hook</title>
+  <title>第 1 周课件：观察事实 vs. 剧情复述，建立冰山反差（BC ELA 9–10）</title>
   <style>
     :root {
       --bg-paper: #FAF8F5;
@@ -50,11 +50,7 @@
       font-size: 0.9rem;
       margin-bottom: 14px;
     }
-    .nav-top a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
+    .nav-top a { color: var(--accent); text-decoration: none; font-weight: 600; }
     .nav-top a:hover { text-decoration: underline; }
     .source-badge {
       display: inline-block;
@@ -66,21 +62,57 @@
       padding: 2px 10px;
       margin-bottom: 10px;
     }
-    h1 { margin: 0 0 8px; font-size: 1.68rem; line-height: 1.3; }
+    h1 { margin: 0 0 8px; font-size: 1.66rem; line-height: 1.3; }
     .subtitle {
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       padding-bottom: 16px;
-      margin-bottom: 22px;
+      margin-bottom: 18px;
       border-bottom: 1px solid var(--border);
     }
+    .level-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: #fafbfc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 14px;
+      margin-bottom: 18px;
+    }
+    .level-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 5px 11px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+    .level-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .tier-panel {
+      display: none;
+      background: var(--accent-soft);
+      border: 1px solid #b6e3ff;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 0.93rem;
+    }
+    .tier-panel.active { display: block; }
     h2 {
-      margin-top: 28px;
-      font-size: 1.22rem;
+      margin-top: 26px;
+      font-size: 1.2rem;
       border-left: 4px solid var(--accent);
       padding-left: 12px;
     }
-    .compare-box {
+    .scene-card, .compare-box {
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 14px 16px;
@@ -110,8 +142,28 @@
     }
     .drill-line {
       border-bottom: 1px solid var(--border);
-      height: 30px;
-      margin: 8px 0 18px;
+      height: 28px;
+      margin: 8px 0 16px;
+    }
+    .diag-box {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-top: 16px;
+      background: #ffffff;
+    }
+    .diag-box label {
+      display: block;
+      margin: 8px 0;
+      cursor: pointer;
+      font-size: 0.93rem;
+    }
+    .diag-result {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      font-size: 0.91rem;
     }
     .epistemic-box {
       margin-top: 22px;
@@ -119,10 +171,10 @@
       border-radius: 8px;
       background: var(--bg-paper);
       border: 1px solid var(--border);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
     @media print {
-      #progress-bar, .nav-top { display: none; }
+      #progress-bar, .nav-top, .level-bar, .diag-box { display: none; }
       body { background: #fff; padding: 0; }
       .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
     }
@@ -133,48 +185,134 @@
   <main class="container">
     <div class="nav-top">
       <a href="course-hub.html">← 返回 8 周课程总控台</a>
-      <a href="iceberg-lens-study-guide.html">查阅完整讲义</a>
+      <a href="iceberg-lens-study-guide.html">查阅完整总纲讲义</a>
     </div>
-    <span class="source-badge">CWCL · Week 1 of 8 · Contrast Hook</span>
-    <h1>第 1 周课件：告别剧情复述，建立“冰山反差”</h1>
+    <span class="source-badge">CWCL-ELA v1.1 · Week 1 · BC Comprehend &amp; Create</span>
+    <h1>第 1 周课件：观察事实 vs. 剧情复述，建立“冰山反差”</h1>
     <div class="subtitle">
-      Module 1: Moving Beyond Plot Summary to a Contrast Hook · 建议训练时长：每次 35 分钟（每周 2 次）
+      Module 1: Observation vs. Plot Summary &amp; Contrast Hook · 先用贴近生活的短场景降难，再推向文学分析
     </div>
 
-    <h2>一、 为什么第一句话决定段落高度？</h2>
+    <div class="level-bar">
+      <strong style="font-size: 0.87rem;">选择适合她的档位：</strong>
+      <button type="button" class="level-btn" data-level="L1">L1 脚手架版</button>
+      <button type="button" class="level-btn" data-level="L2">L2 标准进阶版</button>
+      <button type="button" class="level-btn" data-level="L3">L3 深度拔高版</button>
+    </div>
+
+    <div class="tier-panel" id="panel-L1">
+      <strong>L1 脚手架指引（适合英文基础一般、刚接触分析写作）：</strong>
+      先用中文把“表面上看起来怎样”和“心里其实在怕什么/想要什么”想清楚，再用下面这句短模板填空：
+      <div style="margin-top: 6px; font-family: Georgia, serif;">
+        In this moment, [Character]’s action is not just about [surface action], but about [hidden fear or goal].
+      </div>
+    </div>
+
+    <div class="tier-panel" id="panel-L2">
+      <strong>L2 标准进阶指引（对齐 BC 9–10 常规优秀表现）：</strong>
+      第一句必须同时亮出“表层解释”与“深层驱动力”，不写笼统评价（如 <em>very sad</em> 或 <em>bad</em>），改用具体心理动因：
+      <div style="margin-top: 6px; font-family: Georgia, serif;">
+        [Character]’s [action/behaviour] is not merely driven by [surface reason], but by a deep fear of [fear] and a desire to [hidden goal].
+      </div>
+    </div>
+
+    <div class="tier-panel" id="panel-L3">
+      <strong>L3 深度拔高指引（冲击高阶延伸）：</strong>
+      在反差句中直接点出“表层合理化借口”与“内在身份/关系张力”的冲突，为后续引入文本证据留出论证空间。
+    </div>
+
+    <h2>一、 科学认知与 BC 课纲视角：为什么“反差”是分析的起点？</h2>
     <p>
-      很多学生写文学分析时，第一句就在讲“发生了什么事”。老师读完只觉得这是故事梗概（Plot Summary），而不是分析（Analysis）。
-      <strong>Contrast Hook（反差开篇）</strong>的做法是先指出表面上看似如此，再转折到真正驱动人物的深层原因。
+      在科学观察与 BC 省英文课程（<em>Comprehend and Connect</em> / <em>Create and Communicate</em>）中，<strong>“看到什么发生了”只是第一步</strong>；
+      真正有深度的阅读与写作，是提出可检验的解释：<strong>为什么一个人会做出这种选择，而另一种选择被他回避了？</strong>
+      如果第一句只写“他关上门走了”，那只是剧情复述（Plot Summary）；一旦写成“他看似是在赶时间出门，实则是在回避正面争执”，分析就真正开始了。
     </p>
 
-    <h2>二、 错例与高分句对比</h2>
-    <div class="compare-box">
-      <span class="bad-tag">常见停留在剧情复述的写法</span>
-      <div>In <em>Lord of the Flies</em>, Jack paints his face and goes hunting with the boys.</div>
-      <div style="color: var(--muted); font-size: 0.9rem; margin-top: 4px;">问题：只陈述动作，没有提出任何值得论证的分析观点。</div>
+    <h2>二、 生活短场景起步（降低语言门槛，先练思维）</h2>
+    <div class="scene-card">
+      <strong>短场景（Newcomer Teen at Lunch）：</strong>
+      Leo arrived in Canada three years ago. During group discussion in English class, he smiles politely, says “I’m fine with whatever,” and lets others pick the topic—even though he already has a clear idea in his notebook.
     </div>
 
     <div class="compare-box">
-      <span class="good-tag">冰山反差开篇（Contrast Hook）</span>
-      <div>In <em>Lord of the Flies</em>, Jack’s obsession with hunting and painting his face is not driven by hunger, but by a deep fear of losing power and a desire to escape moral accountability.</div>
-      <div style="color: var(--muted); font-size: 0.9rem; margin-top: 4px;">亮点：用 <strong>not driven by X, but by Y</strong> 立刻把读者带入深层动机。</div>
+      <span class="bad-tag">停留在剧情复述（Plot Summary）</span>
+      <div>Leo smiles in English class and says he is fine with whatever the group picks.</div>
+    </div>
+
+    <div class="compare-box">
+      <span class="good-tag">冰山反差开篇（Contrast Hook · 加拿大拼写 behaviour）</span>
+      <div>Leo’s quiet agreement in group work is not simply easygoing behaviour, but a careful effort to avoid language embarrassment and protect his sense of belonging.</div>
     </div>
 
     <h2>三、 本周两次课实操练习</h2>
-    <p><strong>练习 1（课次 1 · 改写练习）：</strong> 选一个你熟悉的故事或电影角色，写出他/她表面上在做的事，以及你认为真正驱动他/她的深层原因：</p>
+    <p><strong>练习 1（第一次课 · 15 分钟）：</strong> 针对上面 Leo 的短场景，先用中文写一句话说明他“表面像什么”与“心里真正顾虑什么”：</p>
+    <div class="drill-line"></div>
+
+    <p><strong>练习 2（第二次课 · 20 分钟）：</strong> 选一个你或身边人经历过的真实小冲突（或正在读的故事片段），写出一句英文 Contrast Hook：</p>
     <div class="drill-line"></div>
     <div class="drill-line"></div>
 
-    <p><strong>练习 2（课次 2 · 句型套用）：</strong> 套用 <code>not driven by [surface reason], but by [hidden fear/desire]</code> 写出两句完整的英文 Contrast Hook：</p>
-    <div class="drill-line"></div>
-    <div class="drill-line"></div>
+    <div class="diag-box">
+      <strong>写完自诊（勾选她这次最容易卡住的一点，系统将自动更新推荐）：</strong>
+      <label><input type="checkbox" data-diag="plot_only" /> 只写了“发生了什么事”，没有写出“表面看似 X，其实是因为 Y”</label>
+      <label><input type="checkbox" data-diag="vague_motive" /> 写出的原因比较空泛，还没落到具体的“怕什么”或“想要什么”</label>
+      <div class="diag-result" id="diag-result">尚未勾选卡点；完成练习后勾出最弱的一项即可。</div>
+    </div>
 
     <div class="epistemic-box">
-      <strong>家长陪练提示：</strong> 陪读时只需问她一句——“这句话是在讲<strong>事情经过</strong>，还是在点出<strong>背后原因</strong>？”让她自己改顺，不必急着代写。
+      <strong>实证与教学提示：</strong> 动机推论必须建立在观察到的行为线索之上；当线索不足时，坦诚“目前证据只能支持哪一层推论”比硬编更符合科学思维与学术规范。
     </div>
   </main>
 
   <script>
+    const levelKey = "cwcl_iceberg_level_v1";
+    const diagKey = "cwcl_iceberg_w1_diag_v1";
+
+    const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
+    const panels = {
+      L1: document.getElementById("panel-L1"),
+      L2: document.getElementById("panel-L2"),
+      L3: document.getElementById("panel-L3")
+    };
+    const diagBoxes = Array.from(document.querySelectorAll('.diag-box input[type="checkbox"]'));
+    const diagResult = document.getElementById("diag-result");
+
+    function applyLevel(lv) {
+      try { localStorage.setItem(levelKey, lv); } catch (e) {}
+      levelBtns.forEach(btn => btn.classList.toggle("active", btn.dataset.level === lv));
+      Object.keys(panels).forEach(k => panels[k].classList.toggle("active", k === lv));
+    }
+
+    function updateDiag() {
+      const selected = diagBoxes.filter(b => b.checked).map(b => b.dataset.diag);
+      try { localStorage.setItem(diagKey, JSON.stringify(selected)); } catch (e) {}
+      if (!selected.length) {
+        diagResult.textContent = "尚未勾选卡点；完成练习后勾出最弱的一项即可。";
+        return;
+      }
+      const msgs = [];
+      if (selected.includes("plot_only")) {
+        msgs.push("建议下次先在纸上画一条竖线：左边写“表面动作”，右边写“反面真实原因”，再用 not X, but Y 连起来。");
+      }
+      if (selected.includes("vague_motive")) {
+        msgs.push("建议多问一句“如果直接说出来，ta 担心会丢掉什么（面子、认可、安全感、主动权）？”，把抽象词收紧到具体心理动因。");
+      }
+      diagResult.innerHTML = msgs.join("<br />");
+    }
+
+    levelBtns.forEach(btn => btn.addEventListener("click", () => applyLevel(btn.dataset.level)));
+    diagBoxes.forEach(b => b.addEventListener("change", updateDiag));
+
+    let initLv = "L1";
+    try { initLv = localStorage.getItem(levelKey) || "L1"; } catch (e) {}
+    applyLevel(initLv);
+
+    try {
+      const savedDiag = JSON.parse(localStorage.getItem(diagKey) || "[]");
+      diagBoxes.forEach(b => { b.checked = savedDiag.includes(b.dataset.diag); });
+    } catch (e) {}
+    updateDiag();
+
     window.addEventListener("scroll", () => {
       const h = document.documentElement.scrollHeight - window.innerHeight;
       const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;

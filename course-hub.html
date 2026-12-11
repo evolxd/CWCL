@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>冰山透镜 8 周写作系统课程总控台 | Iceberg Lens Course Hub</title>
+  <title>冰山透镜 8 周写作系统课程总控台（BC ELA 9–10 自适应版）</title>
   <style>
     :root {
       --bg-paper: #FAF8F5;
@@ -55,22 +55,56 @@
     }
     h1 {
       margin: 0 0 8px;
-      font-size: 1.72rem;
+      font-size: 1.68rem;
       line-height: 1.3;
     }
     .subtitle {
       color: var(--muted);
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       padding-bottom: 16px;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       border-bottom: 1px solid var(--border);
     }
-    .hero-card {
+    .level-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      background: #fafbfc;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-bottom: 16px;
+    }
+    .level-btn {
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .level-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+    .route-banner {
       background: var(--accent-soft);
       border: 1px solid #b6e3ff;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 20px;
+      font-size: 0.92rem;
+    }
+    .hero-card {
+      background: #fafbfc;
+      border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 16px 18px;
-      margin-bottom: 22px;
+      padding: 14px 16px;
+      margin-bottom: 18px;
     }
     .hero-card a {
       color: var(--accent);
@@ -85,9 +119,9 @@
       background: #fafbfc;
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 12px 16px;
-      margin-bottom: 20px;
-      font-size: 0.94rem;
+      padding: 10px 16px;
+      margin-bottom: 18px;
+      font-size: 0.92rem;
     }
     .week-list {
       display: flex;
@@ -112,7 +146,7 @@
     .week-body { flex: 1; }
     .week-title {
       font-weight: 700;
-      font-size: 1.02rem;
+      font-size: 1.01rem;
       margin-bottom: 4px;
     }
     .week-title a {
@@ -122,7 +156,7 @@
     .week-title a:hover { color: var(--accent); text-decoration: underline; }
     .week-desc {
       color: var(--muted);
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       margin-bottom: 6px;
     }
     .week-tag {
@@ -136,10 +170,10 @@
       border-radius: 8px;
       background: var(--bg-paper);
       border: 1px solid var(--border);
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
     @media print {
-      #progress-bar { display: none; }
+      #progress-bar, .level-bar { display: none; }
       body { background: #fff; padding: 0; }
       .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
     }
@@ -148,133 +182,180 @@
 <body>
   <div id="progress-bar"></div>
   <main class="container">
-    <span class="source-badge">CWCL · Grade 9–10 ELA · 8-Week System</span>
-    <h1>冰山透镜文学写作系统课程总控台</h1>
+    <span class="source-badge">CWCL-ELA v1.1 · BC Curriculum Aligned · Adaptive Hub</span>
+    <h1>冰山透镜 8 周写作系统课程总控台</h1>
     <div class="subtitle">
-      The Iceberg Lens Writing Curriculum Hub · 每周 2 次（每次 30–40 分钟），从“复述剧情”稳步走向加拿大高中 9–10 年级优秀水准
+      面向加拿大 BC 省 9–10 年级英文课程（Comprehend &amp; Connect / Create &amp; Communicate）· 兼顾移民学生双语脚手架、科学实证思维与自适应分层
+    </div>
+
+    <div class="level-bar">
+      <strong style="font-size: 0.88rem;">当前学习档位：</strong>
+      <button type="button" class="level-btn" data-level="L1">L1 脚手架（降难稳基）</button>
+      <button type="button" class="level-btn" data-level="L2">L2 标准进阶（常规达标）</button>
+      <button type="button" class="level-btn" data-level="L3">L3 深度拔高（冲击高分）</button>
+    </div>
+
+    <div class="route-banner" id="route-banner">
+      正在读取本地学习状态与推荐路径……
     </div>
 
     <div class="hero-card">
       <strong>核心总纲讲义：</strong>
       <a href="iceberg-lens-study-guide.html">打开《冰山透镜文学分析讲义（完整中英对照版）》</a>
-      <div style="color: var(--muted); font-size: 0.9rem; margin-top: 4px;">
-        先熟悉四步骨架、10 组句型模板与名著示范，再按下方 8 周课件逐周刻意练习。
+      <div style="color: var(--muted); font-size: 0.89rem; margin-top: 4px;">
+        先熟悉四步骨架、10 组双语模板与经典示范，再按下方 8 周阶梯课件逐周推进。
       </div>
     </div>
 
     <div class="stats-bar">
       <span>课程完成进度：<strong id="done-count">0 / 8</strong> 周</span>
-      <span id="status-note" style="color: var(--muted);">勾选下方周次即可自动保存</span>
+      <span id="status-note" style="color: var(--muted);">勾选周次与档位会自动保存</span>
     </div>
 
     <div class="week-list" id="week-list">
       <div class="week-item">
         <input type="checkbox" data-week="w1" />
         <div class="week-body">
-          <div class="week-title"><a href="module-01-contrast-hook.html">第 1 周：告别剧情复述 —— 建立“冰山反差”（Contrast Hook）</a></div>
-          <div class="week-desc">区分“发生了什么”与“意味着什么”，用反差对比写出抓人且有深度的开篇句。</div>
-          <div class="week-tag">已上线课件 · Week 1</div>
+          <div class="week-title"><a href="module-01-contrast-hook.html">第 1 周：观察事实 vs. 剧情复述 —— 建立“冰山反差”（Contrast Hook）</a></div>
+          <div class="week-desc">【生活短场景起步】区分“发生了什么”与“潜藏着什么动机”，用反差对比写出第一句分析论点。</div>
+          <div class="week-tag">已上线自适应课件 · Week 1</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w2" />
         <div class="week-body">
-          <div class="week-title">第 2 周：水面之上 —— 精准挑证据与自然嵌入（Above the Water）</div>
-          <div class="week-desc">挑短而准的文本细节与短句，避免整段复述剧情，把证据自然融进句子。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 2</div>
+          <div class="week-title">第 2 周：水面之上 —— 精准挑短证据与自然嵌入（Above the Water）</div>
+          <div class="week-desc">【短篇节选】挑出能证明动机的关键细节与短句，练习加拿大规范引用与去冗余剧情。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 2</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w3" />
         <div class="week-body">
-          <div class="week-title">第 3 周：水面之下 —— 挖出恐惧、尊严与真实动机（Below the Water）</div>
-          <div class="week-desc">顺着人物行为往下潜入潜台词，辨析恐惧、不安全感、控制欲与两难处境。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 3</div>
+          <div class="week-title">第 3 周：水面之下 —— 检验动机假设：恐惧、尊严与冲突（Below the Water）</div>
+          <div class="week-desc">【角色冲突】像做科学假设检验一样对照文本线索，拆解恐惧、自尊受损与两难选择。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 3</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w4" />
         <div class="week-body">
-          <div class="week-title">第 4 周：宏观升华 —— 从人物走向主题与人性（The Big Picture）</div>
-          <div class="week-desc">把单个场景连接到作者意图与人性/社会规律，避免空洞口号与套话堆砌。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 4</div>
+          <div class="week-title">第 4 周：宏观升华 —— 从单点证据走向主题与人性（The Big Picture）</div>
+          <div class="week-desc">【文本与世界连接】把人物心理连接到作者意图与人性/社会规律，杜绝空洞口号。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 4</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w5" />
         <div class="week-body">
-          <div class="week-title">第 5 周：完整分析段成型 —— 四步闭环独立写作</div>
-          <div class="week-desc">独立完成 150–220 词完整文学分析段落，逐句核对逻辑推演是否闭环。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 5</div>
+          <div class="week-title">第 5 周：完整分析段成型 —— 四步逻辑闭环训练</div>
+          <div class="week-desc">【单段完整输出】独立完成 150–220 词文学分析段，检查证据与推演是否严丝合缝。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 5</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w6" />
         <div class="week-body">
-          <div class="week-title">第 6 周：句式升级与表达润色 —— 摆脱简单句循环</div>
-          <div class="week-desc">运用对比句、让步转折与精准动词/形容词，提升段落节奏与学术表达质感。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 6</div>
+          <div class="week-title">第 6 周：句式升级与加拿大规范润色（Style &amp; Conventions）</div>
+          <div class="week-desc">【语言质感】打破单一短句循环，强化对比句、让步转折、精准动词与 Canadian spelling 自检。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 6</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w7" />
         <div class="week-body">
-          <div class="week-title">第 7 周：多段论证与对比分析扩展</div>
-          <div class="week-desc">从单段升级到带清晰论点与段落衔接的多段分析，训练跨段落论证连贯性。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 7</div>
+          <div class="week-title">第 7 周：多段分析与跨文本视角比较</div>
+          <div class="week-desc">【结构扩展】组织多段论点与自然过渡，比较不同角色或文本视角下的动机差异。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 7</div>
         </div>
       </div>
 
       <div class="week-item">
         <input type="checkbox" data-week="w8" />
         <div class="week-body">
-          <div class="week-title">第 8 周：限时实战与个人错题复盘</div>
-          <div class="week-desc">25 分钟限时独立成文，对照自检清单查漏补缺并沉淀个人专属易错清单。</div>
-          <div class="week-tag" style="color: var(--muted);">后续课件排期中 · Week 8</div>
+          <div class="week-title">第 8 周：25 分钟限时实战与个人错题档案</div>
+          <div class="week-desc">【综合通关】模拟限时写作任务，对照自检清单复盘高频卡点并形成个人冲刺清单。</div>
+          <div class="week-tag" style="color: var(--muted);">排期中 · Week 8</div>
         </div>
       </div>
     </div>
 
     <div class="epistemic-box">
-      <strong>学习边界说明：</strong> 系统课程能把高分结构、论证方法与自检习惯打牢，但临场考试与日常作业的最终成绩仍取决于对具体文本的理解深度及持续练笔的稳定度。
+      <strong>教育与科学认知边界：</strong> 系统化的结构训练与自适应分层能显著降低表达门槛并提升论证稳定度，但最终评估表现仍取决于对文本细节的细读投入与持续练习的连贯性。
     </div>
   </main>
 
   <script>
-    const storageKey = "cwcl_iceberg_hub_progress_v1";
+    const progressKey = "cwcl_iceberg_hub_progress_v1";
+    const levelKey = "cwcl_iceberg_level_v1";
+    const diagKey = "cwcl_iceberg_w1_diag_v1";
+
     const boxes = Array.from(document.querySelectorAll('#week-list input[type="checkbox"]'));
+    const levelBtns = Array.from(document.querySelectorAll(".level-btn"));
     const doneEl = document.getElementById("done-count");
+    const bannerEl = document.getElementById("route-banner");
+
+    const levelLabels = {
+      L1: "L1 脚手架档（先中文理清动机，再套句型写短句，重点建立信心与科学区分）",
+      L2: "L2 标准进阶档（独立完成四步骨架与证据衔接，对齐 BC 9–10 常规优秀标准）",
+      L3: "L3 深度拔高档（多维反差论点 + 句式变奏 + 主题深挖，冲击高阶评价）"
+    };
+
+    function getLevel() {
+      try { return localStorage.getItem(levelKey) || "L1"; } catch (e) { return "L1"; }
+    }
+
+    function setLevel(lv) {
+      try { localStorage.setItem(levelKey, lv); } catch (e) {}
+      levelBtns.forEach(btn => btn.classList.toggle("active", btn.dataset.level === lv));
+      renderRouteBanner(lv);
+    }
+
+    function renderRouteBanner(lv) {
+      let diag = [];
+      try { diag = JSON.parse(localStorage.getItem(diagKey) || "[]"); } catch (e) {}
+      let advice = "";
+      if (diag.includes("plot_only")) {
+        advice = "检测到第 1 周卡点【停留在剧情/动作复述】：建议当前保持 <strong>L1 脚手架</strong>，先用“表面动作 ≠ 深层原因”做 3 组对照改写。";
+      } else if (diag.includes("vague_motive")) {
+        advice = "检测到第 1 周卡点【深层动机太笼统】：建议结合具体情境追问“ta 怕失去什么/想保住什么”，再升入 <strong>L2</strong>。";
+      } else {
+        advice = `当前档位：<strong>${levelLabels[lv] || levelLabels.L1}</strong>。建议先进入 <a href="module-01-contrast-hook.html" style="color: var(--accent); font-weight: 600;">第 1 周课件</a> 完成 2 组反差开篇练习。`;
+      }
+      bannerEl.innerHTML = advice;
+    }
 
     function updateCount() {
       const checked = boxes.filter(b => b.checked).length;
       doneEl.textContent = `${checked} / ${boxes.length}`;
     }
 
-    function loadState() {
+    function loadProgress() {
       try {
-        const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
-        boxes.forEach(b => {
-          b.checked = Boolean(saved[b.dataset.week]);
-        });
+        const saved = JSON.parse(localStorage.getItem(progressKey) || "{}");
+        boxes.forEach(b => { b.checked = Boolean(saved[b.dataset.week]); });
       } catch (e) {}
       updateCount();
     }
 
-    function saveState() {
+    function saveProgress() {
       const obj = {};
       boxes.forEach(b => { obj[b.dataset.week] = b.checked; });
-      try { localStorage.setItem(storageKey, JSON.stringify(obj)); } catch (e) {}
+      try { localStorage.setItem(progressKey, JSON.stringify(obj)); } catch (e) {}
       updateCount();
     }
 
-    boxes.forEach(b => b.addEventListener("change", saveState));
-    loadState();
+    boxes.forEach(b => b.addEventListener("change", saveProgress));
+    levelBtns.forEach(btn => btn.addEventListener("click", () => setLevel(btn.dataset.level)));
+
+    loadProgress();
+    setLevel(getLevel());
 
     window.addEventListener("scroll", () => {
       const h = document.documentElement.scrollHeight - window.innerHeight;
