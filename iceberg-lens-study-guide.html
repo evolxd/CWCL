@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>冰山透镜文学分析讲义 | The Iceberg Lens (Grade 9–10 ELA)</title>
+  <title>冰山透镜文学分析讲义（完整中英对照版）| The Iceberg Lens (Grade 9–10 ELA)</title>
   <style>
     :root {
       --bg-paper: #FAF8F5;
@@ -21,7 +21,7 @@
       background: var(--bg-paper);
       color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
-      line-height: 1.7;
+      line-height: 1.75;
     }
     #progress-bar {
       position: fixed;
@@ -53,25 +53,30 @@
     }
     h1 {
       margin: 0 0 8px;
-      font-size: 1.8rem;
+      font-size: 1.75rem;
       line-height: 1.3;
     }
     .subtitle {
       color: var(--muted);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       margin-bottom: 24px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
     h2 {
-      margin-top: 28px;
+      margin-top: 30px;
       font-size: 1.25rem;
       border-left: 4px solid var(--accent);
       padding-left: 12px;
     }
+    h3 {
+      margin-top: 20px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
     .grid-steps {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
       gap: 14px;
       margin-top: 14px;
     }
@@ -90,23 +95,30 @@
       background: var(--accent-soft);
       border: 1px solid #b6e3ff;
       border-radius: 8px;
-      padding: 14px 18px;
-      margin: 12px 0;
+      padding: 12px 16px;
+      margin: 10px 0;
     }
     .template-en {
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.02rem;
-      margin-bottom: 6px;
+      font-size: 1rem;
+      margin-bottom: 4px;
     }
     .template-zh {
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.92rem;
+    }
+    .vocab-list {
+      margin: 8px 0 16px;
+      padding-left: 20px;
+    }
+    .vocab-list li {
+      margin-bottom: 6px;
     }
     .model-block {
       border: 1px solid var(--border);
       border-radius: 8px;
       padding: 18px 20px;
-      margin-top: 14px;
+      margin-top: 12px;
     }
     .model-en {
       font-family: Georgia, "Times New Roman", serif;
@@ -116,7 +128,7 @@
       color: var(--muted);
       border-top: 1px dashed var(--border);
       padding-top: 12px;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
     }
     .epistemic-box {
       margin-top: 20px;
@@ -127,8 +139,15 @@
     }
     .worksheet-line {
       border-bottom: 1px solid var(--border);
-      height: 30px;
-      margin: 8px 0 18px;
+      height: 28px;
+      margin: 6px 0 16px;
+    }
+    .checklist {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+    .checklist li {
+      margin-bottom: 6px;
     }
     @media print {
       #progress-bar { display: none; }
@@ -141,66 +160,137 @@
   <div id="progress-bar"></div>
   <main class="container">
     <span class="source-badge">CWCL · Grade 9–10 ELA</span>
-    <h1>冰山透镜文学分析讲义（中英对照）</h1>
+    <h1>文学分析思维与写作讲义：冰山透镜（完整中英对照版）</h1>
     <div class="subtitle">
-      The Iceberg Lens: Literary Analysis Study Guide (Bilingual Edition) · 加拿大高中 9–10 年级英文文学分析
+      Literary Analysis Study Guide: The Iceberg Lens (Complete Bilingual Edition) · 适用对象：加拿大高中 9–10 年级英文文学分析（Grade 9/10 English Language Arts — Character Subtext &amp; Motivation）
     </div>
 
-    <h2>一、 四步段落骨架 / Four-Step Paragraph Structure</h2>
+    <h2>一、 四步高分段落骨架 / 1. The 4-Step Paragraph Skeleton (PEEL + Iceberg Model)</h2>
+    <p>写文学分析段落时，切忌只复述故事情节（Plot Summary）。请使用以下四步结构，直接剖开人物行动背后的真实心理动机：</p>
     <div class="grid-steps">
       <div class="step-card">
-        <strong>1. 反差开篇 / Contrast Hook</strong>
-        先点明人物行为表面上不是因为什么，实际上是为了什么，避免直接复述剧情。
+        <strong>1. 对比式开篇 / Contrast Hook</strong>
+        点明人物的行为表面上不是因为什么，实际上是因为什么。<br />
+        State what the action is not about, and reveal what it is truly about.
       </div>
       <div class="step-card">
         <strong>2. 水面之上 / Above the Water</strong>
-        简明写出人物说了什么、做了什么（原文证据与行动表象）。
+        简明扼要地写出人物嘴上说了什么或做了什么（即原文证据）。<br />
+        Briefly state what the character literally says or does (your textual evidence).
       </div>
       <div class="step-card">
         <strong>3. 水面之下 / Below the Water</strong>
-        剖析隐藏的恐惧、不安全感、尊严受损或真实渴望。
+        潜入潜台词——是哪一种恐惧、不安全感或秘密目的在驱动他们？<br />
+        Dive into the subtext—what fear, insecurity, or secret goal drives them?
       </div>
       <div class="step-card">
         <strong>4. 宏观升华 / The Big Picture</strong>
-        连接到作者想表达的人性规律、权力张力或社会主题。
+        将具体人物的心理机制与作者想表达的人性或社会规律联系起来。<br />
+        Connect the character's psychology to the author's message about human nature.
       </div>
     </div>
 
-    <h2>二、 高分句型模板 / Sentence Templates</h2>
+    <h2>二、 高分英文句型模板 / 2. High-Scoring Sentence Templates</h2>
+
+    <h3>第一步：对比式开篇 / Step 1: The Contrast Hook</h3>
     <div class="template-box">
-      <div class="template-en">In [Title], [Character]’s obsession with [action] is not driven by [surface reason], but by a deep fear of [fear] and a desire to [hidden goal].</div>
-      <div class="template-zh">在《[作品名]》中，[人物]对[某行为]的执迷并非出于[表面原因]，而是源于对[恐惧]的深层担忧与对[隐藏目标]的渴望。</div>
+      <div class="template-en">模板 1（剖析单个人物执念）：In [Title], [Character]’s obsession with [action] is not driven by [surface reason], but by a deep fear of [fear] and a desire to [hidden goal].</div>
+      <div class="template-zh">在《[作品名]》中，[人物]对[某行为]的执迷，并不是出于[表面原因]，而是源于对[某种恐惧]的深层畏惧，以及对[隐藏目的]的渴望。</div>
     </div>
     <div class="template-box">
-      <div class="template-en">On the surface, [Character] claims that [excuse], yet beneath this behavior lies [subtext / insecurity].</div>
-      <div class="template-zh">表面上看，[人物]声称[借口]，但在这层表现之下隐藏着[潜台词或隐秘顾虑]。</div>
-    </div>
-    <div class="template-box">
-      <div class="template-en">Ultimately, [Author] uses [Character/Symbol] to reveal how [theme or human nature].</div>
-      <div class="template-zh">归根结底，[作者]借由[人物或意象]揭示了[主题或人性本质]。</div>
+      <div class="template-en">模板 2（剖析双方冲突本质）：In Act [X], Scene [X] of [Title], the conflict between [Character A] and [Character B] is not merely a clash over [surface issue], but a desperate struggle for [control / autonomy / dignity] triggered by hidden fears.</div>
+      <div class="template-zh">在《[作品名]》第[X]幕第[X]场中，[人物A]与[人物B]之间的冲突不仅仅是因为[表面争执点]，而是一场由隐藏恐惧引发的、围绕[控制权/自主权/尊严]展开的绝望博弈。</div>
     </div>
 
-    <h2>三、 示范段落 / Model Paragraph: <em>Lord of the Flies</em></h2>
+    <h3>第二步：水面之上 / Step 2: Above the Water (Surface Evidence)</h3>
+    <div class="template-box">
+      <div class="template-en">模板 3（点出表面借口与行为）：On the surface, [Character] claims that [excuse/statement], as they [describe action]...</div>
+      <div class="template-zh">表面上看，[人物]声称[借口或说辞]，同时他们[描述具体行为]……</div>
+    </div>
+    <div class="template-box">
+      <div class="template-en">模板 4（制造第一印象反差）：At first glance, [Character]’s [furious threats / polite silence] makes them appear purely [cruel / submissive]...</div>
+      <div class="template-zh">乍一看，[人物]的[愤怒威胁/礼貌沉默]让他们显得纯粹是[残酷的/顺从的]……</div>
+    </div>
+
+    <h3>第三步：水面之下 / Step 3: Below the Water (Subtext &amp; Motivation)</h3>
+    <div class="template-box">
+      <div class="template-en">模板 5（揭示隐藏的焦虑与恐惧）：However, beneath this [aggressive behavior / calm exterior] lies a deep anxiety over [specific fear]...</div>
+      <div class="template-zh">然而，在这种[攻击性行为/平静外表]之下，隐藏着对[具体恐惧]的深深焦虑……</div>
+    </div>
+    <div class="template-box">
+      <div class="template-en">模板 6（点破真正渴望的东西）：What [Character] truly desires is not [obvious object/goal], but rather [power / validation / security].</div>
+      <div class="template-zh">[人物]真正渴望的并不是[表面目标]，而是[权力/认可/安全感]。</div>
+    </div>
+    <div class="template-box">
+      <div class="template-en">模板 7（分析道具或行为的心理防卫功能）：The [object/action, e.g., face paint / kneeling plea] acts as a psychological shield that hides their shame and allows them to...</div>
+      <div class="template-zh">这[物品/行为，如脸上的油彩/跪地求饶]充当了一面心理盾牌，掩盖了他们的羞耻感，并使他们得以……</div>
+    </div>
+    <div class="template-box">
+      <div class="template-en">模板 8（剖析以退为进的策略）：They use strategic humility (or feigned anger) to buy time rather than openly defying [authority figure].</div>
+      <div class="template-zh">他们用策略性的谦卑（或假装的愤怒）来争取时间，而不是公开违抗[权威人物]。</div>
+    </div>
+
+    <h3>第四步：宏观升华 / Step 4: The Big Picture (Author’s Purpose)</h3>
+    <div class="template-box">
+      <div class="template-en">模板 9（揭示人性脆弱如何演变为恶）：Ultimately, [Author] uses [Character/Symbol] to show how easily [human insecurity / pride] can transform into [savagery / cruelty] when [social rules disappear].</div>
+      <div class="template-zh">归根结底，[作者]通过[人物/象征物]向我们展示：当[社会规则消失]时，[人类的不安全感/傲慢]是多么容易演变成[野蛮/残忍]。</div>
+    </div>
+    <div class="template-box">
+      <div class="template-en">模板 10（揭示人际压迫与悲剧根源）：Through this confrontation, [Author] exposes how [parental fear disguised as anger] can crush an individual’s voice and drive them toward isolation.</div>
+      <div class="template-zh">通过这场正面对峙，[作者]揭露了[伪装成愤怒的父母式恐惧]是如何扼杀孩子声音、并将人推向悲剧性孤立的。</div>
+    </div>
+
+    <h2>三、 高频提分词汇与过渡词库 / 3. Power Vocabulary &amp; Transitions Bank</h2>
+    <ul class="vocab-list">
+      <li><strong>表象与深层转折（Surface vs. Depth）：</strong> On the surface...（表面上看……）、At first glance...（乍一看……）、Beneath this facade...（在这副伪装之下……）、Underneath the anger lies...（愤怒之下隐藏着……）</li>
+      <li><strong>剖析隐藏恐惧（Hidden Fears）：</strong> a bruised ego（受挫的自尊心）、deep-seated insecurity（根深蒂固的不安全感）、fear of losing authority（害怕失去权威）、anxiety over declining power（对权力衰落的焦虑）、moral accountability（道德责任感）</li>
+      <li><strong>剖析心理策略（Hidden Tactics）：</strong> psychological shield（心理盾牌）、strategic humility（策略性的谦卑 / 以退为进）、desperate struggle for control（对控制权的绝望争夺）、disguised as anger（伪装成愤怒）、personal autonomy（个人自主权）</li>
+      <li><strong>升华主题思想（Connecting to Theme）：</strong> Ultimately, [Author] reveals...（归根结底，[作者]揭示了……）、Through this contrast, [Author] exposes...（通过这种对比，[作者]揭露了……）、human nature（人性）、universal struggle（人类普遍的挣扎）</li>
+    </ul>
+
+    <h2>四、 经典名著实战示范（对照参考）/ 4. Model Paragraphs for Reference</h2>
+
+    <h3>示范一：《蝇王》—— 杰克的油彩面具 / Example 1: Lord of the Flies (Jack’s Face Paint)</h3>
     <div class="model-block">
       <div class="model-en">
         In <em>Lord of the Flies</em>, Jack’s obsession with hunting and painting his face is not driven by hunger, but by a deep fear of losing power and a desire to escape moral accountability. On the surface, Jack claims that the painted mask helps him camouflage from pigs, shouting wildly as he prioritizes hunting over keeping the rescue fire alive. However, beneath this aggressive behavior lies a bruised ego; after losing the leadership election to Ralph, Jack feels humiliated and powerless within democratic rules. The face paint acts as a psychological shield that hides his shame and frees him from the guilt of civilized society, allowing him to dominate the other boys through fear and violence. Ultimately, Golding uses Jack’s mask to show how easily human insecurity can transform into savagery when social rules disappear.
       </div>
       <div class="model-zh">
-        在《蝇王》中，杰克对打猎和涂抹面部油彩的执迷并非出于饥饿，而是源于对失去权力的深层恐惧，以及逃避道德责任的渴望。表面上看，杰克声称彩绘面具能帮他在猎杀野猪时伪装自己，他疯狂叫喊，把打猎置于维持求救火堆之上。然而，在这股攻击性行为之下隐藏着受挫的自尊心；在首领选举中输给拉尔夫后，杰克在民主规则下感到羞辱与无力。面部油彩成了一道心理盾牌，掩盖他的羞耻感，也帮他摆脱文明社会的负罪感，使他得以凭借恐惧与暴力掌控其他男孩。归根结底，戈尔丁借杰克的面具说明：当社会规则瓦解时，人的不安全感有多容易演变成野蛮。
+        【中文对照】在《蝇王》中，杰克对打猎和在脸上涂油彩的执迷，并不是出于饥饿，而是源于对失去权力的深层恐惧，以及逃避道德责任的渴望。表面上看，杰克声称彩绘面具能帮他在猎杀野猪时伪装自己，他疯狂吼叫，把打猎置于维持求救火堆之上。然而，在这种攻击性行为之下，隐藏着一颗受挫的自尊心；在首领选举中输给拉尔夫后，杰克在民主规则下感到了羞辱与无力。脸上的油彩充当了一面心理盾牌，掩盖了他的羞耻感，并将他从文明社会的负罪感中解放出来，使他得以通过恐惧与暴力统治其他男孩。归根结底，戈尔丁通过杰克的面具向我们展示：当社会规则消失时，人类的不安全感是多么容易演变成野蛮。
+      </div>
+    </div>
+
+    <h3>示范二：《罗密欧与朱丽叶》—— 父女婚事冲突 / Example 2: Romeo and Juliet (Act 3, Scene 5)</h3>
+    <div class="model-block">
+      <div class="model-en">
+        In Act 3, Scene 5 of <em>Romeo and Juliet</em>, the explosive argument between Juliet and Lord Capulet is not merely a clash over marriage, but a desperate struggle for control triggered by hidden fears. On the surface, Capulet’s furious threats to disown Juliet make him appear purely cruel, while Juliet’s kneeling plea seems like helpless submission. However, beneath Capulet’s rage lies a deep anxiety over his family’s declining power after Tybalt’s death and a fear of losing his patriarchal authority; forcing a prestigious match with Paris is his way of regaining security and dominance. Meanwhile, beneath Juliet’s polite words lies a fierce determination to protect her secret marriage and personal autonomy, using strategic humility to buy time rather than openly defying him. Ultimately, Shakespeare uses this confrontation to expose how parental fear disguised as anger can crush a child’s voice and drive young people toward tragic isolation.
+      </div>
+      <div class="model-zh">
+        【中文对照】在《罗密欧与朱丽叶》第三幕第五场中，朱丽叶与凯普莱特老爷之间的激烈争吵不仅仅是一场关于婚姻的冲突，而是一场由隐藏恐惧引发的、围绕控制权展开的绝望博弈。表面上看，凯普莱特断绝父女关系的愤怒威胁让他显得纯粹残酷，而朱丽叶的跪地求饶则像是无助的顺从。然而，在凯普莱特的暴怒之下，隐藏着提巴尔特死后他对家族势力衰落的深深焦虑，以及对失去父权权威的恐惧；强迫女儿与帕里斯联姻，是他重获安全感与支配地位的方式。与此同时，在朱丽叶礼貌的言辞之下，隐藏着捍卫秘密婚姻与个人自主权的坚定决心，她用策略性的谦卑来争取时间，而不是公开违抗父亲。归根结底，莎士比亚通过这场对峙，揭露了伪装成愤怒的父母式恐惧是如何扼杀孩子声音、并将年轻人推向悲剧性孤立的。
       </div>
     </div>
 
     <div class="epistemic-box">
-      <strong>分析边界提示：</strong> 文学分析是对文本动机与主题的阐释，需紧扣原文行动与语境，避免脱离文本过度脑补。
+      <strong>分析边界提示：</strong> 文学分析重在依据文本细节推理动机与主题，避免脱离文本过度臆测，也不要把分析写成单纯的剧情复述。
     </div>
 
-    <h2>四、 随堂练习区 / Student Practice</h2>
+    <h2>五、 随堂练习工作表与交卷前自检 / 5. Practice Worksheet &amp; Quick Self-Check</h2>
+    <p>选一个书里的人物或生活中的冲突场景，先填完下面 4 格，再拼成一段英文：</p>
     <p><strong>1. Contrast Hook（反差开篇）：</strong></p>
     <div class="worksheet-line"></div>
-    <p><strong>2. Above &amp; Below the Water（表象与深层动机）：</strong></p>
+    <p><strong>2. Surface（表面行为）：</strong></p>
     <div class="worksheet-line"></div>
-    <p><strong>3. The Big Picture（主题升华）：</strong></p>
+    <p><strong>3. Fear &amp; Desire（隐藏恐惧与渴望）：</strong></p>
     <div class="worksheet-line"></div>
+    <p><strong>4. Big Picture（主题升华）：</strong></p>
+    <div class="worksheet-line"></div>
+
+    <h3>交卷前自检 / Quick Self-Check</h3>
+    <ul class="checklist">
+      <li>第一句是否用了反差对比，而不是直接复述剧情？</li>
+      <li>是否写出了人物“在害怕什么”，而不只是“做了什么”？</li>
+      <li>最后一句是否点出了作者和更普遍的人性/社会意义？</li>
+    </ul>
   </main>
 </body>
 </html>
