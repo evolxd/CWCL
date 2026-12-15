@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大家都有同一把锤子的时候 | Patrick Yang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #FAF8F5;
+      --bg-card: #F2EFE9;
+      --text-main: #1E293B;
+      --text-muted: #475569;
+      --accent-navy: #1E3A8A;
+      --accent-crimson: #991B1B;
+      --border-subtle: #E2DDD5;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-paper);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Inter", sans-serif;
+      font-size: 17px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    #progress-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: var(--accent-navy);
+      z-index: 1000;
+      transition: width 0.1s ease-out;
+    }
+
+    header.site-nav {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 24px 20px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 13px;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    header.site-nav a {
+      color: var(--accent-navy);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    main.article-container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 44px 20px 80px;
+    }
+
+    .category-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-navy);
+      margin-bottom: 14px;
+    }
+
+    h1.article-title {
+      font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #0F172A;
+      margin-bottom: 16px;
+    }
+
+    .article-subtitle {
+      font-size: 18px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .meta-line {
+      font-size: 14px;
+      color: var(--text-muted);
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border-subtle);
+      margin-bottom: 32px;
+    }
+
+    .epistemic-box {
+      background-color: var(--bg-card);
+      border-left: 4px solid var(--accent-navy);
+      padding: 18px 20px;
+      margin-bottom: 36px;
+      border-radius: 0 6px 6px 0;
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: var(--text-muted);
+    }
+
+    .epistemic-box strong {
+      color: var(--text-main);
+    }
+
+    h2 {
+      font-family: "Noto Serif SC", "Songti SC", Georgia, serif;
+      font-size: 22px;
+      font-weight: 700;
+      color: #0F172A;
+      margin: 44px 0 18px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    p {
+      margin-bottom: 1.45em;
+      text-align: justify;
+    }
+
+    blockquote.fact-quote {
+      border-left: 3px solid #94A3B8;
+      padding: 4px 0 4px 18px;
+      margin: 26px 0;
+      color: #334155;
+      font-size: 16px;
+    }
+
+    .source-badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      background: #E2E8F0;
+      color: #334155;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-bottom: 6px;
+    }
+
+    .ledger-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 32px 0;
+    }
+
+    .ledger-card {
+      padding: 20px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .ledger-card.bureaucracy {
+      background: #FEF2F2;
+      border-color: #FECACA;
+    }
+
+    .ledger-card.solution {
+      background: #EFF6FF;
+      border-color: #BFDBFE;
+    }
+
+    .ledger-label {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+
+    .ledger-card.bureaucracy .ledger-label { color: var(--accent-crimson); }
+    .ledger-card.solution .ledger-label { color: var(--accent-navy); }
+
+    .ledger-num {
+      font-family: "Noto Serif SC", serif;
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #0F172A;
+    }
+
+    .ledger-desc {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    ul.pillar-list {
+      margin: 20px 0 28px 20px;
+    }
+
+    ul.pillar-list li {
+      margin-bottom: 14px;
+    }
+
+    .highlight-ink {
+      font-weight: 600;
+      color: #0F172A;
+      background: linear-gradient(transparent 62%, #E0E7FF 62%);
+    }
+
+    footer.article-footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 14px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer.article-footer a {
+      color: var(--accent-navy);
+      text-decoration: none;
+    }
+
+    @media (max-width: 640px) {
+      h1.article-title { font-size: 25px; }
+      body { font-size: 16px; }
+      .ledger-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+
+  <header class="site-nav">
+    <span>CWCL · 制度比较与公共观察</span>
+    <a href="./index.html">← 返回 CWCL 首页</a>
+  </header>
+
+  <main class="article-container">
+    <div class="category-tag">Technology &amp; Economics · 工具普及与竞争优势</div>
+    <h1 class="article-title">大家都有同一把锤子的时候</h1>
+    <div class="article-subtitle">一个工具人人买得到，它还能给谁带来长期的优势？我想把“靠 AI 获得长期竞争力是幻觉”这句话拆开，看它哪里对，哪里可能错。</div>
+    <div class="meta-line">作者：Patrick Yang &nbsp;|&nbsp; 2026年12月 &nbsp;|&nbsp; 草稿，欢迎反驳</div>
+
+    <div class="epistemic-box">
+      <strong>【信源与观点边界声明】</strong><br>
+      本文开头引用的那段话，来自作者读到的网络转述，<strong>作者尚未核对原始出处</strong>（当事人的原始发言），相应位置已标注“出处待补”。除此之外，本文没有引用任何统计数据或具体案例。关于“受益与优势”“三类人”“反驳与认错条件”的全部论述，均为作者 Patrick Yang 的个人推演，可能出错。
+    </div>
+
+    <blockquote class="fact-quote">
+      <div class="source-badge">出处待补：网络转述，原始发言尚未核对</div><br>
+      据转述，游戏制作人冯骥在试用一款新发布的 AI 模型后，称它强到“惨绝人寰”；同时他认为，靠 AI 获得长期竞争力，基本是幻觉。
+    </blockquote>
+
+    <p>前半句让人焦虑，后半句我想了好几天。</p>
+
+    <h2>一、 先分清两件事：受益，和有优势</h2>
+
+    <p>一家公司用 AI 把成本降了三成，这是受益。但如果它的所有对手也降了三成，客户很快就会要求降价，行业价格往下走，最后利润多半没有留在公司里，而是转给了客户。</p>
+
+    <div class="ledger-grid">
+      <div class="ledger-card">
+        <div class="ledger-label">受益</div>
+        <div class="ledger-num">绝对的</div>
+        <div class="ledger-desc">我的成本降了。只和过去的我比。</div>
+      </div>
+      <div class="ledger-card">
+        <div class="ledger-label">优势</div>
+        <div class="ledger-num">相对的</div>
+        <div class="ledger-desc">我比对手多赚钱，并且能撑很多年。要和同行比。</div>
+      </div>
+    </div>
+
+    <p>我说的“优势”很朴素：一家公司能不能在很多年里，赚到比资本成本更多的钱，并且比同行更多。短期的红利很常见，难的是撑得久。</p>
+
+    <h2>二、 再分清三类人</h2>
+
+    <p>“AI 能不能带来优势”，对不同的人答案不同。</p>
+
+    <ul class="pillar-list">
+      <li><strong>用它的人</strong>：把 AI 当成一种投入，用在自己的产品和流程里。</li>
+      <li><strong>卖它的人</strong>：做模型、做算力、做芯片的公司。</li>
+      <li><strong>手里有别的东西的人</strong>：有独家数据、长期客户、渠道、牌照、实体资产，这些东西配上 AI 才更值钱。</li>
+    </ul>
+
+    <p>把这三类混在一起谈，是最常见的错误。“AI 公司赚了很多钱，所以 AI 能带来优势”，和“大家都在用，所以没人赚钱”，是同样不严谨的结论。</p>
+
+    <h2>三、 我的看法</h2>
+
+    <p><span class="highlight-ink">对用它的人来说，AI 创造的价值大部分会以降价和客户受益的方式流走，不会一直留在自己的利润表里。真正持久的好回报，更可能出现在“与 AI 互补、而且别人难以复制”的东西上。</span></p>
+
+    <p>还有一点跟估值有关：市场对受益者的估值，常常错在一个假设上，以为今天的高利润率能一直保持下去。</p>
+
+    <p>这不是说 AI 没用，恰恰相反，它很有用，有用到每个人都会用。一个人人可得的好东西，很难成为护城河。</p>
+
+    <h2>四、 最强的反驳</h2>
+
+    <p>我给这个想法找了几个最有力的反对意见。有的我能回应，有的只能承认。</p>
+
+    <p><strong>一，AI 也许会自己制造壁垒。</strong>数据越用越多、训练规模越大成本越低、一旦嵌进业务就很难换掉，这些都是典型的壁垒来源。我的回应是：这些机制都有条件。数据必须是别人拿不到的；规模经济主要属于卖模型的人，不属于用的人；转换成本取决于接口是否开放，这点会随时间改变。但对卖 AI 的那一层，这条很可能是对的：训练顶级模型要花的钱，本身就是一道门槛。所以我的看法主要适用于前面说的另外两类。</p>
+
+    <p><strong>二，优势可以一个接一个地“接力”。</strong>一家公司如果总能比别人更快地用好新东西，每一个优势都很短，加起来却很长。我觉得这条是对的，但它改变了问题：真正的优势不在工具，而在这家公司持续学习、持续改造自己的能力。所以“靠 AI 是幻觉”也许应该改成：靠 AI 本身是幻觉，靠用好它的组织能力，未必是。如果这样的公司，超额回报真的长期持续，我对“长期”的理解就得重新想。这是我最担心被推翻的地方。</p>
+
+    <p><strong>三，技术前进得比普及更快。</strong>只要领先者一直领先，它的好回报就一直在。这也有道理，但“领先”本身要能持续。如果领先的窗口只有一两年，而市场却按几十年定价，那就是把暂时的好处当成了永久的。</p>
+
+    <p><strong>四，同样的工具，结果可能很不一样。</strong>会用的人和不会用的人差距很大。这也对。但这种“会用”，如果主要靠可以学会、可以传播的方法，很快就会扩散；如果靠的是别人学不来的东西，比如独特的客户关系、数据和组织，那它属于“手里有别的东西”那一类。</p>
+
+    <h2>五、 什么会让我认错</h2>
+
+    <p>我不想把这个看法变成一个永远正确的信念，所以先写下几个会让我改口的信号。它们是假设，不是已经发生的事实。</p>
+
+    <ul class="pillar-list">
+      <li>没有明显壁垒的行业，用上 AI 之后利润率提高，并且五年后依然保持。</li>
+      <li>卖模型和算力的公司，在产能大幅扩张之后，回报依然明显高于资本成本，没有下滑。</li>
+      <li>用 AI 的公司，其超额回报持续的时间，系统地长于没有使用的同类公司。</li>
+    </ul>
+
+    <p>如果这些都出现了，我会承认想错了。反过来，如果一直没出现，也不代表我对，只代表目前还没被推翻。</p>
+
+    <h2>六、 这对我们意味着什么</h2>
+
+    <p>这个想法不会告诉我们该买什么、该做什么，但它让我换了一个问法。与其问“我要不要赶上这波 AI”，不如问：<span class="highlight-ink">当大家手里都有同一种工具时，我手里还有什么，是别人拿不走的？</span></p>
+
+    <p>对一家公司是这样，对一个人，我想也是。如果你觉得哪一步说得不对，请直接告诉我，那正是我想听的。文中没有任何投资建议。</p>
+
+    <footer class="article-footer">
+      <span>© 2026 Patrick Yang · CWCL 制度比较研究系列</span>
+      <a href="./index.html">返回 CWCL 首页 →</a>
+    </footer>
+  </main>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+      document.getElementById('progress-bar').style.width = scrolled + '%';
+    });
+  </script>
+</body>
+</html>
