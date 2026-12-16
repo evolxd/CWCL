@@ -31,6 +31,14 @@
     .note-fix th, .note-fix td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
     .note-fix th { background: #f6f8fa; }
     .epistemic-box { margin-top: 22px; padding: 14px 18px; border-radius: 8px; background: var(--bg-paper); border: 1px solid var(--border); font-size: .91rem; }
+      .say { border: 1px solid var(--accent); background: #fff; color: var(--accent); border-radius: 999px; padding: 3px 12px; font-size: .85rem; font-weight: 600; cursor: pointer; margin: 6px 0 0; white-space: nowrap; }
+    .say.on { background: var(--accent); color: #fff; }
+    #player { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--border); padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); z-index: 998; }
+    #player .row { max-width: 720px; margin: 0 auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+    #player audio { flex: 1 1 100%; height: 36px; }
+    #player .rate { border: 1px solid var(--border); background: #f6f8fa; border-radius: 6px; padding: 5px 12px; font-weight: 700; cursor: pointer; }
+    #player .rate.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+    body { padding-bottom: 130px; }
   </style>
 </head>
 <body>
@@ -167,6 +175,51 @@
       const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
       document.getElementById("progress-bar").style.width = pct + "%";
     });
+  </script>
+  <div id="player">
+    <div class="row">
+      <audio id="au" controls preload="none" src="audio/fr/all.mp3"></audio>
+      <button type="button" class="btn" id="play-all">▶ 全部连续播放</button>
+      <button type="button" class="rate" data-rate="1">1×</button>
+      <button type="button" class="rate" data-rate="1.2">1.2×</button>
+      <button type="button" class="rate" data-rate="1.5">1.5×</button>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const au = document.getElementById("au"), rates = [...document.querySelectorAll("#player .rate")];
+      let rate = 1, current = null;
+      try { rate = Number(localStorage.getItem("cwcl_fr_rate")) || 1; } catch (e) {}
+      const setRate = r => {
+        rate = r; au.defaultPlaybackRate = r; au.playbackRate = r;
+        rates.forEach(b => b.classList.toggle("on", Number(b.dataset.rate) === r));
+        try { localStorage.setItem("cwcl_fr_rate", String(r)); } catch (e) {}
+      };
+      rates.forEach(b => b.addEventListener("click", () => setRate(Number(b.dataset.rate))));
+      const mark = btn => { if (current) current.classList.remove("on"); current = btn; if (btn) btn.classList.add("on"); };
+      const play = (name, btn) => {
+        const src = "audio/fr/" + name + ".mp3";
+        if (current === btn && !au.paused) { au.pause(); mark(null); return; }
+        au.src = src; setRate(rate); mark(btn); au.play().catch(() => mark(null));
+      };
+      const button = (name, host) => {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "say"; b.textContent = "▶ 听";
+        b.addEventListener("click", () => play(name, b));
+        host.appendChild(b);
+      };
+      const qaCards = [...document.querySelectorAll("#qa-list .card")];
+      [...document.querySelectorAll(".card")].filter(c => c.querySelector(".en-box") && !qaCards.includes(c)).forEach((c, i) => button("t" + (i + 1), c));
+      button("timeline", document.querySelector(".timeline"));
+      qaCards.forEach((c, i) => button("q" + (i + 1), c));
+      document.querySelectorAll(".note-fix tbody tr").forEach((r, i) => button("fix" + (i + 1), r.lastElementChild));
+      document.querySelectorAll("#spell-box .spell-row").forEach((r, i) => button("s" + (i + 1), r));
+      button("ex", document.getElementById("sprint-draft").previousElementSibling);
+      document.getElementById("play-all").addEventListener("click", () => { au.src = "audio/fr/all.mp3"; setRate(rate); mark(null); au.play().catch(() => {}); });
+      au.addEventListener("ended", () => mark(null));
+      au.addEventListener("play", () => { au.playbackRate = rate; });
+      setRate(rate);
+    })();
   </script>
 </body>
 </html>
