@@ -1,225 +1,231 @@
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-Hans">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Social Studies 9 考前全能冲刺单（万能题型骨架 + 法国大革命补丁）</title>
-  <style>
-    :root { --bg-paper: #FAF8F5; --card: #fff; --text: #1f2328; --muted: #57606a; --accent: #0969da; --soft: #eef6ff; --border: #d0d7de; --ok: #1a7f37; --warn: #cf222e; }
-    * { box-sizing: border-box; }
-    body { margin: 0; padding: 24px 14px 60px; background: var(--bg-paper); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
-    #progress-bar { position: fixed; top: 0; left: 0; height: 4px; width: 0%; background: var(--accent); z-index: 999; transition: width 0.12s linear; }
-    .container { max-width: 720px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(0,0,0,.04); }
-    .source-badge { display: inline-block; font-size: .82rem; color: #cf222e; background: #ffebe9; border: 1px solid #ff8182; border-radius: 999px; padding: 2px 10px; font-weight: 700; margin-bottom: 8px; }
-    h1 { margin: 0 0 6px; font-size: 1.56rem; line-height: 1.3; }
-    h2 { margin-top: 26px; font-size: 1.16rem; border-left: 4px solid var(--accent); padding-left: 10px; }
-    .sub { color: var(--muted); font-size: .92rem; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 18px; }
-    .card { border: 1px solid var(--border); border-radius: 8px; padding: 13px 15px; margin: 10px 0; background: #fafbfc; }
-    .en-box { background: var(--soft); border: 1px solid #b6e3ff; border-radius: 6px; padding: 8px 12px; margin-top: 6px; font-family: Georgia, serif; font-size: .96rem; }
-    .blur-mode .en-box { filter: blur(5px); cursor: pointer; user-select: none; }
-    .blur-mode .en-box.reveal { filter: none; }
-    .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; padding: 6px 13px; border-radius: 6px; cursor: pointer; font-size: .88rem; font-weight: 600; }
-    .btn-outline { background: #fff; color: var(--accent); }
-    .timeline { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .88rem; margin: 8px 0; }
-    .t-step { background: #f6f8fa; border: 1px solid var(--border); border-radius: 6px; padding: 4px 9px; font-weight: 600; }
-    .spell-row { display: flex; align-items: center; gap: 10px; margin: 8px 0; flex-wrap: wrap; }
-    .spell-row input { border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; font-size: .95rem; width: 190px; }
-    .spell-row input.ok { border-color: var(--ok); background: #dafbe1; }
-    .spell-row input.err { border-color: var(--warn); background: #ffebe9; }
-    textarea { width: 100%; min-height: 115px; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-family: inherit; font-size: .95rem; line-height: 1.6; margin: 8px 0; }
-    .note-fix { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 10px 0; }
-    .note-fix th, .note-fix td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
-    .note-fix th { background: #f6f8fa; }
-    .epistemic-box { margin-top: 22px; padding: 14px 18px; border-radius: 8px; background: var(--bg-paper); border: 1px solid var(--border); font-size: .91rem; }
-      .say { border: 1px solid var(--accent); background: #fff; color: var(--accent); border-radius: 999px; padding: 3px 12px; font-size: .85rem; font-weight: 600; cursor: pointer; margin: 6px 0 0; white-space: nowrap; }
-    .say.on { background: var(--accent); color: #fff; }
-    #player { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--border); padding: 8px 10px calc(8px + env(safe-area-inset-bottom)); z-index: 998; }
-    #player .row { max-width: 720px; margin: 0 auto; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
-    #player audio { flex: 1 1 100%; height: 36px; }
-    #player .rate { border: 1px solid var(--border); background: #f6f8fa; border-radius: 6px; padding: 5px 12px; font-weight: 700; cursor: pointer; }
-    #player .rate.on { background: var(--accent); border-color: var(--accent); color: #fff; }
-    body { padding-bottom: 130px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>法国大革命考前复习（中英有声版）</title>
+<style>
+:root { --bg-paper: #FAF8F5; --ink: #1f2328; --muted: #57606a; --accent: #0969da; --soft: #eef6ff; --border: #d0d7de; --ok: #1a7f37; --warn: #cf222e; }
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px 12px 180px; background: var(--bg-paper); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.75; }
+#progress-bar { position: fixed; top: 0; left: 0; height: 4px; width: 0; background: var(--accent); z-index: 999; }
+.container { max-width: 720px; margin: 0 auto; }
+.source-badge { display: inline-block; font-size: .82rem; color: var(--warn); background: #ffebe9; border: 1px solid #ff8182; border-radius: 999px; padding: 2px 10px; font-weight: 700; }
+h1 { font-size: 1.5rem; margin: 10px 0 4px; }
+h2 { font-size: 1.15rem; border-left: 4px solid var(--accent); padding-left: 10px; margin: 30px 0 10px; }
+.head { display: flex; justify-content: space-between; align-items: end; flex-wrap: wrap; gap: 8px; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; margin: 10px 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+.grid .card { margin: 0; }
+.word b { font-size: 1.2rem; }
+.en-box { background: var(--soft); border: 1px solid #b6e3ff; border-radius: 6px; padding: 8px 12px; margin-top: 6px; font-family: Georgia, serif; font-size: 1.02rem; }
+.blur-mode .en-box, .blur-mode .keys span { filter: blur(6px); cursor: pointer; user-select: none; }
+.blur-mode .reveal { filter: none !important; }
+.keys { font-size: .9rem; color: var(--muted); margin-top: 6px; }
+.says { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.say { border: 1px solid var(--accent); background: #fff; color: var(--accent); border-radius: 999px; padding: 5px 14px; font-size: .9rem; font-weight: 600; cursor: pointer; }
+.say.on { background: var(--accent); color: #fff; }
+.btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; border-radius: 6px; padding: 7px 12px; font-weight: 700; cursor: pointer; font-size: .9rem; }
+.btn-outline { background: #fff; color: var(--accent); }
+.opts { display: grid; gap: 6px; margin-top: 8px; }
+.opts button { text-align: left; border: 1px solid var(--border); background: #f6f8fa; color: var(--ink); border-radius: 6px; padding: 9px 12px; font-size: .97rem; cursor: pointer; }
+.opts button.right { background: #dafbe1; border-color: var(--ok); }
+.opts button.wrong { background: #ffebe9; border-color: var(--warn); }
+.why { margin-top: 6px; }
+.score { font-weight: 800; font-size: 1.05rem; }
+.bad { color: var(--warn); } .good { color: var(--ok); font-weight: 700; }
+.spell { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 10px 0; }
+.spell .nm { flex: 0 0 8em; }
+.spell input { border: 1px solid var(--border); border-radius: 6px; padding: 7px 10px; font-size: 1rem; width: 160px; }
+.spell input.ok { border-color: var(--ok); background: #dafbe1; }
+.spell input.err { border-color: var(--warn); background: #ffebe9; }
+textarea { width: 100%; min-height: 80px; margin: 8px 0; border: 1px solid var(--border); border-radius: 7px; padding: 8px 10px; font: inherit; }
+summary { cursor: pointer; font-weight: 700; color: var(--accent); }
+.epistemic-box { margin-top: 24px; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-size: .88rem; color: var(--muted); }
+#player { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid var(--border); padding: 7px 8px calc(7px + env(safe-area-inset-bottom)); z-index: 998; }
+#player .row { max-width: 720px; margin: 0 auto; display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+#player audio { width: 100%; height: 34px; }
+#player button { padding: 5px 9px; font-size: .84rem; }
+#player .rate.on { background: var(--accent); color: #fff; }
+</style>
 </head>
 <body>
-  <div id="progress-bar"></div>
-  <main class="container">
-    <span class="source-badge">Social Studies 9 · 考前最后 24 小时全能冲刺单</span>
-    <h1>万能答题骨架 + 法国大革命高频补丁</h1>
-    <div class="sub">不押宝单一背诵：先掌握考任何单元都能套的 4 个母题句型，再补齐法国大革命时间线与讲义漏洞</div>
+<div id="progress-bar"></div>
+<main class="container">
+<span class="source-badge">Social Studies 9 · 考前复习</span>
+<h1>法国大革命 French Revolution</h1>
+<p>每一块都有“▶ 中文”和“▶ English”。先听中文弄懂意思，再听英文记答案。考试要用英文写。</p>
+<h2>明天怎么复习（约 1 小时）</h2><div class="card"><ol><li><b>第 1 遍（20 分钟）听懂：</b>点底部“中英连听”，一边听一边看第 2、3 部分。</li><li><b>第 2 遍（20 分钟）记词：</b>听第 1 部分单词，再做第 7 部分听写。</li><li><b>第 3 遍（20 分钟）考自己：</b>做第 5 部分选择题和第 8 部分简答题。错的回头再听。</li></ol>考试当天早上：听一遍“英文连听”，再看第 6 部分易错点。</div>
+<h2>1. 先认识 20 个关键词</h2><div class="grid">
+<div class="card word"><b lang="en">revolution</b><div>革命：老百姓起来，把旧的管理办法推翻</div><div class="says"><button type="button" class="say" data-a="w1-zh">▶ 中文</button><button type="button" class="say" data-a="w1-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">monarchy</b><div>君主制：国王说了算</div><div class="says"><button type="button" class="say" data-a="w2-zh">▶ 中文</button><button type="button" class="say" data-a="w2-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">estate</b><div>等级：法国人被分成三个等级</div><div class="says"><button type="button" class="say" data-a="w3-zh">▶ 中文</button><button type="button" class="say" data-a="w3-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">clergy</b><div>教士：教会里的人，第一等级</div><div class="says"><button type="button" class="say" data-a="w4-zh">▶ 中文</button><button type="button" class="say" data-a="w4-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">nobility</b><div>贵族：有钱有地位的人，第二等级</div><div class="says"><button type="button" class="say" data-a="w5-zh">▶ 中文</button><button type="button" class="say" data-a="w5-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">taxes</b><div>税：老百姓要交给国家的钱</div><div class="says"><button type="button" class="say" data-a="w6-zh">▶ 中文</button><button type="button" class="say" data-a="w6-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">famine</b><div>饥荒：很多人没饭吃</div><div class="says"><button type="button" class="say" data-a="w7-zh">▶ 中文</button><button type="button" class="say" data-a="w7-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">Enlightenment</b><div>启蒙运动：鼓励大家动脑思考、追求自由平等</div><div class="says"><button type="button" class="say" data-a="w8-zh">▶ 中文</button><button type="button" class="say" data-a="w8-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">rights</b><div>权利：每个人应该得到的东西</div><div class="says"><button type="button" class="say" data-a="w9-zh">▶ 中文</button><button type="button" class="say" data-a="w9-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">constitution</b><div>宪法：国家最重要的法律，国王也要遵守</div><div class="says"><button type="button" class="say" data-a="w10-zh">▶ 中文</button><button type="button" class="say" data-a="w10-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">declaration</b><div>宣言：正式向大家宣布的文件</div><div class="says"><button type="button" class="say" data-a="w11-zh">▶ 中文</button><button type="button" class="say" data-a="w11-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">republic</b><div>共和国：没有国王的国家</div><div class="says"><button type="button" class="say" data-a="w12-zh">▶ 中文</button><button type="button" class="say" data-a="w12-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">moderate</b><div>温和派：想慢慢改</div><div class="says"><button type="button" class="say" data-a="w13-zh">▶ 中文</button><button type="button" class="say" data-a="w13-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">radical</b><div>激进派：想马上大改，手段很强硬</div><div class="says"><button type="button" class="say" data-a="w14-zh">▶ 中文</button><button type="button" class="say" data-a="w14-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">executed</b><div>被处决：被判死刑杀掉</div><div class="says"><button type="button" class="say" data-a="w15-zh">▶ 中文</button><button type="button" class="say" data-a="w15-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">guillotine</b><div>断头台：砍头用的机器</div><div class="says"><button type="button" class="say" data-a="w16-zh">▶ 中文</button><button type="button" class="say" data-a="w16-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">terror</b><div>恐怖：让人非常害怕</div><div class="says"><button type="button" class="say" data-a="w17-zh">▶ 中文</button><button type="button" class="say" data-a="w17-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">dictator</b><div>独裁者：一个人说了算，别人不能反对</div><div class="says"><button type="button" class="say" data-a="w18-zh">▶ 中文</button><button type="button" class="say" data-a="w18-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">Directory</b><div>督政府：恐怖统治之后的新政府</div><div class="says"><button type="button" class="say" data-a="w19-zh">▶ 中文</button><button type="button" class="say" data-a="w19-en">▶ English</button></div></div>
+<div class="card word"><b lang="en">legacy</b><div>遗产、影响：一件事给后人留下的东西</div><div class="says"><button type="button" class="say" data-a="w20-zh">▶ 中文</button><button type="button" class="say" data-a="w20-en">▶ English</button></div></div>
+</div>
+<h2>2. 故事顺序：六步时间线</h2>
+<div class="card"><b>第 1 步 · 1789年5到6月</b><div>国王欠了很多钱，只好开三级会议。第三等级自己成立了国民议会，在网球场发誓：不写出宪法，绝不解散。</div><div class="en-box" lang="en">In 1789, the king called the Estates-General because France was in debt. The Third Estate formed the National Assembly and swore the Tennis Court Oath to write a constitution.</div><div class="says"><button type="button" class="say" data-a="l1-zh">▶ 中文</button><button type="button" class="say" data-a="l1-en">▶ English</button></div></div>
+<div class="card"><b>第 2 步 · 1789年7到8月</b><div>巴黎人攻下了巴士底监狱，去拿火药。后来国民议会发表了《人权宣言》。</div><div class="en-box" lang="en">People in Paris stormed the Bastille prison. Then the Assembly issued the Declaration of the Rights of Man and of the Citizen.</div><div class="says"><button type="button" class="say" data-a="l2-zh">▶ 中文</button><button type="button" class="say" data-a="l2-en">▶ English</button></div></div>
+<div class="card"><b>第 3 步 · 1789年10月</b><div>面包不够吃，很多妇女走路去凡尔赛宫抗议，逼国王一家搬回巴黎。</div><div class="en-box" lang="en">Women marched to Versailles because bread was so scarce. They forced the royal family to move back to Paris.</div><div class="says"><button type="button" class="say" data-a="l3-zh">▶ 中文</button><button type="button" class="say" data-a="l3-en">▶ English</button></div></div>
+<div class="card"><b>第 4 步 · 1792到1793年</b><div>法国变成了没有国王的共和国。激进的雅各宾派主张处死国王。1793年，国王路易十六和王后都上了断头台。</div><div class="en-box" lang="en">France became a republic. The radical Jacobins pushed to execute King Louis the Sixteenth, and he and Queen Marie Antoinette were guillotined in 1793.</div><div class="says"><button type="button" class="say" data-a="l4-zh">▶ 中文</button><button type="button" class="say" data-a="l4-en">▶ English</button></div></div>
+<div class="card"><b>第 5 步 · 1793到1794年</b><div>罗伯斯庇尔搞恐怖统治，大约三万七千人被处决。1794年，他自己也上了断头台。</div><div class="en-box" lang="en">Robespierre led the Reign of Terror. About 37,000 people were executed. In 1794 he was guillotined himself.</div><div class="says"><button type="button" class="say" data-a="l5-zh">▶ 中文</button><button type="button" class="say" data-a="l5-en">▶ English</button></div></div>
+<div class="card"><b>第 6 步 · 1795到1799年</b><div>督政府只照顾有钱人，国家很乱。1799年，拿破仑夺取了政权。</div><div class="en-box" lang="en">The Directory gave power to wealthy people and France was unstable. In 1799, Napoleon seized power.</div><div class="says"><button type="button" class="say" data-a="l6-zh">▶ 中文</button><button type="button" class="say" data-a="l6-en">▶ English</button></div></div>
+<div class="head"><h2>3. 十大考点</h2><button type="button" class="btn btn-outline" id="toggle-blur">遮住英文，自己说</button></div><div id="points">
+<div class="card"><b>1. 三个等级很不公平</b><div>教士和贵族人很少，却几乎不交税。普通老百姓占百分之九十八，大部分税都是他们交。</div><div class="en-box" lang="en">The system was unfair because the First and Second Estates paid almost no taxes, while the Third Estate, about 98 percent of the people, carried the tax burden.</div><div class="keys">必背词：<span lang="en">First Estate · Second Estate · Third Estate · taxes</span></div><div class="says"><button type="button" class="say" data-a="p1-zh">▶ 中文</button><button type="button" class="say" data-a="p1-en">▶ English</button></div></div>
+<div class="card"><b>2. 没钱又没粮</b><div>打仗花钱多，王室又乱花钱，庄稼还收成不好。国家没钱，面包很贵，很多人挨饿。</div><div class="en-box" lang="en">Expensive wars, royal overspending and bad harvests left France bankrupt and many families starving.</div><div class="keys">必背词：<span lang="en">wars · overspending · bad harvests · starving</span></div><div class="says"><button type="button" class="say" data-a="p2-zh">▶ 中文</button><button type="button" class="say" data-a="p2-en">▶ English</button></div></div>
+<div class="card"><b>3. 启蒙思想</b><div>伏尔泰、卢梭、孟德斯鸠这些思想家认为：国王的权力应该受限制，人应该有自由和权利。</div><div class="en-box" lang="en">Enlightenment thinkers questioned the Divine Right of Kings and argued for freedom, rights and equality.</div><div class="keys">必背词：<span lang="en">Enlightenment · Divine Right of Kings · equality</span></div><div class="says"><button type="button" class="say" data-a="p3-zh">▶ 中文</button><button type="button" class="say" data-a="p3-en">▶ English</button></div></div>
+<div class="card"><b>4. 《人权宣言》</b><div>它说男性公民有言论和信仰自由，法律面前人人平等。可是女性没有政治权利。</div><div class="en-box" lang="en">The Declaration of the Rights of Man protected basic freedoms and legal equality, but it left women out of political rights.</div><div class="keys">必背词：<span lang="en">Declaration · freedom · legal equality · women</span></div><div class="says"><button type="button" class="say" data-a="p4-zh">▶ 中文</button><button type="button" class="say" data-a="p4-en">▶ English</button></div></div>
+<div class="card"><b>5. 两派：温和和激进</b><div>吉伦特派想慢慢改。雅各宾派很激进，靠穷苦的城市工人支持，把国王处死了。</div><div class="en-box" lang="en">The Girondists were moderate, but the Jacobins were radical. With the support of the sans-culottes, they had the king executed.</div><div class="keys">必背词：<span lang="en">Girondists · Jacobins · sans-culottes</span></div><div class="says"><button type="button" class="say" data-a="p5-zh">▶ 中文</button><button type="button" class="say" data-a="p5-en">▶ English</button></div></div>
+<div class="card"><b>6. 外国打进来</b><div>奥地利和普鲁士想帮法国国王，派兵打法国。大家很害怕有内奸，激进派就用很严厉的办法。</div><div class="en-box" lang="en">When Austria and Prussia invaded, fear of enemies and traitors helped radical leaders justify extreme measures.</div><div class="keys">必背词：<span lang="en">Austria · Prussia · invasion · traitors</span></div><div class="says"><button type="button" class="say" data-a="p6-zh">▶ 中文</button><button type="button" class="say" data-a="p6-en">▶ English</button></div></div>
+<div class="card"><b>7. 为什么公开处决</b><div>在大家面前处决，是为了警告敌人。断头台又快，对所有人都一样。</div><div class="en-box" lang="en">Executions were public as a political warning to enemies. The guillotine was seen as fast and equal for everyone.</div><div class="keys">必背词：<span lang="en">political warning · guillotine · equal</span></div><div class="says"><button type="button" class="say" data-a="p7-zh">▶ 中文</button><button type="button" class="say" data-a="p7-en">▶ English</button></div></div>
+<div class="card"><b>8. 怎么评价罗伯斯庇尔</b><div>好的方面：推行公制单位、办学校、加强军队。坏的方面：搞恐怖统治，变成独裁者。</div><div class="en-box" lang="en">Although Robespierre supported the metric system, new schools and a stronger army, his Reign of Terror made him a dictator.</div><div class="keys">必背词：<span lang="en">metric system · schools · army · dictator</span></div><div class="says"><button type="button" class="say" data-a="p8-zh">▶ 中文</button><button type="button" class="say" data-a="p8-en">▶ English</button></div></div>
+<div class="card"><b>9. 督政府为什么失败</b><div>只让有钱人掌权，穷人得不到好处，官员贪污。大家希望有人来管好国家，就欢迎拿破仑。</div><div class="en-box" lang="en">The Directory failed because it favoured wealthy property owners, ignored the poor and was corrupt, so many people welcomed Napoleon.</div><div class="keys">必背词：<span lang="en">Directory · wealthy · corrupt · Napoleon</span></div><div class="says"><button type="button" class="say" data-a="p9-zh">▶ 中文</button><button type="button" class="say" data-a="p9-en">▶ English</button></div></div>
+<div class="card"><b>10. 最大的影响</b><div>结束了法国贵族的特权，把人权、平等、民主的想法传到了欧洲和全世界。</div><div class="en-box" lang="en">The greatest legacy of the French Revolution was ending feudal privileges and spreading ideas of rights, equality and democracy.</div><div class="keys">必背词：<span lang="en">legacy · rights · equality · democracy</span></div><div class="says"><button type="button" class="say" data-a="p10-zh">▶ 中文</button><button type="button" class="say" data-a="p10-en">▶ English</button></div></div>
+</div>
+<h2>4. 万能句型（考哪种题就套哪一个）</h2>
+<div class="card"><b>问原因：Why did ... happen?</b><div>看到 Why 就用它：填事件，再填两个原因。</div><div class="en-box" lang="en">[Event] happened mainly because of [reason 1] and [reason 2], which pushed people to demand change.</div><div class="says"><button type="button" class="say" data-a="f1-zh">▶ 中文</button><button type="button" class="say" data-a="f1-en">▶ English</button></div></div>
+<div class="card"><b>比较两边：Compare A and B</b><div>看到 Compare 就用它：先说相同，再说不同。</div><div class="en-box" lang="en">Both [A] and [B] wanted reform, but [A] was more moderate, whereas [B] used radical methods.</div><div class="says"><button type="button" class="say" data-a="f2-zh">▶ 中文</button><button type="button" class="say" data-a="f2-en">▶ English</button></div></div>
+<div class="card"><b>评价好坏：Hero or villain?</b><div>先说他做的好事，再说他造成的伤害。</div><div class="en-box" lang="en">Although [leader] improved society by [good thing], the use of [violence] harmed ordinary people.</div><div class="says"><button type="button" class="say" data-a="f3-zh">▶ 中文</button><button type="button" class="say" data-a="f3-en">▶ English</button></div></div>
+<div class="card"><b>问影响：What is the legacy?</b><div>看到 legacy 或 impact 就用它：说留下了什么想法。</div><div class="en-box" lang="en">The greatest legacy of [event] is the spread of [idea], showing that ordinary citizens can challenge unfair power.</div><div class="says"><button type="button" class="say" data-a="f4-zh">▶ 中文</button><button type="button" class="say" data-a="f4-en">▶ English</button></div></div>
+<h2>5. 选择题小测（12 题，点了马上知道对错）</h2><div class="score" id="score"></div><div id="quiz">
+<div class="card" data-q="0"><b lang="en">1. Who paid most of the taxes?</b><div>谁交了大部分的税？</div><div class="says"><button type="button" class="say" data-a="m1-zh">▶ 中文</button><button type="button" class="say" data-a="m1-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="1"><b lang="en">2. What did the Tennis Court Oath promise?</b><div>网球场宣誓发誓要做什么？</div><div class="says"><button type="button" class="say" data-a="m2-zh">▶ 中文</button><button type="button" class="say" data-a="m2-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="2"><b lang="en">3. What did people storm on July 14, 1789?</b><div>1789年7月14日，人们攻打了哪里？</div><div class="says"><button type="button" class="say" data-a="m3-zh">▶ 中文</button><button type="button" class="say" data-a="m3-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="3"><b lang="en">4. Why did women march to Versailles?</b><div>妇女为什么走到凡尔赛宫？</div><div class="says"><button type="button" class="say" data-a="m4-zh">▶ 中文</button><button type="button" class="say" data-a="m4-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="4"><b lang="en">5. Which idea did the Enlightenment challenge?</b><div>启蒙运动挑战了哪个说法？</div><div class="says"><button type="button" class="say" data-a="m5-zh">▶ 中文</button><button type="button" class="say" data-a="m5-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="5"><b lang="en">6. Who was left out of political rights?</b><div>谁没有得到政治权利？</div><div class="says"><button type="button" class="say" data-a="m6-zh">▶ 中文</button><button type="button" class="say" data-a="m6-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="6"><b lang="en">7. Which group was more radical?</b><div>哪一派更激进？</div><div class="says"><button type="button" class="say" data-a="m7-zh">▶ 中文</button><button type="button" class="say" data-a="m7-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="7"><b lang="en">8. Which countries invaded to help the French king?</b><div>哪两个国家出兵帮法国国王？</div><div class="says"><button type="button" class="say" data-a="m8-zh">▶ 中文</button><button type="button" class="say" data-a="m8-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="8"><b lang="en">9. Who led the Reign of Terror?</b><div>谁领导了恐怖统治？</div><div class="says"><button type="button" class="say" data-a="m9-zh">▶ 中文</button><button type="button" class="say" data-a="m9-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="9"><b lang="en">10. Why were executions held in public?</b><div>为什么公开处决？</div><div class="says"><button type="button" class="say" data-a="m10-zh">▶ 中文</button><button type="button" class="say" data-a="m10-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="10"><b lang="en">11. Who held power under the Directory?</b><div>督政府时期谁掌权？</div><div class="says"><button type="button" class="say" data-a="m11-zh">▶ 中文</button><button type="button" class="say" data-a="m11-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+<div class="card" data-q="11"><b lang="en">12. Who seized power in 1799?</b><div>1799年谁夺取了政权？</div><div class="says"><button type="button" class="say" data-a="m12-zh">▶ 中文</button><button type="button" class="say" data-a="m12-en">▶ English</button></div><div class="opts"></div><div class="why"></div></div>
+</div><button type="button" class="btn btn-outline" id="redo">重做一遍（选项会换顺序）</button>
+<h2>6. 笔记里的易错点</h2>
+<div class="card"><div class="bad">✗ For entertainment（为了娱乐）</div><div class="good" lang="en">✓ As a political warning to deter enemies.</div><div>公开处决不是为了好玩，是政治警告，用来吓住敌人。</div><div class="says"><button type="button" class="say" data-a="x1-zh">▶ 中文</button><button type="button" class="say" data-a="x1-en">▶ English</button></div></div>
+<div class="card"><div class="bad">✗ high text / hurgrey</div><div class="good" lang="en">✓ high taxes / hungry</div><div>税是 taxes，不是 text。饿是 hungry。</div><div class="says"><button type="button" class="say" data-a="x2-zh">▶ 中文</button><button type="button" class="say" data-a="x2-en">▶ English</button></div></div>
+<div class="card"><div class="bad">✗ Lamidu Papal</div><div class="good" lang="en">✓ L&#x27;Ami du peuple</div><div>这是马拉办的报纸，名字的意思是“人民之友”。</div><div class="says"><button type="button" class="say" data-a="x3-zh">▶ 中文</button><button type="button" class="say" data-a="x3-en">▶ English</button></div></div>
+<div class="card"><div class="bad">✗ Born in poor / exected</div><div class="good" lang="en">✓ Born into a poor family / executed</div><div>出身贫困要说 born into a poor family。处决是 executed。</div><div class="says"><button type="button" class="say" data-a="x4-zh">▶ 中文</button><button type="button" class="say" data-a="x4-en">▶ English</button></div></div>
+<h2>7. 听写拼单词（点“听”，打出来，对了变绿）</h2><div class="card" id="spell">
+<div class="spell"><span class="nm">1. 税</span><button type="button" class="say" data-a="w6-en">▶ 听</button><input data-ans="taxes" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 1 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">2. 被处决</span><button type="button" class="say" data-a="w15-en">▶ 听</button><input data-ans="executed" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 2 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">3. 断头台</span><button type="button" class="say" data-a="w16-en">▶ 听</button><input data-ans="guillotine" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 3 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">4. 启蒙运动</span><button type="button" class="say" data-a="w8-en">▶ 听</button><input data-ans="enlightenment" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 4 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">5. 君主制</span><button type="button" class="say" data-a="w2-en">▶ 听</button><input data-ans="monarchy" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 5 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">6. 宪法</span><button type="button" class="say" data-a="w10-en">▶ 听</button><input data-ans="constitution" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 6 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">7. 激进派</span><button type="button" class="say" data-a="w14-en">▶ 听</button><input data-ans="radical" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 7 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">8. 独裁者</span><button type="button" class="say" data-a="w18-en">▶ 听</button><input data-ans="dictator" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 8 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">9. 督政府</span><button type="button" class="say" data-a="w19-en">▶ 听</button><input data-ans="directory" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 9 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">10. 贵族</span><button type="button" class="say" data-a="w5-en">▶ 听</button><input data-ans="nobility" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 10 个单词"><span class="mark"></span></div>
+<div class="spell"><span class="nm">11. 饥饿的</span><button type="button" class="say" data-a="s11-en">▶ 听</button><input data-ans="hungry" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="第 11 个单词"><span class="mark"></span></div>
+</div>
+<h2>8. 简答题（先自己写，再看参考答案）</h2>
+<div class="card"><b lang="en">Q1. Explain THREE causes of the French Revolution.</b><div>写出法国大革命的三个原因。</div><div class="says"><button type="button" class="say" data-a="a1q-zh">▶ 中文</button><button type="button" class="say" data-a="a1q-en">▶ English</button></div><textarea id="a1" placeholder="用英文写 2 到 3 句"></textarea><details><summary>看参考答案和得分点</summary><div class="en-box" lang="en">First, the Third Estate paid most of the taxes while the clergy and nobility had privileges. Second, wars, royal overspending and bad harvests caused bankruptcy and hunger. Finally, Enlightenment ideas inspired people to demand equality.</div><div>第一，老百姓交大部分税，教士和贵族有特权。第二，打仗、王室乱花钱、粮食收成不好，国家没钱、人们挨饿。第三，启蒙思想让人们要求平等。</div><div>对照得分点，看自己写到了几个：<ul><li>税不公平</li><li>没钱、没粮</li><li>启蒙思想</li></ul></div><div class="says"><button type="button" class="say" data-a="a1-zh">▶ 中文</button><button type="button" class="say" data-a="a1-en">▶ English</button></div></details></div>
+<div class="card"><b lang="en">Q2. Why did the Reign of Terror happen, and how did it end?</b><div>恐怖统治为什么发生？怎么结束的？</div><div class="says"><button type="button" class="say" data-a="a2q-zh">▶ 中文</button><button type="button" class="say" data-a="a2q-en">▶ English</button></div><textarea id="a2" placeholder="用英文写 2 到 3 句"></textarea><details><summary>看参考答案和得分点</summary><div class="en-box" lang="en">The Reign of Terror happened because the Jacobin government feared foreign invasion and enemies inside France. It ended in 1794, when other leaders turned against Robespierre and sent him to the guillotine.</div><div>因为雅各宾派政府害怕外国入侵和国内的敌人。1794年结束：别的领导人反对罗伯斯庇尔，把他送上了断头台。</div><div>对照得分点，看自己写到了几个：<ul><li>怕外国和国内敌人</li><li>很多人被处决</li><li>1794年罗伯斯庇尔被处决</li></ul></div><div class="says"><button type="button" class="say" data-a="a2-zh">▶ 中文</button><button type="button" class="say" data-a="a2-en">▶ English</button></div></details></div>
+<div class="card"><b lang="en">Q3. Was Robespierre a hero or a villain? Give examples.</b><div>罗伯斯庇尔是英雄还是坏人？举例。</div><div class="says"><button type="button" class="say" data-a="a3q-zh">▶ 中文</button><button type="button" class="say" data-a="a3q-en">▶ English</button></div><textarea id="a3" placeholder="用英文写 2 到 3 句"></textarea><details><summary>看参考答案和得分点</summary><div class="en-box" lang="en">Robespierre was both. He supported the metric system, new schools and a stronger army. However, during the Reign of Terror he became a dictator and thousands of people were executed.</div><div>两面都有。他支持公制单位、新学校、更强的军队。可是在恐怖统治时，他成了独裁者，很多人被处决。</div><div>对照得分点，看自己写到了几个：<ul><li>说清你的看法</li><li>举一个好事</li><li>举一个坏事</li></ul></div><div class="says"><button type="button" class="say" data-a="a3-zh">▶ 中文</button><button type="button" class="say" data-a="a3-en">▶ English</button></div></details></div>
+<div class="card"><b lang="en">Q4. How did Napoleon rise, and what was the greatest legacy of the Revolution?</b><div>拿破仑怎么上台的？大革命最大的影响是什么？</div><div class="says"><button type="button" class="say" data-a="a4q-zh">▶ 中文</button><button type="button" class="say" data-a="a4q-en">▶ English</button></div><textarea id="a4" placeholder="用英文写 2 到 3 句"></textarea><details><summary>看参考答案和得分点</summary><div class="en-box" lang="en">The Directory was corrupt and unstable, so people welcomed Napoleon when he seized power in 1799. The greatest legacy of the Revolution was spreading ideas of human rights and equality.</div><div>督政府贪污又不稳定，所以1799年拿破仑夺权时人们欢迎他。大革命最大的影响是把人权和平等的想法传开了。</div><div>对照得分点，看自己写到了几个：<ul><li>督政府贪污、不稳</li><li>1799年拿破仑</li><li>人权和平等</li></ul></div><div class="says"><button type="button" class="say" data-a="a4-zh">▶ 中文</button><button type="button" class="say" data-a="a4-en">▶ English</button></div></details></div>
+<div class="epistemic-box">内容按课堂笔记和复习单整理。数字和说法如果和课本不一样，以课本和老师讲的为准。</div>
+</main>
+<div id="player"><div class="row">
+<audio id="au" controls preload="none"></audio>
+<button type="button" class="btn" data-all="all-zh-en">▶ 中英连听</button>
+<button type="button" class="btn" data-all="all-en">▶ 英文连听</button>
+<button type="button" class="btn" data-all="all-words">▶ 单词连听</button>
+<button type="button" class="btn btn-outline rate" data-rate="1">1×</button>
+<button type="button" class="btn btn-outline rate" data-rate="1.2">1.2×</button>
+<button type="button" class="btn btn-outline rate" data-rate="1.5">1.5×</button>
+</div></div>
+<script>
+(() => {
+  const QUIZ = [{"o": ["The Third Estate", "The clergy", "The nobility", "The king"], "w": "第三等级就是普通老百姓。"}, {"o": ["To write a constitution", "To execute the king", "To start a war", "To raise taxes"], "w": "第三等级发誓要写出宪法。"}, {"o": ["The Bastille", "Versailles", "A tennis court", "Austria"], "w": "是巴士底监狱。"}, {"o": ["Bread was scarce", "They wanted a new queen", "Schools were closed", "Napoleon asked them"], "w": "因为面包不够吃。"}, {"o": ["The Divine Right of Kings", "Human rights", "Equality", "Freedom of speech"], "w": "君权神授：国王说自己的权力是上帝给的。"}, {"o": ["Women", "Male citizens", "Lawyers", "Property owners"], "w": "《人权宣言》没有给女性政治权利。"}, {"o": ["The Jacobins", "The Girondists", "The clergy", "The nobility"], "w": "雅各宾派激进，吉伦特派温和。"}, {"o": ["Austria and Prussia", "Canada and America", "China and Japan", "Spain and Brazil"], "w": "是奥地利和普鲁士。"}, {"o": ["Robespierre", "Louis XVI", "Napoleon", "Rousseau"], "w": "是罗伯斯庇尔。"}, {"o": ["As a political warning", "For entertainment", "To save money", "To collect taxes"], "w": "是为了警告敌人。"}, {"o": ["Wealthy property owners", "The poor", "The king", "Women"], "w": "有钱、有财产的人。"}, {"o": ["Napoleon", "Marat", "Robespierre", "Marie Antoinette"], "w": "是拿破仑。"}];
+  const $$ = s => [...document.querySelectorAll(s)];
+  const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+  const au = document.getElementById("au");
+  let rate = Number(store.get("cwcl_fr_rate")) || 1, current = null;
+  const setRate = r => {
+    rate = r; au.defaultPlaybackRate = r; au.playbackRate = r;
+    $$(".rate").forEach(b => b.classList.toggle("on", Number(b.dataset.rate) === r));
+    store.set("cwcl_fr_rate", String(r));
+  };
+  const mark = b => { if (current) current.classList.remove("on"); current = b; if (b) b.classList.add("on"); };
+  const play = (name, btn) => {
+    if (current === btn && !au.paused) { au.pause(); mark(null); return; }
+    au.src = "audio/fr/" + name + ".mp3?v=20261216"; setRate(rate); mark(btn); au.play().catch(() => mark(null));
+  };
+  $$(".say").forEach(b => b.addEventListener("click", () => play(b.dataset.a, b)));
+  $$("[data-all]").forEach(b => b.addEventListener("click", () => play(b.dataset.all, b)));
+  $$(".rate").forEach(b => b.addEventListener("click", () => setRate(Number(b.dataset.rate))));
+  au.addEventListener("ended", () => mark(null));
+  au.addEventListener("play", () => { au.playbackRate = rate; });
+  setRate(rate);
 
-    <h2>一、 万能 4 大母题骨架（考哪个单元都能直接填词拿分）</h2>
-    <div class="card">
-      <strong>母题 1：解释原因（Why did [Event] happen?）</strong>
-      <div class="en-box"><strong>[Event]</strong> happened mainly because of <strong>[reason 1: e.g., high taxes / unfair system]</strong> and <strong>[reason 2: e.g., new ideas / starvation]</strong>, which pushed people to demand change.</div>
-    </div>
-    <div class="card">
-      <strong>母题 2：比较两派/两人（Compare [A] and [B]）</strong>
-      <div class="en-box">Both <strong>[A]</strong> and <strong>[B]</strong> wanted reform, but <strong>[A]</strong> was more moderate, whereas <strong>[B]</strong> used radical methods to achieve control.</div>
-    </div>
-    <div class="card">
-      <strong>母题 3：评价功过/英雄还是暴君（Evaluate [Leader/Policy]）</strong>
-      <div class="en-box">Although <strong>[Leader]</strong> improved society by <strong>[positive achievement]</strong>, their reliance on <strong>[violence / strict control]</strong> ultimately harmed ordinary people.</div>
-    </div>
-    <div class="card">
-      <strong>母题 4：历史遗产与影响（What is the legacy/impact of [Event]?）</strong>
-      <div class="en-box">The greatest legacy of <strong>[Event]</strong> is the spread of <strong>[core idea: e.g., human rights / equality]</strong>, showing that ordinary citizens can challenge unfair power.</div>
-    </div>
+  const points = document.getElementById("points"), tb = document.getElementById("toggle-blur");
+  tb.addEventListener("click", () => {
+    const on = points.classList.toggle("blur-mode");
+    tb.textContent = on ? "显示英文" : "遮住英文，自己说";
+    $$("#points .reveal").forEach(x => x.classList.remove("reveal"));
+  });
+  $$("#points .en-box, #points .keys span").forEach(x => x.addEventListener("click", () => x.classList.toggle("reveal")));
 
-    <h2>二、 法国大革命 6 步时间线（防选择题/排序题搞混先后）</h2>
-    <div class="timeline">
-      <span class="t-step">1. 三级会议 &amp; 网球场宣誓 (1789)</span> →
-      <span class="t-step">2. 攻占巴士底狱 &amp; 人权宣言 (1789.7)</span> →
-      <span class="t-step">3. 处决路易十六夫妇 (1793)</span> →
-      <span class="t-step">4. 罗伯斯庇尔恐怖统治 (1793–1794)</span> →
-      <span class="t-step">5. 督政府 Directory (1795–1799)</span> →
-      <span class="t-step">6. 拿破仑夺权结束革命 (1799)</span>
-    </div>
-
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:24px;margin-bottom:8px">
-      <h2 style="margin:0">三、 法国大革命 7 个高频考点速记（可开启遮罩自测）</h2>
-      <button type="button" class="btn btn-outline" id="toggle-blur">开启遮罩自测模式</button>
-    </div>
-
-    <div id="qa-list">
-      <div class="card">
-        <strong>1. 爆发原因（Causes）：</strong>第三等级重税饥荒 + 前两等级免税 + 启蒙思想
-        <div class="en-box">The Revolution began because the Third Estate suffered from high taxes and starvation while the clergy and nobility paid almost no taxes, and Enlightenment ideas inspired equality.</div>
-      </div>
-      <div class="card">
-        <strong>2. 启蒙运动（Enlightenment）的作用：</strong>挑战君权神授，传播人权与民主
-        <div class="en-box">The Enlightenment challenged the "Divine Right of Kings" and spread new ideas about human rights, freedom, and government by the people.</div>
-      </div>
-      <div class="card">
-        <strong>3. 网球场宣誓 &amp; 《人权宣言》：</strong>要求立宪与法律平等
-        <div class="en-box">Through the Tennis Court Oath and the Declaration of the Rights of Man, the Third Estate demanded a constitution, equal rights, and limits on the king's power.</div>
-      </div>
-      <div class="card">
-        <strong>4. 吉伦特派 vs. 雅各宾派：</strong>温和派 vs. 激进派
-        <div class="en-box">Both clubs wanted change, but the Girondists were moderate, whereas the Jacobins were radical, executed the king, and led the Reign of Terror.</div>
-      </div>
-      <div class="card">
-        <strong>5. 罗伯斯庇尔评价（Robespierre）：</strong>改革功绩 vs. 恐怖统治
-        <div class="en-box">Although Robespierre modernized France with the metric system, new schools, and a stronger army, his Reign of Terror executed around 37,000 people and made him a dictator.</div>
-      </div>
-      <div class="card">
-        <strong>6. 督政府为什么失败（Why did the Directory fail?）：</strong>只顾有产者、贫民权益倒退、民众渴望秩序
-        <div class="en-box">The Directory failed because it only gave power to wealthy property owners, ignored the poor, and left France unstable, allowing Napoleon to seize power in 1799.</div>
-      </div>
-      <div class="card">
-        <strong>7. 最大遗产（Greatest Legacy）：</strong>人权与平等观念深入人心
-        <div class="en-box">The greatest legacy of the French Revolution is the spread of basic human rights and legal equality, proving that ordinary citizens can overthrow an unjust monarchy.</div>
-      </div>
-    </div>
-
-    <h2>四、 你笔记里的 4 处真实扣分点订正</h2>
-    <table class="note-fix">
-      <thead><tr><th>原笔记写法（会扣分）</th><th>考场正确表达（直接替换）</th></tr></thead>
-      <tbody>
-        <tr><td>Why were executions public? → <em>For entertainment</em></td><td><strong>As a political warning</strong> to deter enemies and show citizens held power.</td></tr>
-        <tr><td><em>high text</em> / <em>hurgrey</em></td><td><strong>high taxes</strong>（税收）/ <strong>hungry</strong>（饥饿）</td></tr>
-        <tr><td><em>Lamidu Papal</em></td><td><strong>L'Ami du peuple</strong>（马拉创办的《人民之友》报）</td></tr>
-        <tr><td><em>Born in poor</em> / <em>exected</em></td><td><strong>Born into a poor family</strong> / <strong>executed</strong>（处决）</td></tr>
-      </tbody>
-    </table>
-
-    <h2>五、 5 个高频考场词拼写自测（拼对自动变绿）</h2>
-    <div class="card" id="spell-box">
-      <div class="spell-row"><span style="width:150px">1. 税收（复数）：</span><input data-ans="taxes" placeholder="t _ _ _ s" /><span></span></div>
-      <div class="spell-row"><span style="width:150px">2. 饥饿的：</span><input data-ans="hungry" placeholder="h _ _ _ _ y" /><span></span></div>
-      <div class="spell-row"><span style="width:150px">3. 被处决：</span><input data-ans="executed" placeholder="e _ _ _ _ _ _ d" /><span></span></div>
-      <div class="spell-row"><span style="width:150px">4. 断头台：</span><input data-ans="guillotine" placeholder="g _ _ _ _ _ _ _ _ e" /><span></span></div>
-      <div class="spell-row"><span style="width:150px">5. 启蒙运动：</span><input data-ans="enlightenment" placeholder="E _ _ _ _ _ _ _ _ _ _ _ t" /><span></span></div>
-    </div>
-
-    <h2>六、 考前模拟练笔（写完一键复制发给爸爸批改）</h2>
-    <div class="card">
-      <strong>题 A：</strong> Why did the Reign of Terror happen, and how did it end?（2–3 句）<br />
-      <strong>题 B：</strong> Was Robespierre a hero or a villain of the French Revolution? Explain with examples.（2–3 句）
-    </div>
-    <textarea id="sprint-draft" placeholder="在这里写下题 A 和题 B 的英文答案..."></textarea>
-    <button type="button" class="btn" id="copy-btn">一键复制答案发给爸爸</button>
-    <span id="copy-msg" style="margin-left:10px;color:var(--ok);font-weight:600;font-size:.9rem"></span>
-
-    <div class="epistemic-box">
-      <strong>考场提示：</strong> 不管考卷出哪个章节，只要先找准题目是“问原因 / 比两派 / 评功过 / 问影响”哪一类，把第一部分的万能句型套上去填入课本事实，就能稳拿大部分分数。
-    </div>
-  </main>
-
-  <script>
-    const qa = document.getElementById("qa-list"), tb = document.getElementById("toggle-blur");
-    tb.addEventListener("click", () => {
-      qa.classList.toggle("blur-mode");
-      tb.textContent = qa.classList.contains("blur-mode") ? "关闭遮罩（显示全部英文）" : "开启遮罩自测模式";
-      document.querySelectorAll(".en-box").forEach(b => b.classList.remove("reveal"));
-    });
-    document.querySelectorAll(".en-box").forEach(b => b.addEventListener("click", () => b.classList.toggle("reveal")));
-    document.querySelectorAll("#spell-box input").forEach(inp => inp.addEventListener("input", () => {
-      const v = inp.value.trim().toLowerCase(), a = inp.dataset.ans;
-      inp.classList.remove("ok", "err");
-      if (!v) { inp.nextElementSibling.textContent = ""; return; }
-      if (v === a) { inp.classList.add("ok"); inp.nextElementSibling.textContent = "✓ 正确"; }
-      else if (v.length >= a.length) { inp.classList.add("err"); inp.nextElementSibling.textContent = "✗ 再核对拼写"; }
-    }));
-    const d = document.getElementById("sprint-draft");
-    try { d.value = localStorage.getItem("cwcl_fr_sprint_v1") || ""; } catch (e) {}
-    d.addEventListener("input", () => { try { localStorage.setItem("cwcl_fr_sprint_v1", d.value); } catch (e) {} });
-    document.getElementById("copy-btn").addEventListener("click", async () => {
-      const t = d.value.trim();
-      if (!t) { document.getElementById("copy-msg").textContent = "先写几句再复制哦"; return; }
-      try { await navigator.clipboard.writeText(t); document.getElementById("copy-msg").textContent = "已复制！直接粘贴发给爸爸即可"; }
-      catch (e) { d.select(); document.execCommand("copy"); document.getElementById("copy-msg").textContent = "已复制！"; }
-    });
-    window.addEventListener("scroll", () => {
-      const h = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
-      document.getElementById("progress-bar").style.width = pct + "%";
-    });
-  </script>
-  <div id="player">
-    <div class="row">
-      <audio id="au" controls preload="none" src="audio/fr/all.mp3"></audio>
-      <button type="button" class="btn" id="play-all">▶ 全部连续播放</button>
-      <button type="button" class="rate" data-rate="1">1×</button>
-      <button type="button" class="rate" data-rate="1.2">1.2×</button>
-      <button type="button" class="rate" data-rate="1.5">1.5×</button>
-    </div>
-  </div>
-  <script>
-    (() => {
-      const au = document.getElementById("au"), rates = [...document.querySelectorAll("#player .rate")];
-      let rate = 1, current = null;
-      try { rate = Number(localStorage.getItem("cwcl_fr_rate")) || 1; } catch (e) {}
-      const setRate = r => {
-        rate = r; au.defaultPlaybackRate = r; au.playbackRate = r;
-        rates.forEach(b => b.classList.toggle("on", Number(b.dataset.rate) === r));
-        try { localStorage.setItem("cwcl_fr_rate", String(r)); } catch (e) {}
-      };
-      rates.forEach(b => b.addEventListener("click", () => setRate(Number(b.dataset.rate))));
-      const mark = btn => { if (current) current.classList.remove("on"); current = btn; if (btn) btn.classList.add("on"); };
-      const play = (name, btn) => {
-        const src = "audio/fr/" + name + ".mp3";
-        if (current === btn && !au.paused) { au.pause(); mark(null); return; }
-        au.src = src; setRate(rate); mark(btn); au.play().catch(() => mark(null));
-      };
-      const button = (name, host) => {
+  let right = 0, done = 0;
+  const score = document.getElementById("score");
+  const show = () => { score.textContent = "答对 " + right + " / " + QUIZ.length + (done === QUIZ.length ? "（做完了）" : ""); };
+  const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const deal = () => {
+    right = 0; done = 0; show();
+    $$("#quiz .card").forEach(card => {
+      const q = QUIZ[Number(card.dataset.q)], opts = card.querySelector(".opts"), why = card.querySelector(".why");
+      let answered = false;
+      opts.textContent = ""; why.textContent = "";
+      shuffle(q.o.slice()).forEach(text => {
         const b = document.createElement("button");
-        b.type = "button"; b.className = "say"; b.textContent = "▶ 听";
-        b.addEventListener("click", () => play(name, b));
-        host.appendChild(b);
-      };
-      const qaCards = [...document.querySelectorAll("#qa-list .card")];
-      [...document.querySelectorAll(".card")].filter(c => c.querySelector(".en-box") && !qaCards.includes(c)).forEach((c, i) => button("t" + (i + 1), c));
-      button("timeline", document.querySelector(".timeline"));
-      qaCards.forEach((c, i) => button("q" + (i + 1), c));
-      document.querySelectorAll(".note-fix tbody tr").forEach((r, i) => button("fix" + (i + 1), r.lastElementChild));
-      document.querySelectorAll("#spell-box .spell-row").forEach((r, i) => button("s" + (i + 1), r));
-      button("ex", document.getElementById("sprint-draft").previousElementSibling);
-      document.getElementById("play-all").addEventListener("click", () => { au.src = "audio/fr/all.mp3"; setRate(rate); mark(null); au.play().catch(() => {}); });
-      au.addEventListener("ended", () => mark(null));
-      au.addEventListener("play", () => { au.playbackRate = rate; });
-      setRate(rate);
-    })();
-  </script>
+        b.type = "button"; b.lang = "en"; b.textContent = text;
+        b.addEventListener("click", () => {
+          if (answered) return;
+          answered = true; done++;
+          const ok = text === q.o[0];
+          if (ok) right++; else b.classList.add("wrong");
+          [...opts.children].find(x => x.textContent === q.o[0]).classList.add("right");
+          why.textContent = (ok ? "✓ 答对了。" : "✗ 再记一下。") + q.w;
+          show();
+        });
+        opts.appendChild(b);
+      });
+    });
+  };
+  document.getElementById("redo").addEventListener("click", deal);
+  deal();
+
+  $$("#spell input").forEach(inp => inp.addEventListener("input", () => {
+    const v = inp.value.trim().toLowerCase(), a = inp.dataset.ans, mk = inp.nextElementSibling;
+    inp.classList.remove("ok", "err"); mk.textContent = "";
+    if (v === a) { inp.classList.add("ok"); mk.textContent = "✓ 对了"; }
+    else if (v.length >= a.length) { inp.classList.add("err"); mk.textContent = "✗ 再听一遍"; }
+  }));
+  $$("textarea").forEach(t => {
+    t.value = store.get("cwcl_fr_" + t.id) || "";
+    t.addEventListener("input", () => store.set("cwcl_fr_" + t.id, t.value));
+  });
+  addEventListener("scroll", () => {
+    const h = document.documentElement.scrollHeight - innerHeight;
+    document.getElementById("progress-bar").style.width = (h > 0 ? scrollY / h * 100 : 0) + "%";
+  });
+})();
+</script>
 </body>
 </html>
