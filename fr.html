@@ -3,77 +3,110 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>考前24小时冲刺：法国大革命（Social Studies 9）</title>
+  <title>Social Studies 9 考前全能冲刺单（万能题型骨架 + 法国大革命补丁）</title>
   <style>
-    :root { --bg-paper: #FAF8F5; --card:#fff; --text:#1f2328; --muted:#57606a; --accent:#0969da; --soft:#eef6ff; --border:#d0d7de; --ok:#1a7f37; --warn:#cf222e; }
-    * { box-sizing:border-box; }
-    body { margin:0; padding:24px 14px 60px; background:var(--bg-paper); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.7; }
-    #progress-bar { position:fixed; top:0; left:0; height:4px; width:0%; background:var(--accent); z-index:999; transition:width 0.12s linear; }
-    .container { max-width: 720px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:28px 32px; box-shadow:0 4px 18px rgba(0,0,0,.04); }
-    .source-badge { display:inline-block; font-size:.82rem; color:#cf222e; background:#ffebe9; border:1px solid #ff8182; border-radius:999px; padding:2px 10px; font-weight:700; margin-bottom:8px; }
-    h1 { margin:0 0 6px; font-size:1.6rem; }
-    h2 { margin-top:26px; font-size:1.18rem; border-left:4px solid var(--accent); padding-left:10px; }
-    .sub { color:var(--muted); font-size:.93rem; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:18px; }
-    .card { border:1px solid var(--border); border-radius:8px; padding:13px 15px; margin:11px 0; background:#fafbfc; }
-    .en-box { background:var(--soft); border:1px solid #b6e3ff; border-radius:6px; padding:9px 12px; margin-top:7px; font-family:Georgia,serif; font-size:.97rem; }
-    .blur-mode .en-box { filter:blur(5px); cursor:pointer; user-select:none; }
-    .blur-mode .en-box.reveal { filter:none; }
-    .btn { border:1px solid var(--accent); background:var(--accent); color:#fff; padding:6px 13px; border-radius:6px; cursor:pointer; font-size:.88rem; font-weight:600; }
-    .btn-outline { background:#fff; color:var(--accent); }
-    .spell-row { display:flex; align-items:center; gap:10px; margin:8px 0; flex-wrap:wrap; }
-    .spell-row input { border:1px solid var(--border); border-radius:6px; padding:6px 10px; font-size:.95rem; width:190px; }
-    .spell-row input.ok { border-color:var(--ok); background:#dafbe1; }
-    .spell-row input.err { border-color:var(--warn); background:#ffebe9; }
-    textarea { width:100%; min-height:110px; border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-family:inherit; font-size:.95rem; line-height:1.6; margin:8px 0; }
-    .note-fix { width:100%; border-collapse:collapse; font-size:.91rem; margin:10px 0; }
-    .note-fix th, .note-fix td { border:1px solid var(--border); padding:8px 10px; text-align:left; }
-    .note-fix th { background:#f6f8fa; }
-    .epistemic-box { margin-top:22px; padding:14px 18px; border-radius:8px; background:var(--bg-paper); border:1px solid var(--border); font-size:.92rem; }
+    :root { --bg-paper: #FAF8F5; --card: #fff; --text: #1f2328; --muted: #57606a; --accent: #0969da; --soft: #eef6ff; --border: #d0d7de; --ok: #1a7f37; --warn: #cf222e; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 14px 60px; background: var(--bg-paper); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
+    #progress-bar { position: fixed; top: 0; left: 0; height: 4px; width: 0%; background: var(--accent); z-index: 999; transition: width 0.12s linear; }
+    .container { max-width: 720px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 28px 32px; box-shadow: 0 4px 18px rgba(0,0,0,.04); }
+    .source-badge { display: inline-block; font-size: .82rem; color: #cf222e; background: #ffebe9; border: 1px solid #ff8182; border-radius: 999px; padding: 2px 10px; font-weight: 700; margin-bottom: 8px; }
+    h1 { margin: 0 0 6px; font-size: 1.56rem; line-height: 1.3; }
+    h2 { margin-top: 26px; font-size: 1.16rem; border-left: 4px solid var(--accent); padding-left: 10px; }
+    .sub { color: var(--muted); font-size: .92rem; padding-bottom: 14px; border-bottom: 1px solid var(--border); margin-bottom: 18px; }
+    .card { border: 1px solid var(--border); border-radius: 8px; padding: 13px 15px; margin: 10px 0; background: #fafbfc; }
+    .en-box { background: var(--soft); border: 1px solid #b6e3ff; border-radius: 6px; padding: 8px 12px; margin-top: 6px; font-family: Georgia, serif; font-size: .96rem; }
+    .blur-mode .en-box { filter: blur(5px); cursor: pointer; user-select: none; }
+    .blur-mode .en-box.reveal { filter: none; }
+    .btn { border: 1px solid var(--accent); background: var(--accent); color: #fff; padding: 6px 13px; border-radius: 6px; cursor: pointer; font-size: .88rem; font-weight: 600; }
+    .btn-outline { background: #fff; color: var(--accent); }
+    .timeline { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: .88rem; margin: 8px 0; }
+    .t-step { background: #f6f8fa; border: 1px solid var(--border); border-radius: 6px; padding: 4px 9px; font-weight: 600; }
+    .spell-row { display: flex; align-items: center; gap: 10px; margin: 8px 0; flex-wrap: wrap; }
+    .spell-row input { border: 1px solid var(--border); border-radius: 6px; padding: 6px 10px; font-size: .95rem; width: 190px; }
+    .spell-row input.ok { border-color: var(--ok); background: #dafbe1; }
+    .spell-row input.err { border-color: var(--warn); background: #ffebe9; }
+    textarea { width: 100%; min-height: 115px; border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; font-family: inherit; font-size: .95rem; line-height: 1.6; margin: 8px 0; }
+    .note-fix { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 10px 0; }
+    .note-fix th, .note-fix td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    .note-fix th { background: #f6f8fa; }
+    .epistemic-box { margin-top: 22px; padding: 14px 18px; border-radius: 8px; background: var(--bg-paper); border: 1px solid var(--border); font-size: .91rem; }
   </style>
 </head>
 <body>
   <div id="progress-bar"></div>
   <main class="container">
-    <span class="source-badge">考前最后 24 小时 · 极限提分冲刺单（CWCL-SS9）</span>
-    <h1>Social Studies 9：法国大革命考前救命冲刺</h1>
-    <div class="sub">目标：不背整本课本，只抓必考 5 句因果模板 + 扫清笔记扣分硬伤 + 练熟 2 道简答题</div>
+    <span class="source-badge">Social Studies 9 · 考前最后 24 小时全能冲刺单</span>
+    <h1>万能答题骨架 + 法国大革命高频补丁</h1>
+    <div class="sub">不押宝单一背诵：先掌握考任何单元都能套的 4 个母题句型，再补齐法国大革命时间线与讲义漏洞</div>
 
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
-      <strong>步骤 1：必背 5 个核心考点（读熟 3 遍，点击右侧可切换遮罩自测）</strong>
+    <h2>一、 万能 4 大母题骨架（考哪个单元都能直接填词拿分）</h2>
+    <div class="card">
+      <strong>母题 1：解释原因（Why did [Event] happen?）</strong>
+      <div class="en-box"><strong>[Event]</strong> happened mainly because of <strong>[reason 1: e.g., high taxes / unfair system]</strong> and <strong>[reason 2: e.g., new ideas / starvation]</strong>, which pushed people to demand change.</div>
+    </div>
+    <div class="card">
+      <strong>母题 2：比较两派/两人（Compare [A] and [B]）</strong>
+      <div class="en-box">Both <strong>[A]</strong> and <strong>[B]</strong> wanted reform, but <strong>[A]</strong> was more moderate, whereas <strong>[B]</strong> used radical methods to achieve control.</div>
+    </div>
+    <div class="card">
+      <strong>母题 3：评价功过/英雄还是暴君（Evaluate [Leader/Policy]）</strong>
+      <div class="en-box">Although <strong>[Leader]</strong> improved society by <strong>[positive achievement]</strong>, their reliance on <strong>[violence / strict control]</strong> ultimately harmed ordinary people.</div>
+    </div>
+    <div class="card">
+      <strong>母题 4：历史遗产与影响（What is the legacy/impact of [Event]?）</strong>
+      <div class="en-box">The greatest legacy of <strong>[Event]</strong> is the spread of <strong>[core idea: e.g., human rights / equality]</strong>, showing that ordinary citizens can challenge unfair power.</div>
+    </div>
+
+    <h2>二、 法国大革命 6 步时间线（防选择题/排序题搞混先后）</h2>
+    <div class="timeline">
+      <span class="t-step">1. 三级会议 &amp; 网球场宣誓 (1789)</span> →
+      <span class="t-step">2. 攻占巴士底狱 &amp; 人权宣言 (1789.7)</span> →
+      <span class="t-step">3. 处决路易十六夫妇 (1793)</span> →
+      <span class="t-step">4. 罗伯斯庇尔恐怖统治 (1793–1794)</span> →
+      <span class="t-step">5. 督政府 Directory (1795–1799)</span> →
+      <span class="t-step">6. 拿破仑夺权结束革命 (1799)</span>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-top:24px;margin-bottom:8px">
+      <h2 style="margin:0">三、 法国大革命 7 个高频考点速记（可开启遮罩自测）</h2>
       <button type="button" class="btn btn-outline" id="toggle-blur">开启遮罩自测模式</button>
     </div>
 
     <div id="qa-list">
       <div class="card">
-        <strong>1. 为什么爆发法国大革命？（Causes）</strong>
-        <div style="color:var(--muted);font-size:.9rem">中文逻辑：第三等级（98%人口）重税饥荒 + 前两等级特权免税 + 启蒙思想激励平等</div>
-        <div class="en-box">The French Revolution broke out because the Third Estate faced heavy taxes and starvation while the clergy and nobility enjoyed unfair privileges, and Enlightenment ideas inspired people to demand equality.</div>
+        <strong>1. 爆发原因（Causes）：</strong>第三等级重税饥荒 + 前两等级免税 + 启蒙思想
+        <div class="en-box">The Revolution began because the Third Estate suffered from high taxes and starvation while the clergy and nobility paid almost no taxes, and Enlightenment ideas inspired equality.</div>
       </div>
       <div class="card">
-        <strong>2. 启蒙运动（Enlightenment）起了什么作用？</strong>
-        <div style="color:var(--muted);font-size:.9rem">中文逻辑：挑战“君权神授”，传播基本人权、自由与人民主权</div>
-        <div class="en-box">The Enlightenment challenged the "Divine Right of Kings" and spread new ideas about basic human rights, freedom, and government by the people.</div>
+        <strong>2. 启蒙运动（Enlightenment）的作用：</strong>挑战君权神授，传播人权与民主
+        <div class="en-box">The Enlightenment challenged the "Divine Right of Kings" and spread new ideas about human rights, freedom, and government by the people.</div>
       </div>
       <div class="card">
-        <strong>3. 吉伦特派（Girondists）vs. 雅各宾派（Jacobins）有什么区别？</strong>
-        <div style="color:var(--muted);font-size:.9rem">中文逻辑：吉伦特派较温和；雅各宾派激进、主张处决国王并主导恐怖统治</div>
-        <div class="en-box">Both groups wanted change, but the Girondists were more moderate, whereas the Jacobins were radical, wanted to execute the king, and later led the Reign of Terror.</div>
+        <strong>3. 网球场宣誓 &amp; 《人权宣言》：</strong>要求立宪与法律平等
+        <div class="en-box">Through the Tennis Court Oath and the Declaration of the Rights of Man, the Third Estate demanded a constitution, equal rights, and limits on the king's power.</div>
       </div>
       <div class="card">
-        <strong>4. 如何评价罗伯斯庇尔（Robespierre）？（大概率考大题）</strong>
-        <div style="color:var(--muted);font-size:.9rem">中文逻辑：功（公制、新学校、强军）过（恐怖统治处决约3.7万人，沦为独裁者）</div>
-        <div class="en-box">Although Robespierre modernized France by introducing the metric system, new schools, and a stronger army, his Reign of Terror executed around 37,000 people and turned him into a dictator.</div>
+        <strong>4. 吉伦特派 vs. 雅各宾派：</strong>温和派 vs. 激进派
+        <div class="en-box">Both clubs wanted change, but the Girondists were moderate, whereas the Jacobins were radical, executed the king, and led the Reign of Terror.</div>
       </div>
       <div class="card">
-        <strong>5. 法国大革命最大的遗产是什么？（Greatest Legacy · 导学单空题补全）</strong>
-        <div style="color:var(--muted);font-size:.9rem">中文逻辑：确立普遍人权与法律平等，证明平民可以推翻不公的君主专制</div>
+        <strong>5. 罗伯斯庇尔评价（Robespierre）：</strong>改革功绩 vs. 恐怖统治
+        <div class="en-box">Although Robespierre modernized France with the metric system, new schools, and a stronger army, his Reign of Terror executed around 37,000 people and made him a dictator.</div>
+      </div>
+      <div class="card">
+        <strong>6. 督政府为什么失败（Why did the Directory fail?）：</strong>只顾有产者、贫民权益倒退、民众渴望秩序
+        <div class="en-box">The Directory failed because it only gave power to wealthy property owners, ignored the poor, and left France unstable, allowing Napoleon to seize power in 1799.</div>
+      </div>
+      <div class="card">
+        <strong>7. 最大遗产（Greatest Legacy）：</strong>人权与平等观念深入人心
         <div class="en-box">The greatest legacy of the French Revolution is the spread of basic human rights and legal equality, proving that ordinary citizens can overthrow an unjust monarchy.</div>
       </div>
     </div>
 
-    <h2>步骤 2：你笔记里的 4 处真实扣分点订正</h2>
+    <h2>四、 你笔记里的 4 处真实扣分点订正</h2>
     <table class="note-fix">
-      <thead><tr><th>你原笔记写法（会扣分）</th><th>考场正确表达（直接替换）</th></tr></thead>
+      <thead><tr><th>原笔记写法（会扣分）</th><th>考场正确表达（直接替换）</th></tr></thead>
       <tbody>
         <tr><td>Why were executions public? → <em>For entertainment</em></td><td><strong>As a political warning</strong> to deter enemies and show citizens held power.</td></tr>
         <tr><td><em>high text</em> / <em>hurgrey</em></td><td><strong>high taxes</strong>（税收）/ <strong>hungry</strong>（饥饿）</td></tr>
@@ -82,7 +115,7 @@
       </tbody>
     </table>
 
-    <h2>步骤 3：5 个高频考场词拼写自测（拼对自动变绿）</h2>
+    <h2>五、 5 个高频考场词拼写自测（拼对自动变绿）</h2>
     <div class="card" id="spell-box">
       <div class="spell-row"><span style="width:150px">1. 税收（复数）：</span><input data-ans="taxes" placeholder="t _ _ _ s" /><span></span></div>
       <div class="spell-row"><span style="width:150px">2. 饥饿的：</span><input data-ans="hungry" placeholder="h _ _ _ _ y" /><span></span></div>
@@ -91,7 +124,7 @@
       <div class="spell-row"><span style="width:150px">5. 启蒙运动：</span><input data-ans="enlightenment" placeholder="E _ _ _ _ _ _ _ _ _ _ _ t" /><span></span></div>
     </div>
 
-    <h2>步骤 4：睡前模拟练笔（写完一键复制发给爸爸批改）</h2>
+    <h2>六、 考前模拟练笔（写完一键复制发给爸爸批改）</h2>
     <div class="card">
       <strong>题 A：</strong> Why did the Reign of Terror happen, and how did it end?（2–3 句）<br />
       <strong>题 B：</strong> Was Robespierre a hero or a villain of the French Revolution? Explain with examples.（2–3 句）
@@ -101,7 +134,7 @@
     <span id="copy-msg" style="margin-left:10px;color:var(--ok);font-weight:600;font-size:.9rem"></span>
 
     <div class="epistemic-box">
-      <strong>考场提示：</strong> 简答题遇到没背熟的细节不要空着，优先用完整主谓宾句子写出“原因（because）+ 结果（as a result / ultimately）”与 1 个具体史实，就能稳稳拿到大部分步骤分。
+      <strong>考场提示：</strong> 不管考卷出哪个章节，只要先找准题目是“问原因 / 比两派 / 评功过 / 问影响”哪一类，把第一部分的万能句型套上去填入课本事实，就能稳拿大部分分数。
     </div>
   </main>
 
