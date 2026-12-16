@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>è€ƒå‰24å°æ—¶å†²åˆºï¼šæ³•å›½å¤§é©å‘½ï¼ˆSocial Studies 9ï¼‰</title>
+  <style>
+    :root { --bg-paper: #FAF8F5; --card:#fff; --text:#1f2328; --muted:#57606a; --accent:#0969da; --soft:#eef6ff; --border:#d0d7de; --ok:#1a7f37; --warn:#cf222e; }
+    * { box-sizing:border-box; }
+    body { margin:0; padding:24px 14px 60px; background:var(--bg-paper); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.7; }
+    #progress-bar { position:fixed; top:0; left:0; height:4px; width:0%; background:var(--accent); z-index:999; transition:width 0.12s linear; }
+    .container { max-width: 720px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:28px 32px; box-shadow:0 4px 18px rgba(0,0,0,.04); }
+    .source-badge { display:inline-block; font-size:.82rem; color:#cf222e; background:#ffebe9; border:1px solid #ff8182; border-radius:999px; padding:2px 10px; font-weight:700; margin-bottom:8px; }
+    h1 { margin:0 0 6px; font-size:1.6rem; }
+    h2 { margin-top:26px; font-size:1.18rem; border-left:4px solid var(--accent); padding-left:10px; }
+    .sub { color:var(--muted); font-size:.93rem; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:18px; }
+    .card { border:1px solid var(--border); border-radius:8px; padding:13px 15px; margin:11px 0; background:#fafbfc; }
+    .en-box { background:var(--soft); border:1px solid #b6e3ff; border-radius:6px; padding:9px 12px; margin-top:7px; font-family:Georgia,serif; font-size:.97rem; }
+    .blur-mode .en-box { filter:blur(5px); cursor:pointer; user-select:none; }
+    .blur-mode .en-box.reveal { filter:none; }
+    .btn { border:1px solid var(--accent); background:var(--accent); color:#fff; padding:6px 13px; border-radius:6px; cursor:pointer; font-size:.88rem; font-weight:600; }
+    .btn-outline { background:#fff; color:var(--accent); }
+    .spell-row { display:flex; align-items:center; gap:10px; margin:8px 0; flex-wrap:wrap; }
+    .spell-row input { border:1px solid var(--border); border-radius:6px; padding:6px 10px; font-size:.95rem; width:190px; }
+    .spell-row input.ok { border-color:var(--ok); background:#dafbe1; }
+    .spell-row input.err { border-color:var(--warn); background:#ffebe9; }
+    textarea { width:100%; min-height:110px; border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-family:inherit; font-size:.95rem; line-height:1.6; margin:8px 0; }
+    .note-fix { width:100%; border-collapse:collapse; font-size:.91rem; margin:10px 0; }
+    .note-fix th, .note-fix td { border:1px solid var(--border); padding:8px 10px; text-align:left; }
+    .note-fix th { background:#f6f8fa; }
+    .epistemic-box { margin-top:22px; padding:14px 18px; border-radius:8px; background:var(--bg-paper); border:1px solid var(--border); font-size:.92rem; }
+  </style>
+</head>
+<body>
+  <div id="progress-bar"></div>
+  <main class="container">
+    <span class="source-badge">è€ƒå‰æœ€åŽ 24 å°æ—¶ Â· æžé™æåˆ†å†²åˆºå•ï¼ˆCWCL-SS9ï¼‰</span>
+    <h1>Social Studies 9ï¼šæ³•å›½å¤§é©å‘½è€ƒå‰æ•‘å‘½å†²åˆº</h1>
+    <div class="sub">ç›®æ ‡ï¼šä¸èƒŒæ•´æœ¬è¯¾æœ¬ï¼ŒåªæŠ“å¿…è€ƒ 5 å¥å› æžœæ¨¡æ¿ + æ‰«æ¸…ç¬”è®°æ‰£åˆ†ç¡¬ä¼¤ + ç»ƒç†Ÿ 2 é“ç®€ç­”é¢˜</div>
+
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px">
+      <strong>æ­¥éª¤ 1ï¼šå¿…èƒŒ 5 ä¸ªæ ¸å¿ƒè€ƒç‚¹ï¼ˆè¯»ç†Ÿ 3 éï¼Œç‚¹å‡»å³ä¾§å¯åˆ‡æ¢é®ç½©è‡ªæµ‹ï¼‰</strong>
+      <button type="button" class="btn btn-outline" id="toggle-blur">å¼€å¯é®ç½©è‡ªæµ‹æ¨¡å¼</button>
+    </div>
+
+    <div id="qa-list">
+      <div class="card">
+        <strong>1. ä¸ºä»€ä¹ˆçˆ†å‘æ³•å›½å¤§é©å‘½ï¼Ÿï¼ˆCausesï¼‰</strong>
+        <div style="color:var(--muted);font-size:.9rem">ä¸­æ–‡é€»è¾‘ï¼šç¬¬ä¸‰ç­‰çº§ï¼ˆ98%äººå£ï¼‰é‡ç¨Žé¥¥è’ + å‰ä¸¤ç­‰çº§ç‰¹æƒå…ç¨Ž + å¯è’™æ€æƒ³æ¿€åŠ±å¹³ç­‰</div>
+        <div class="en-box">The French Revolution broke out because the Third Estate faced heavy taxes and starvation while the clergy and nobility enjoyed unfair privileges, and Enlightenment ideas inspired people to demand equality.</div>
+      </div>
+      <div class="card">
+        <strong>2. å¯è’™è¿åŠ¨ï¼ˆEnlightenmentï¼‰èµ·äº†ä»€ä¹ˆä½œç”¨ï¼Ÿ</strong>
+        <div style="color:var(--muted);font-size:.9rem">ä¸­æ–‡é€»è¾‘ï¼šæŒ‘æˆ˜â€œå›æƒç¥žæŽˆâ€ï¼Œä¼ æ’­åŸºæœ¬äººæƒã€è‡ªç”±ä¸Žäººæ°‘ä¸»æƒ</div>
+        <div class="en-box">The Enlightenment challenged the "Divine Right of Kings" and spread new ideas about basic human rights, freedom, and government by the people.</div>
+      </div>
+      <div class="card">
+        <strong>3. å‰ä¼¦ç‰¹æ´¾ï¼ˆGirondistsï¼‰vs. é›…å„å®¾æ´¾ï¼ˆJacobinsï¼‰æœ‰ä»€ä¹ˆåŒºåˆ«ï¼Ÿ</strong>
+        <div style="color:var(--muted);font-size:.9rem">ä¸­æ–‡é€»è¾‘ï¼šå‰ä¼¦ç‰¹æ´¾è¾ƒæ¸©å’Œï¼›é›…å„å®¾æ´¾æ¿€è¿›ã€ä¸»å¼ å¤„å†³å›½çŽ‹å¹¶ä¸»å¯¼ææ€–ç»Ÿæ²»</div>
+        <div class="en-box">Both groups wanted change, but the Girondists were more moderate, whereas the Jacobins were radical, wanted to execute the king, and later led the Reign of Terror.</div>
+      </div>
+      <div class="card">
+        <strong>4. å¦‚ä½•è¯„ä»·ç½—ä¼¯æ–¯åº‡å°”ï¼ˆRobespierreï¼‰ï¼Ÿï¼ˆå¤§æ¦‚çŽ‡è€ƒå¤§é¢˜ï¼‰</strong>
+        <div style="color:var(--muted);font-size:.9rem">ä¸­æ–‡é€»è¾‘ï¼šåŠŸï¼ˆå…¬åˆ¶ã€æ–°å­¦æ ¡ã€å¼ºå†›ï¼‰è¿‡ï¼ˆææ€–ç»Ÿæ²»å¤„å†³çº¦3.7ä¸‡äººï¼Œæ²¦ä¸ºç‹¬è£è€…ï¼‰</div>
+        <div class="en-box">Although Robespierre modernized France by introducing the metric system, new schools, and a stronger army, his Reign of Terror executed around 37,000 people and turned him into a dictator.</div>
+      </div>
+      <div class="card">
+        <strong>5. æ³•å›½å¤§é©å‘½æœ€å¤§çš„é—äº§æ˜¯ä»€ä¹ˆï¼Ÿï¼ˆGreatest Legacy Â· å¯¼å­¦å•ç©ºé¢˜è¡¥å…¨ï¼‰</strong>
+        <div style="color:var(--muted);font-size:.9rem">ä¸­æ–‡é€»è¾‘ï¼šç¡®ç«‹æ™®éäººæƒä¸Žæ³•å¾‹å¹³ç­‰ï¼Œè¯æ˜Žå¹³æ°‘å¯ä»¥æŽ¨ç¿»ä¸å…¬çš„å›ä¸»ä¸“åˆ¶</div>
+        <div class="en-box">The greatest legacy of the French Revolution is the spread of basic human rights and legal equality, proving that ordinary citizens can overthrow an unjust monarchy.</div>
+      </div>
+    </div>
+
+    <h2>æ­¥éª¤ 2ï¼šä½ ç¬”è®°é‡Œçš„ 4 å¤„çœŸå®žæ‰£åˆ†ç‚¹è®¢æ­£</h2>
+    <table class="note-fix">
+      <thead><tr><th>ä½ åŽŸç¬”è®°å†™æ³•ï¼ˆä¼šæ‰£åˆ†ï¼‰</th><th>è€ƒåœºæ­£ç¡®è¡¨è¾¾ï¼ˆç›´æŽ¥æ›¿æ¢ï¼‰</th></tr></thead>
+      <tbody>
+        <tr><td>Why were executions public? â†’ <em>For entertainment</em></td><td><strong>As a political warning</strong> to deter enemies and show citizens held power.</td></tr>
+        <tr><td><em>high text</em> / <em>hurgrey</em></td><td><strong>high taxes</strong>ï¼ˆç¨Žæ”¶ï¼‰/ <strong>hungry</strong>ï¼ˆé¥¥é¥¿ï¼‰</td></tr>
+        <tr><td><em>Lamidu Papal</em></td><td><strong>L'Ami du peuple</strong>ï¼ˆé©¬æ‹‰åˆ›åŠžçš„ã€Šäººæ°‘ä¹‹å‹ã€‹æŠ¥ï¼‰</td></tr>
+        <tr><td><em>Born in poor</em> / <em>exected</em></td><td><strong>Born into a poor family</strong> / <strong>executed</strong>ï¼ˆå¤„å†³ï¼‰</td></tr>
+      </tbody>
+    </table>
+
+    <h2>æ­¥éª¤ 3ï¼š5 ä¸ªé«˜é¢‘è€ƒåœºè¯æ‹¼å†™è‡ªæµ‹ï¼ˆæ‹¼å¯¹è‡ªåŠ¨å˜ç»¿ï¼‰</h2>
+    <div class="card" id="spell-box">
+      <div class="spell-row"><span style="width:150px">1. ç¨Žæ”¶ï¼ˆå¤æ•°ï¼‰ï¼š</span><input data-ans="taxes" placeholder="t _ _ _ s" /><span></span></div>
+      <div class="spell-row"><span style="width:150px">2. é¥¥é¥¿çš„ï¼š</span><input data-ans="hungry" placeholder="h _ _ _ _ y" /><span></span></div>
+      <div class="spell-row"><span style="width:150px">3. è¢«å¤„å†³ï¼š</span><input data-ans="executed" placeholder="e _ _ _ _ _ _ d" /><span></span></div>
+      <div class="spell-row"><span style="width:150px">4. æ–­å¤´å°ï¼š</span><input data-ans="guillotine" placeholder="g _ _ _ _ _ _ _ _ e" /><span></span></div>
+      <div class="spell-row"><span style="width:150px">5. å¯è’™è¿åŠ¨ï¼š</span><input data-ans="enlightenment" placeholder="E _ _ _ _ _ _ _ _ _ _ _ t" /><span></span></div>
+    </div>
+
+    <h2>æ­¥éª¤ 4ï¼šç¡å‰æ¨¡æ‹Ÿç»ƒç¬”ï¼ˆå†™å®Œä¸€é”®å¤åˆ¶å‘ç»™çˆ¸çˆ¸æ‰¹æ”¹ï¼‰</h2>
+    <div class="card">
+      <strong>é¢˜ Aï¼š</strong> Why did the Reign of Terror happen, and how did it end?ï¼ˆ2â€“3 å¥ï¼‰<br />
+      <strong>é¢˜ Bï¼š</strong> Was Robespierre a hero or a villain of the French Revolution? Explain with examples.ï¼ˆ2â€“3 å¥ï¼‰
+    </div>
+    <textarea id="sprint-draft" placeholder="åœ¨è¿™é‡Œå†™ä¸‹é¢˜ A å’Œé¢˜ B çš„è‹±æ–‡ç­”æ¡ˆ..."></textarea>
+    <button type="button" class="btn" id="copy-btn">ä¸€é”®å¤åˆ¶ç­”æ¡ˆå‘ç»™çˆ¸çˆ¸</button>
+    <span id="copy-msg" style="margin-left:10px;color:var(--ok);font-weight:600;font-size:.9rem"></span>
+
+    <div class="epistemic-box">
+      <strong>è€ƒåœºæç¤ºï¼š</strong> ç®€ç­”é¢˜é‡åˆ°æ²¡èƒŒç†Ÿçš„ç»†èŠ‚ä¸è¦ç©ºç€ï¼Œä¼˜å…ˆç”¨å®Œæ•´ä¸»è°“å®¾å¥å­å†™å‡ºâ€œåŽŸå› ï¼ˆbecauseï¼‰+ ç»“æžœï¼ˆas a result / ultimatelyï¼‰â€ä¸Ž 1 ä¸ªå…·ä½“å²å®žï¼Œå°±èƒ½ç¨³ç¨³æ‹¿åˆ°å¤§éƒ¨åˆ†æ­¥éª¤åˆ†ã€‚
+    </div>
+  </main>
+
+  <script>
+    const qa = document.getElementById("qa-list"), tb = document.getElementById("toggle-blur");
+    tb.addEventListener("click", () => {
+      qa.classList.toggle("blur-mode");
+      tb.textContent = qa.classList.contains("blur-mode") ? "å…³é—­é®ç½©ï¼ˆæ˜¾ç¤ºå…¨éƒ¨è‹±æ–‡ï¼‰" : "å¼€å¯é®ç½©è‡ªæµ‹æ¨¡å¼";
+      document.querySelectorAll(".en-box").forEach(b => b.classList.remove("reveal"));
+    });
+    document.querySelectorAll(".en-box").forEach(b => b.addEventListener("click", () => b.classList.toggle("reveal")));
+    document.querySelectorAll("#spell-box input").forEach(inp => inp.addEventListener("input", () => {
+      const v = inp.value.trim().toLowerCase(), a = inp.dataset.ans;
+      inp.classList.remove("ok", "err");
+      if (!v) { inp.nextElementSibling.textContent = ""; return; }
+      if (v === a) { inp.classList.add("ok"); inp.nextElementSibling.textContent = "âœ“ æ­£ç¡®"; }
+      else if (v.length >= a.length) { inp.classList.add("err"); inp.nextElementSibling.textContent = "âœ— å†æ ¸å¯¹æ‹¼å†™"; }
+    }));
+    const d = document.getElementById("sprint-draft");
+    try { d.value = localStorage.getItem("cwcl_fr_sprint_v1") || ""; } catch (e) {}
+    d.addEventListener("input", () => { try { localStorage.setItem("cwcl_fr_sprint_v1", d.value); } catch (e) {} });
+    document.getElementById("copy-btn").addEventListener("click", async () => {
+      const t = d.value.trim();
+      if (!t) { document.getElementById("copy-msg").textContent = "å…ˆå†™å‡ å¥å†å¤åˆ¶å“¦"; return; }
+      try { await navigator.clipboard.writeText(t); document.getElementById("copy-msg").textContent = "å·²å¤åˆ¶ï¼ç›´æŽ¥ç²˜è´´å‘ç»™çˆ¸çˆ¸å³å¯"; }
+      catch (e) { d.select(); document.execCommand("copy"); document.getElementById("copy-msg").textContent = "å·²å¤åˆ¶ï¼"; }
+    });
+    window.addEventListener("scroll", () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+      document.getElementById("progress-bar").style.width = pct + "%";
+    });
+  </script>
+</body>
+</html>
